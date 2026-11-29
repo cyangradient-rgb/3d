@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:04:48.151Z",
+  "generatedAt": "2026-11-29T23:16:24.275Z",
   "sources": [
     {
       "id": "read-something-great",
@@ -222,8 +222,8 @@
       "name": "Taos News",
       "siteUrl": "https://www.taosnews.com",
       "category": "local",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "id": "arena-magazine",
@@ -300,34 +300,67 @@
   ],
   "articles": [
     {
-      "id": "iJakU6VHsPhrjBGd8qrYen",
-      "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
-      "link": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
-      "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
-      "publishedAt": "2026-11-29T17:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/NwEq5duivwEsDobUMk6KsP-1920-80.jpg",
+      "id": "huZZ45XD4TAwNetkxZgcGa",
+      "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+      "link": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+      "summary": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
+      "publishedAt": "2026-11-29T22:40:57.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ikq26ouGCui8KNPYD7TBdH-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50689523",
-      "title": "Spectral imaging through time – Elad Orbach",
-      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-      "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 4 # Comments: 0",
-      "publishedAt": "2026-11-29T16:37:15.000Z",
+      "id": "https://thelocalproject.com.au/?p=472848",
+      "title": "Lilyfield House by Tribe Studio Architects – Issue 22 Feature – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/lilyfield-house-by-tribe-studio-architects-issue-22-feature-the-local-project/",
+      "summary": "The post Lilyfield House by Tribe Studio Architects – Issue 22 Feature – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-29T22:07:00.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50692780",
+      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+      "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+      "summary": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops Comments URL: https://news.ycombinator.com/item?id=50692780 Points: 16 # Comments: 2",
+      "publishedAt": "2026-11-29T22:06:00.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338201",
-      "title": "New test on almost 3,000-year-old hair hints at key ‘drug use’ by ancient Siberians",
-      "link": "https://interestingengineering.com/science/siberian-tomb-reveals-possible-cannabis-use",
-      "summary": "People may have been consuming cannabis as early as 2,800 years ago, according to a...",
-      "publishedAt": "2026-11-29T16:22:26.000Z",
-      "imageUrl": "https://www.youtube.com/embed/q-hr-Qc4Dz0",
+      "id": "https://coloradosun.com/?p=511317",
+      "title": "3 killed, 1 wounded in shooting at McDonald’s in southwestern Colorado; suspect also dead",
+      "link": "https://coloradosun.com/2026/11/29/cortez-mcdonalds-mass-shooting/",
+      "summary": "The Cortez Police Department says 24-year-old Isaiah Cordova fatally shot 18-year-old John Haselroth; 20-year-old Esperanza Martinez; and 18-year-old Dakota Townsend",
+      "publishedAt": "2026-11-29T21:45:26.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2019/09/DSCF6159.jpg?fit=1024%2C683&amp;ssl=1",
+      "sourceId": "colorado-sun",
+      "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=119512&secret=cM2XMtKpK3Lj&nonce=bc7a67fcc4",
+      "title": "Ocrelizumab cuts disability risk by 30% in progressive MS patients",
+      "link": "https://www.thebrighterside.news/post/ocrelizumab-cuts-disability-risk-by-30-in-progressive-ms-patients/",
+      "summary": "Major global trial finds ocrelizumab slows disability progression and preserves hand function in advanced PPMS. The post Ocrelizumab cuts disability risk by 30% in progressive MS patients appeared first on The Brighter Side of News.",
+      "publishedAt": "2026-11-29T19:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/06/ms-1-scaled.jpg?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=338285",
+      "title": "Grasshoppers walked on water alongside dinosaurs 99 million years ago, fossils suggest",
+      "link": "https://interestingengineering.com/culture/water-walking-grasshoppers-amber-hydrelcanidae",
+      "summary": "Grasshoppers with extremely long, spindly legs may have scooted across water nearly 100 million years...",
+      "publishedAt": "2026-11-29T18:24:19.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/grasshoppers-walking-on-water.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -342,17 +375,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "https://www.thebrighterside.news/api/preview?id=131851&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
-      "title": "How long could you survive in our solar system without a spacesuit?",
-      "link": "https://www.thebrighterside.news/post/how-long-could-you-survive-in-our-solar-system-without-a-spacesuit/",
-      "summary": "Mars looks familiar, but its thin air makes it immediately dangerous. Titan and the clouds of Venus offer a surprising contrast. Here’s what pressure, oxygen and temperature mean for survival across the solar system. The post How long could…",
-      "publishedAt": "2026-11-29T15:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/astronaut.png?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
     },
     {
       "id": "https://nautil.us/?p=1287054",
@@ -377,11 +399,11 @@
       "category": "design"
     },
     {
-      "id": "CBMigAJBVV95cUxOakJ4NWxvc2VWQlJDT2MyWklNVTlNc24tUThKY0o3NlR5TFJtdDNrTWpmeXo1UC1ORXBGWkxlU1Q0NTl5ZXJXQi1UNjBXbkh0Qmp0bktDbS1zLWxtS2Nsd0xnNnBQTi0xUmVZWkp3ZEo5UDJUcDhPb3phWlNCNFdHaFBrX2V0WUh6U2JHWmR5Y2k3ZVQxQm9qbUNoNkF3OEg1bTNBOTRRNk5iUFVCTGlBbHJEbFgzVkFkRzgteFUwb0JrOWRxeTBvWmJQTmRUdUw2QTROeGQyQWFaUFlmNzAxSlJfbUFlVTBUTnBZTFU3bFI4ME10SEJKVlBmOHVVMG9S",
-      "title": "Dynasty time? Wellington well on its way with repeat 2A football title - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakJ4NWxvc2VWQlJDT2MyWklNVTlNc24tUThKY0o3NlR5TFJtdDNrTWpmeXo1UC1ORXBGWkxlU1Q0NTl5ZXJXQi1UNjBXbkh0Qmp0bktDbS1zLWxtS2Nsd0xnNnBQTi0xUmVZWkp3ZEo5UDJUcDhPb3phWlNCNFdHaFBrX2V0WUh6U2JHWmR5Y2k3ZVQxQm9qbUNoNkF3OEg1bTNBOTRRNk5iUFVCTGlBbHJEbFgzVkFkRzgteFUwb0JrOWRxeTBvWmJQTmRUdUw2QTROeGQyQWFaUFlmNzAxSlJfbUFlVTBUTnBZTFU3bFI4ME10SEJKVlBmOHVVMG9S?oc=5",
-      "summary": "Dynasty time? Wellington well on its way with repeat 2A football title The Coloradoan",
-      "publishedAt": "2026-11-29T11:30:00.000Z",
+      "id": "CBMiyAFBVV95cUxQRF9aTUdrMS1KN05nWmN5TU5Zc19yRDVSQTNFZmtWQjk3YlFQeXVrNTlJRXZxaERtTWNGTXF1TXZtMTB6N3M3TVRmX1R3and5STFzM1NXcG5BMHVQT0xfUWRqLURCTC1PTC15M0hFNEJYTVQ4WEVCRHNFaDRfZl9jOHE2ZXJ6cXNlYTdRYTJWUVRMakZiMGRVZXIzZm5pcEJ3Yk90UVd6c2RwZVBMNkRGd1VTcUR3UlJXbkdxMFJDV2c0WDZTR29VWA",
+      "title": "Do you agree with this 'magic number' for retirement in Colorado? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRF9aTUdrMS1KN05nWmN5TU5Zc19yRDVSQTNFZmtWQjk3YlFQeXVrNTlJRXZxaERtTWNGTXF1TXZtMTB6N3M3TVRmX1R3and5STFzM1NXcG5BMHVQT0xfUWRqLURCTC1PTC15M0hFNEJYTVQ4WEVCRHNFaDRfZl9jOHE2ZXJ6cXNlYTdRYTJWUVRMakZiMGRVZXIzZm5pcEJ3Yk90UVd6c2RwZVBMNkRGd1VTcUR3UlJXbkdxMFJDV2c0WDZTR29VWA?oc=5",
+      "summary": "Do you agree with this 'magic number' for retirement in Colorado? The Coloradoan",
+      "publishedAt": "2026-11-29T12:01:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -397,17 +419,6 @@
       "sourceId": "tricycle",
       "sourceName": "Tricycle: The Buddhist Review",
       "category": "ideas"
-    },
-    {
-      "id": "https://coloradosun.com/?p=510983",
-      "title": "’Tis the season to read: 10 authors give their picks for the annual SunLit holiday book guide",
-      "link": "https://coloradosun.com/2026/11/29/sunlit-2026-holiday-book-guide/",
-      "summary": "This year’s selections span the globe a variety of genres to help find a treasure for someone on your holiday gift — or for yourself",
-      "publishedAt": "2026-11-29T10:43:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Holiday-book-guide-2026-featured.png?fit=1024%2C703&amp;ssl=1",
-      "sourceId": "colorado-sun",
-      "sourceName": "The Colorado Sun",
-      "category": "local"
     },
     {
       "id": "CBMilwFBVV95cUxOTnJZQ1FQTWJMbkVxeF9ueGlCMy00QUM4S1EzcmVpejYtRWNHdUdjd2s3UTdaZFdoU0xGNG1qc0NyZl9qcTR1eGtESmtlSG5lY2doWUZpYXEyRFJoVEl2cmRhRDBPQUNSam4xT0hJUUNCYk9sM1NKZXp4V0xVWFZyYmtzeDZBdE1rV3N1VW8zaHNSRlJ3NUlz",
@@ -509,17 +520,6 @@
       "category": "local"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=473881",
-      "title": "Boulevard House by Studio Doherty and Peter Barton Architects – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/boulevard-house-by-studio-doherty-and-peter-barton-architects-the-local-project/",
-      "summary": "The post Boulevard House by Studio Doherty and Peter Barton Architects – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-27T03:47:17.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
-      "category": "design"
-    },
-    {
       "id": "https://www.lionsroar.com/?post_type=lr-article&p=75461",
       "title": "Uganda Buddhist Centre campaign passes $1 million; new short film released",
       "link": "https://www.lionsroar.com/uganda-buddhist-centre-campaign-passes-1-million-new-short-film-released/",
@@ -551,6 +551,17 @@
       "sourceId": "greater-good",
       "sourceName": "Greater Good Magazine",
       "category": "ideas"
+    },
+    {
+      "id": "CBMickFVX3lxTE8xcl9VRHl5el91dWlaSGNhY0Q3cC1QU0QwVzJFWjhraGtmOGN3MVNoWWlnQ2JuV01fSU1aTjNEREF3YWZaMzk5aFRfX0FZVFhkSHJVMy1yYnoyYzdVRXMwOHl0dlFKSXl0M3JxSTB2QUlidw",
+      "title": "Höllensteinhaus by bergmeisterwolf - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcl9VRHl5el91dWlaSGNhY0Q3cC1QU0QwVzJFWjhraGtmOGN3MVNoWWlnQ2JuV01fSU1aTjNEREF3YWZaMzk5aFRfX0FZVFhkSHJVMy1yYnoyYzdVRXMwOHl0dlFKSXl0M3JxSTB2QUlidw?oc=5",
+      "summary": "Höllensteinhaus by bergmeisterwolf Thisispaper",
+      "publishedAt": "2026-11-23T14:27:20.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
     },
     {
       "id": "https://www.noemamag.com/the-shenzhen-summit-supplants-yalta",
@@ -619,17 +630,6 @@
       "category": "design"
     },
     {
-      "id": "CBMiXkFVX3lxTE5fNEJvczlSQTJnU25Ta0ZXYnlwR2hQcWkzMVo5U1NNSm5sdkRKaXVxTWpFeS1OaGZfblhGeGJKeWVHMGRJVDJYZGpMNGVfQUdSTVhTZDJkSHc3Nl9oS3c",
-      "title": "H168 House by Only Human - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fNEJvczlSQTJnU25Ta0ZXYnlwR2hQcWkzMVo5U1NNSm5sdkRKaXVxTWpFeS1OaGZfblhGeGJKeWVHMGRJVDJYZGpMNGVfQUdSTVhTZDJkSHc3Nl9oS3c?oc=5",
-      "summary": "H168 House by Only Human Thisispaper",
-      "publishedAt": "2026-04-15T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "CBMicEFVX3lxTE1uSUxCX20wU2l1SUJmN3hEQi1Qb3gzUHQtZElHSmNWcEdJbHd0aTZTbFAwU2lzaldvYTJNR3J6VjJrdWtJeWZqXy1USHhJUTZBbEVDZHFUa2RGbFk4dmtfclZaclFMTlRjOU9FQ0d2NmI",
       "title": "Calming focus music for pets: easing separation anxiety at home - Headspace",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSUxCX20wU2l1SUJmN3hEQi1Qb3gzUHQtZElHSmNWcEdJbHd0aTZTbFAwU2lzaldvYTJNR3J6VjJrdWtJeWZqXy1USHhJUTZBbEVDZHFUa2RGbFk4dmtfclZaclFMTlRjOU9FQ0d2NmI?oc=5",
@@ -685,56 +685,67 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50689469",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "link": "https://bbenchoff.com/pages/Salesforce.html",
-      "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 7 # Comments: 5",
-      "publishedAt": "2026-11-29T16:32:52.000Z",
+      "id": "https://thelocalproject.com.au/?p=473750",
+      "title": "Salisbury Road Residence by Phoebe Nicol – Issue 22 Feature – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/salisbury-road-residence-by-phoebe-nicol-issue-22-feature-the-local-project/",
+      "summary": "The post Salisbury Road Residence by Phoebe Nicol – Issue 22 Feature – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-29T22:02:39.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50692592",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "link": "https://vedder.io/misc/end_of_robot_learning.html",
+      "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 15 # Comments: 5",
+      "publishedAt": "2026-11-29T21:48:10.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338191",
-      "title": "Scientists use crystal symmetry to uncover magnetic patterns hidden in materials",
-      "link": "https://interestingengineering.com/science/symmetry-shortcuts-for-hidden-magnetic-arrangements",
-      "summary": "A crystal can contain an intricate arrangement of tiny magnetic arrows even when the material...",
-      "publishedAt": "2026-11-29T15:06:55.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/magnetic-arrangements.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "KRhQacfSrw5PpYCXUkrzMn",
-      "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
-      "link": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
-      "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
-      "publishedAt": "2026-11-29T15:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/TtCoiSRP8adjw7fCLLvdQ7-1920-80.jpg",
+      "id": "zDBCurucqjmWCMqPQppttN",
+      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+      "link": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+      "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/YdG4fibkvWtqLHRPRieeYk-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131843&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
-      "title": "After 49 years in space Voyager 1 makes history reaching one light-day from Earth",
-      "link": "https://www.thebrighterside.news/post/after-49-years-in-space-voyager-1-makes-history-reaching-one-light-day-from-earth/",
-      "summary": "Voyager 1 has reached one light-day from Earth, a milestone that highlights both the probe’s remarkable distance and its aging systems. The post After 49 years in space Voyager 1 makes history reaching one light-day from Earth appeared firs…",
-      "publishedAt": "2026-11-29T12:51:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/voyager-1-light-day-scaled.png?auto=webp",
+      "id": "https://www.thebrighterside.news/api/preview?id=131871&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
+      "title": "Scientists create a molecular Archimedes screw that turns electric current into rotation and back again",
+      "link": "https://www.thebrighterside.news/post/scientists-create-a-molecular-archimedes-screw-that-turns-electric-current-into-rotation-and-back-again/",
+      "summary": "Researchers built a single-molecule rotor inspired by the Archimedes screw. Its rotation can increase electrical conduction by up to a hundredfold. The post Scientists create a molecular Archimedes screw that turns electric current into rot…",
+      "publishedAt": "2026-11-29T17:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/screw-1.jpeg?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
     },
     {
-      "id": "https://coloradosun.com/?p=511276",
-      "title": "Littwin: Mike Johnston is up for reelection. Can he learn from the defeats of DeGette and Bennet?",
-      "link": "https://coloradosun.com/2026/11/29/mike-johnston-denver-mayor-opinion-littwin/",
-      "summary": "Progressives Lisa Calderon and Shontel Lewis could face moderately liberal Johnston. How far left has the city turned?",
-      "publishedAt": "2026-11-29T10:05:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/07/Littwin-Opinion-Featured-Image.png?fit=1024%2C536&amp;ssl=1",
+      "id": "https://interestingengineering.com/?p=338201",
+      "title": "New test on almost 3,000-year-old hair hints at key ‘drug use’ by ancient Siberians",
+      "link": "https://interestingengineering.com/science/siberian-tomb-reveals-possible-cannabis-use",
+      "summary": "People may have been consuming cannabis as early as 2,800 years ago, according to a...",
+      "publishedAt": "2026-11-29T16:22:26.000Z",
+      "imageUrl": "https://www.youtube.com/embed/q-hr-Qc4Dz0",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://coloradosun.com/?p=510983",
+      "title": "’Tis the season to read: 10 authors give their picks for the annual SunLit holiday book guide",
+      "link": "https://coloradosun.com/2026/11/29/sunlit-2026-holiday-book-guide/",
+      "summary": "This year’s selections span the globe a variety of genres to help find a treasure for someone on your holiday gift — or for yourself",
+      "publishedAt": "2026-11-29T10:43:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Holiday-book-guide-2026-featured.png?fit=1024%2C703&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
@@ -861,17 +872,6 @@
       "category": "local"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=473648",
-      "title": "Oria Spring Hill by Keylin – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/oria-spring-hill-by-keylin-the-local-project/",
-      "summary": "The post Oria Spring Hill by Keylin – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-26T22:43:47.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
-      "category": "design"
-    },
-    {
       "id": "https://minimalissimo.com/articles/residence-prevert-by-naturehumaine",
       "title": "Résidence Prévert by naturehumaine",
       "link": "https://minimalissimo.com/articles/residence-prevert-by-naturehumaine",
@@ -936,6 +936,17 @@
       "sourceId": "lions-roar",
       "sourceName": "Lion's Roar",
       "category": "ideas"
+    },
+    {
+      "id": "CBMiiwFBVV95cUxPeDM4ZDNxSE9aZDVra0ZhT0E0QUgtUWNFR1pIMWxlb0M3LXU5Rl9oWWZRS1pyZzdacXZTbjRvblVuaUc3RWtGSy1LZUxKSGxyWTZyaUNrTzZNMENMdXNvbnMyLW5vVUwxU2FkaXhGanYwX1lmYU1DSVR3eXFZWk5vTkZYeXBrZ0tRVkxn",
+      "title": "Mother-of-Pearl Experience Museum by Schulz und Schulz - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDM4ZDNxSE9aZDVra0ZhT0E0QUgtUWNFR1pIMWxlb0M3LXU5Rl9oWWZRS1pyZzdacXZTbjRvblVuaUc3RWtGSy1LZUxKSGxyWTZyaUNrTzZNMENMdXNvbnMyLW5vVUwxU2FkaXhGanYwX1lmYU1DSVR3eXFZWk5vTkZYeXBrZ0tRVkxn?oc=5",
+      "summary": "Mother-of-Pearl Experience Museum by Schulz und Schulz Thisispaper",
+      "publishedAt": "2026-11-20T18:27:46.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
     },
     {
       "id": "https://www.noemamag.com/the-end-of-extraction",
@@ -1004,17 +1015,6 @@
       "category": "design"
     },
     {
-      "id": "CBMiTkFVX3lxTE9HTmxNc1Q5c3owZEhLaW1WUEduUFhoVkVvNVNVbWV0akJ3a0lZc3JPcTNaMXRiYXNyQVVyT242ZXVoYklIbmpxVG4yWm1XQQ",
-      "title": "Madrid Guide - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HTmxNc1Q5c3owZEhLaW1WUEduUFhoVkVvNVNVbWV0akJ3a0lZc3JPcTNaMXRiYXNyQVVyT242ZXVoYklIbmpxVG4yWm1XQQ?oc=5",
-      "summary": "Madrid Guide Thisispaper",
-      "publishedAt": "2025-11-07T18:44:53.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "CBMia0FVX3lxTFB5WTZ1ZkNMV0p6a0JxMUt6T1dHQnV3VlBWd0dtTHlvRVZsdFhSbGFNVEdtVmg2WVRoNGd3N0gzcEtIZHc2MXJiNjY0U3pqWVRFekpvcUE3RFRRdy1nNXU0LXpBVjhrOHVESDI0",
       "title": "Therapy for codependency: How to build boundaries and rediscover yourself - Headspace",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5WTZ1ZkNMV0p6a0JxMUt6T1dHQnV3VlBWd0dtTHlvRVZsdFhSbGFNVEdtVmg2WVRoNGd3N0gzcEtIZHc2MXJiNjY0U3pqWVRFekpvcUE3RFRRdy1nNXU0LXpBVjhrOHVESDI0?oc=5",
@@ -1070,70 +1070,81 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50689389",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 8 # Comments: 0",
-      "publishedAt": "2026-11-29T16:24:27.000Z",
+      "id": "https://thelocalproject.com.au/?p=473804",
+      "title": "Aeris by Rayne Projects – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/aeris-by-rayne-projects-the-local-project/",
+      "summary": "The post Aeris by Rayne Projects – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-29T21:50:17.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50692564",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 131 # Comments: 54",
+      "publishedAt": "2026-11-29T21:46:02.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338189",
-      "title": "39 to 9 minutes: AI-monitored plant adhesive trims tiny blood vessel repair time by 78%",
-      "link": "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair",
-      "summary": "A new plant-inspired adhesive could offer an alternative to stitching tiny blood vessels together during...",
-      "publishedAt": "2026-11-29T14:52:54.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/johan_benitez99co-red-blood-cells-10261579_1920-1.png",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "SwgFDjxxJv9vhZfQoYZ5p7",
-      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
-      "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
-      "publishedAt": "2026-11-29T14:35:32.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/7hQ8F7a2pAj6m8nSwoC3G3-1920-80.jpg",
+      "id": "h9c2M4ojNbbfm62enoyYdQ",
+      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
+      "link": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+      "summary": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Friday and Cyber Monday",
+      "publishedAt": "2026-11-29T18:30:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/yaLGHjnPRBmSGKyHhn2yua-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://coloradosun.com/?p=511278",
-      "title": "Nicolais: Neither Nebraska nor CU football has mattered much since they stopped playing each other after Thanksgiving",
-      "link": "https://coloradosun.com/2026/11/29/cu-nebraska-football-opinion-nicolais/",
-      "summary": "For nearly two decades the two teams fought for dominance and national titles, now just being bowl eligible is a tall order",
-      "publishedAt": "2026-11-29T10:03:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/08/Nicolais-Opinion-Featured-Image.png?fit=1024%2C536&amp;ssl=1",
+      "id": "https://www.thebrighterside.news/api/preview?id=131851&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
+      "title": "How long could you survive in our solar system without a spacesuit?",
+      "link": "https://www.thebrighterside.news/post/how-long-could-you-survive-in-our-solar-system-without-a-spacesuit/",
+      "summary": "Mars looks familiar, but its thin air makes it immediately dangerous. Titan and the clouds of Venus offer a surprising contrast. Here’s what pressure, oxygen and temperature mean for survival across the solar system. The post How long could…",
+      "publishedAt": "2026-11-29T15:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/astronaut.png?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=338191",
+      "title": "Scientists use crystal symmetry to uncover magnetic patterns hidden in materials",
+      "link": "https://interestingengineering.com/science/symmetry-shortcuts-for-hidden-magnetic-arrangements",
+      "summary": "A crystal can contain an intricate arrangement of tiny magnetic arrows even when the material...",
+      "publishedAt": "2026-11-29T15:06:55.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/magnetic-arrangements.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://coloradosun.com/?p=511276",
+      "title": "Littwin: Mike Johnston is up for reelection. Can he learn from the defeats of DeGette and Bennet?",
+      "link": "https://coloradosun.com/2026/11/29/mike-johnston-denver-mayor-opinion-littwin/",
+      "summary": "Progressives Lisa Calderon and Shontel Lewis could face moderately liberal Johnston. How far left has the city turned?",
+      "publishedAt": "2026-11-29T10:05:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/07/Littwin-Opinion-Featured-Image.png?fit=1024%2C536&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
     },
     {
-      "id": "CBMi1wFBVV95cUxNb2dOLTJhb1BoY3ZHQTY4b1hCQlE2d1lKbmxTQ1ZrYzdsQ3hKU3NtYlZvb2wwYTVtbEY3cjlhMlZ1ZHg2RDVrUjFQdjc1eGQ2Mm1SaWdHREpUdy1Uc2JtOXd3bnh1SVk5bXNyU05kaHQ5RmtXc0pYWHdHNDY2QnM4XzNNNVRiaUlGMjA4aC1zUGVKamRLdURuVy1ldy1JbENhUVFvNXBuWmFldml6bjVuSHNCMmxEdVJ2SnJiWDJfOHA0RjkyUHUyMl95dGdRS2VpZGlHN3ZvTQ",
-      "title": "What CSU football coach Jim Mora said after season-ending loss - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2dOLTJhb1BoY3ZHQTY4b1hCQlE2d1lKbmxTQ1ZrYzdsQ3hKU3NtYlZvb2wwYTVtbEY3cjlhMlZ1ZHg2RDVrUjFQdjc1eGQ2Mm1SaWdHREpUdy1Uc2JtOXd3bnh1SVk5bXNyU05kaHQ5RmtXc0pYWHdHNDY2QnM4XzNNNVRiaUlGMjA4aC1zUGVKamRLdURuVy1ldy1JbENhUVFvNXBuWmFldml6bjVuSHNCMmxEdVJ2SnJiWDJfOHA0RjkyUHUyMl95dGdRS2VpZGlHN3ZvTQ?oc=5",
-      "summary": "What CSU football coach Jim Mora said after season-ending loss The Coloradoan",
-      "publishedAt": "2026-11-29T05:11:00.000Z",
+      "id": "CBMi2gFBVV95cUxONEdlSGVqcFlTMVhyQkZNdTJaOEZFN0JTZVpwN3BwZERRbXVDRzdjLVRKMk8zaUsyMFFlZTRoUXFab29QN2hJdkVVVXNtQXJpaTQ0YVdSWkVuXy1HMnliY254RDNxVEVCcHNlZEhwWlVuazFtSjNFb0VMeVVFTzVsaEYzZ1ZQSFdCTzRtdlRmZC1YY05xX0pqWG9kU0pHaXduNEpXYmYyZmRKVHlCUnB1cElfczFXTWZVb0tIeHBBVU5nUGtmTWV0VmlFWmV3UkZEVXJWeHhneXZlUQ",
+      "title": "Sweet repeat: Wellington football wins back-to-back Colorado 2A titles - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONEdlSGVqcFlTMVhyQkZNdTJaOEZFN0JTZVpwN3BwZERRbXVDRzdjLVRKMk8zaUsyMFFlZTRoUXFab29QN2hJdkVVVXNtQXJpaTQ0YVdSWkVuXy1HMnliY254RDNxVEVCcHNlZEhwWlVuazFtSjNFb0VMeVVFTzVsaEYzZ1ZQSFdCTzRtdlRmZC1YY05xX0pqWG9kU0pHaXduNEpXYmYyZmRKVHlCUnB1cElfczFXTWZVb0tIeHBBVU5nUGtmTWV0VmlFWmV3UkZEVXJWeHhneXZlUQ?oc=5",
+      "summary": "Sweet repeat: Wellington football wins back-to-back Colorado 2A titles The Coloradoan",
+      "publishedAt": "2026-11-29T06:34:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
-    },
-    {
-      "id": "https://www.thebrighterside.news/api/preview?id=131664&secret=cM2XMtKpK3Lj&nonce=b1d0cba8f2",
-      "title": "Euclid finds record-distant quasar with a 360-million-solar-mass black hole",
-      "link": "https://www.thebrighterside.news/post/euclid-finds-record-distant-quasar-with-a-360-million-solar-mass-black-hole/",
-      "summary": "Euclid found a quasar just 630 million years after the Big Bang. Its massive black hole challenges explanations of early growth. The post Euclid finds record-distant quasar with a 360-million-solar-mass black hole appeared first on The Brig…",
-      "publishedAt": "2026-11-28T19:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/q-1-e1795912559229.webp?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
     },
     {
       "id": "https://nautil.us/?p=1287107",
@@ -1246,17 +1257,6 @@
       "category": "ideas"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=473681",
-      "title": "Mutina Bricks at Artedomus – Issue 22 Feature – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/mutina-bricks-at-artedomus-issue-22-feature-the-local-project/",
-      "summary": "The post Mutina Bricks at Artedomus – Issue 22 Feature – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-26T05:24:41.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
-      "category": "design"
-    },
-    {
       "id": "https://www.surfacemag.com/?p=215458",
       "title": "Art Basel Hong Kong Unveils New Floor Layout and Exhibitor List for 2027, and Other News",
       "link": "https://www.surfacemag.com/articles/art-basel-hong-kong-unveils-new-floor-layout-and-exhibitor-list-for-2027/",
@@ -1310,6 +1310,17 @@
       "sourceId": "greater-good",
       "sourceName": "Greater Good Magazine",
       "category": "ideas"
+    },
+    {
+      "id": "CBMidkFVX3lxTFBwZEhieXBhZ0ZKRW54bWotYmExMFd4VE9aZXN3dHFtdElCQnlMQWR0b2M3ZnpLd1d4bUR2cnJZcEdjNzllX3lQcFlQWS1aQ0cyaFdvbnMyY1BETUlKa1ZNSzVvaVJkVlVJY3l1aXdhTF92Qkw1eUE",
+      "title": "Casa Catarina by Taller Hector Barroso - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwZEhieXBhZ0ZKRW54bWotYmExMFd4VE9aZXN3dHFtdElCQnlMQWR0b2M3ZnpLd1d4bUR2cnJZcEdjNzllX3lQcFlQWS1aQ0cyaFdvbnMyY1BETUlKa1ZNSzVvaVJkVlVJY3l1aXdhTF92Qkw1eUE?oc=5",
+      "summary": "Casa Catarina by Taller Hector Barroso Thisispaper",
+      "publishedAt": "2026-11-19T13:49:51.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
     },
     {
       "id": "https://www.noemamag.com/what-chinas-gene-editing-deaths-reveal-about-its-biotech-industry",
@@ -1400,17 +1411,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMia0FVX3lxTFBPNWxWU1BWa1ZRSWJZX1o4Vk96eU9FejZLa3lCeDd3bVQzRExSblJ0WUlLdHZmOTAtVlFxdG4zN0s0NUZBNEI0M2NQaURzaHhhVGh6OUd1c1l3NWZlRkhENFlJcUw4RzFqeE04",
-      "title": "TRANSHUMANISM by Joanna Grochowska at Untitled Space Gallery - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPNWxWU1BWa1ZRSWJZX1o4Vk96eU9FejZLa3lCeDd3bVQzRExSblJ0WUlLdHZmOTAtVlFxdG4zN0s0NUZBNEI0M2NQaURzaHhhVGh6OUd1c1l3NWZlRkhENFlJcUw4RzFqeE04?oc=5",
-      "summary": "TRANSHUMANISM by Joanna Grochowska at Untitled Space Gallery Thisispaper",
-      "publishedAt": "2025-09-23T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "https://assemblepapers.com.au/?p=33591",
       "title": "Reimagining Kensington’s Younghusband Precinct for future communities",
       "link": "https://assemblepapers.com.au/2024/07/20/reimagining-kensingtons-younghusband-precinct-for-future-communities/",
@@ -1455,70 +1455,70 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50689083",
-      "title": "A portable SCTP userland stack",
-      "link": "https://github.com/sctplab/usrsctp",
-      "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 7 # Comments: 2",
-      "publishedAt": "2026-11-29T15:51:41.000Z",
+      "id": "https://news.ycombinator.com/item?id=50691676",
+      "title": "How the US Economy Works – an interactive map",
+      "link": "https://economy.fogpier.com/",
+      "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 98 # Comments: 34",
+      "publishedAt": "2026-11-29T20:16:21.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338227",
-      "title": "JUNO’s 12-story-tall neutrino ball buried 2,300 feet under rock wins top engineering prize",
-      "link": "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award",
-      "summary": "A transparent sphere as tall as a 12-story building, buried 2,300 feet under the hills...",
-      "publishedAt": "2026-11-29T14:44:24.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/giant-transparent-ball.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "2AAfBvLGWEGNULFY4SdFNe",
-      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
-      "link": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
-      "summary": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
-      "publishedAt": "2026-11-29T14:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2h6AXnpPzC4jpkRYNmqkVm-1920-80.jpg",
+      "id": "iJakU6VHsPhrjBGd8qrYen",
+      "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
+      "link": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
+      "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/NwEq5duivwEsDobUMk6KsP-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://coloradosun.com/?p=510831",
-      "title": "Vietnam-scarred protagonist of “27 Knots” explains how “I’m the sum of my experiences”",
-      "link": "https://coloradosun.com/2026/11/29/sunlit-27-knots-martin-j-smith/",
-      "summary": "\"27 Knots\": In a confessional letter to his wife, former Navy sniper Vance Leford begins to explain how his combat experience impacted his life.",
-      "publishedAt": "2026-11-29T09:15:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/27-Knots-logo.png?fit=1024%2C683&amp;ssl=1",
+      "id": "https://interestingengineering.com/?p=338189",
+      "title": "39 to 9 minutes: AI-monitored plant adhesive trims tiny blood vessel repair time by 78%",
+      "link": "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair",
+      "summary": "A new plant-inspired adhesive could offer an alternative to stitching tiny blood vessels together during...",
+      "publishedAt": "2026-11-29T14:52:54.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/johan_benitez99co-red-blood-cells-10261579_1920-1.png",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=131843&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
+      "title": "After 49 years in space Voyager 1 makes history reaching one light-day from Earth",
+      "link": "https://www.thebrighterside.news/post/after-49-years-in-space-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+      "summary": "Voyager 1 has reached one light-day from Earth, a milestone that highlights both the probe’s remarkable distance and its aging systems. The post After 49 years in space Voyager 1 makes history reaching one light-day from Earth appeared firs…",
+      "publishedAt": "2026-11-29T12:51:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/voyager-1-light-day-scaled.png?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
+    },
+    {
+      "id": "https://coloradosun.com/?p=511278",
+      "title": "Nicolais: Neither Nebraska nor CU football has mattered much since they stopped playing each other after Thanksgiving",
+      "link": "https://coloradosun.com/2026/11/29/cu-nebraska-football-opinion-nicolais/",
+      "summary": "For nearly two decades the two teams fought for dominance and national titles, now just being bowl eligible is a tall order",
+      "publishedAt": "2026-11-29T10:03:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/08/Nicolais-Opinion-Featured-Image.png?fit=1024%2C536&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
     },
     {
-      "id": "CBMi0AFBVV95cUxQdlBQUHUxTVJzZnA3UFExMGtaM211ekZ4NjdOSEN0cF9LQkdOUFhSQnJscVNrWm10SEpRRTZyT3BMU0F2SkFiSkFFSnJVV2NoTXhYNWdVQ3p1bnlTaTdlZTNvTkxIenBwYnpmVUw3U09fZHFMSDF3cVFZQmFNeU9MT1VNcnhWdno3dkZQQWlLN1NZSVJrUUV3S3NMRUNRa25ob2VXQ281S2ZobGtmVmFkX1pTVDJicGlZTTNnV01iQXZBRXBUdk5SNTdRSFp5N0h1",
-      "title": "Watch Jim Mora's press conference after loss to Boise State - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlBQUHUxTVJzZnA3UFExMGtaM211ekZ4NjdOSEN0cF9LQkdOUFhSQnJscVNrWm10SEpRRTZyT3BMU0F2SkFiSkFFSnJVV2NoTXhYNWdVQ3p1bnlTaTdlZTNvTkxIenBwYnpmVUw3U09fZHFMSDF3cVFZQmFNeU9MT1VNcnhWdno3dkZQQWlLN1NZSVJrUUV3S3NMRUNRa25ob2VXQ281S2ZobGtmVmFkX1pTVDJicGlZTTNnV01iQXZBRXBUdk5SNTdRSFp5N0h1?oc=5",
-      "summary": "Watch Jim Mora's press conference after loss to Boise State The Coloradoan",
-      "publishedAt": "2026-11-29T04:52:38.000Z",
+      "id": "CBMi1wFBVV95cUxNb2dOLTJhb1BoY3ZHQTY4b1hCQlE2d1lKbmxTQ1ZrYzdsQ3hKU3NtYlZvb2wwYTVtbEY3cjlhMlZ1ZHg2RDVrUjFQdjc1eGQ2Mm1SaWdHREpUdy1Uc2JtOXd3bnh1SVk5bXNyU05kaHQ5RmtXc0pYWHdHNDY2QnM4XzNNNVRiaUlGMjA4aC1zUGVKamRLdURuVy1ldy1JbENhUVFvNXBuWmFldml6bjVuSHNCMmxEdVJ2SnJiWDJfOHA0RjkyUHUyMl95dGdRS2VpZGlHN3ZvTQ",
+      "title": "What CSU football coach Jim Mora said after season-ending loss - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2dOLTJhb1BoY3ZHQTY4b1hCQlE2d1lKbmxTQ1ZrYzdsQ3hKU3NtYlZvb2wwYTVtbEY3cjlhMlZ1ZHg2RDVrUjFQdjc1eGQ2Mm1SaWdHREpUdy1Uc2JtOXd3bnh1SVk5bXNyU05kaHQ5RmtXc0pYWHdHNDY2QnM4XzNNNVRiaUlGMjA4aC1zUGVKamRLdURuVy1ldy1JbENhUVFvNXBuWmFldml6bjVuSHNCMmxEdVJ2SnJiWDJfOHA0RjkyUHUyMl95dGdRS2VpZGlHN3ZvTQ?oc=5",
+      "summary": "What CSU football coach Jim Mora said after season-ending loss The Coloradoan",
+      "publishedAt": "2026-11-29T05:11:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
-    },
-    {
-      "id": "https://www.thebrighterside.news/api/preview?id=131832&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
-      "title": "Venus and Jupiter may have helped shape an ancient 405,000-year storm cycle on Earth",
-      "link": "https://www.thebrighterside.news/post/venus-and-jupiter-may-have-helped-shape-an-ancient-405000-year-storm-cycle-on-earth/",
-      "summary": "Rocks in China’s Sichuan Basin preserve 24 million years of storm deposits that appear to cluster during a 405,000-year orbital cycle. The post Venus and Jupiter may have helped shape an ancient 405,000-year storm cycle on Earth appeared fi…",
-      "publishedAt": "2026-11-28T17:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/storm-main.png?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
     },
     {
       "id": "CBMipAFBVV95cUxOMF9oSEVIc0FYU0UyQ2JTZWp4Z0Utekl1R2xINmFINlNNQ0lyanJTeHRabjlxTENDYjBjX0hqdVRqeUM5RU9hUW9XNU8xVDZBbjh2N1E0d0ZSdnhjQXhWUnQxLVhreDB6M0pUd0NsY2I1Z0ttYUZrNXhiUGtMQndDNzVyb211dTZHUkRXbWpmb21hWldmSlhpcU1GUzl0bWg2MU95Ng",
@@ -1576,6 +1576,17 @@
       "category": "ideas"
     },
     {
+      "id": "https://thelocalproject.com.au/?p=473881",
+      "title": "Boulevard House by Studio Doherty and Peter Barton Architects – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/boulevard-house-by-studio-doherty-and-peter-barton-architects-the-local-project/",
+      "summary": "The post Boulevard House by Studio Doherty and Peter Barton Architects – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-27T03:47:17.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
+    },
+    {
       "id": "https://www.dwell.com/article/khao-yai-mountain-one-room-floor-plan-f915077f",
       "title": "The Roof of This Thai Home Looks Like It’s Straight Out of \"Minecraft\"",
       "link": "https://www.dwell.com/article/khao-yai-mountain-one-room-floor-plan-f915077f",
@@ -1607,17 +1618,6 @@
       "sourceId": "psyche",
       "sourceName": "Psyche",
       "category": "ideas"
-    },
-    {
-      "id": "https://thelocalproject.com.au/?p=473472",
-      "title": "Pohutukawa House by NOTT Architects and Forté – Issue 22 Feature – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/pohutukawa-house-by-nott-architects-and-forte-issue-22-feature-the-local-project/",
-      "summary": "The post Pohutukawa House by NOTT Architects and Forté – Issue 22 Feature – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-26T05:18:16.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
-      "category": "design"
     },
     {
       "id": "https://www.mindful.org/?p=669920",
@@ -1684,6 +1684,17 @@
       "sourceId": "taos-news",
       "sourceName": "Taos News",
       "category": "local"
+    },
+    {
+      "id": "CBMiiAFBVV95cUxPRUNLUWRLekRaNUpid0N5ZVZwd2FpN0tna3BNUTNScS1xanEwQnRMdnJLMFF2MGh4SEJBZzR3RTYzd2k1WGdkNWY2SWVoX282bHVadkNvRmJPZlBVOVVUSVhqYzNTaWRZZ2J6Z0tUUmNiYmFqZGlmTVhYRUhSTlg0eDN3MlN2VFJH",
+      "title": "Chiesa di Santa Maria Immacolata by Giovanni Michelucci - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUNLUWRLekRaNUpid0N5ZVZwd2FpN0tna3BNUTNScS1xanEwQnRMdnJLMFF2MGh4SEJBZzR3RTYzd2k1WGdkNWY2SWVoX282bHVadkNvRmJPZlBVOVVUSVhqYzNTaWRZZ2J6Z0tUUmNiYmFqZGlmTVhYRUhSTlg0eDN3MlN2VFJH?oc=5",
+      "summary": "Chiesa di Santa Maria Immacolata by Giovanni Michelucci Thisispaper",
+      "publishedAt": "2026-11-18T18:07:41.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
     },
     {
       "id": "https://greatergood.berkeley.edu/article/item/how_becoming_a_parent_can_change_your_memories_of_your_own_parents#When:15:57:00Z",
@@ -1774,17 +1785,6 @@
       "category": "design"
     },
     {
-      "id": "CBMiekFVX3lxTE5WWUJYbmJGTFVSeUxLMzNURkVsQ3lYckRGLTYyUEhGcjV6ckRLamR0OVBaVldPLU13ci1UTktPTE94NC1QUVNNZ0dJM0llOG93N0I3dWZtZjhZUzI4NTFWb2tXZTBCdTRaMXE0N3JoVWJYM2M1TjRKWXNn",
-      "title": "Hut and Tower House by onishimaki + hyakudayuki - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WWUJYbmJGTFVSeUxLMzNURkVsQ3lYckRGLTYyUEhGcjV6ckRLamR0OVBaVldPLU13ci1UTktPTE94NC1QUVNNZ0dJM0llOG93N0I3dWZtZjhZUzI4NTFWb2tXZTBCdTRaMXE0N3JoVWJYM2M1TjRKWXNn?oc=5",
-      "summary": "Hut and Tower House by onishimaki + hyakudayuki Thisispaper",
-      "publishedAt": "2025-07-04T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "https://assemblepapers.com.au/?p=33417",
       "title": "Designers Elisapeta Heta, Jade Kake and Raukura Turei on Kaupapa Māori design for climate",
       "link": "https://assemblepapers.com.au/2024/07/11/architects-elisapeta-heta-jade-kake-and-raukura-turei-on-kaupapa-maori-design-for-climate/",
@@ -1840,70 +1840,81 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50688934",
-      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-      "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "summary": "Article URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias Comments URL: https://news.ycombinator.com/item?id=50688934 Points: 40 # Comments: 28",
-      "publishedAt": "2026-11-29T15:38:02.000Z",
+      "id": "https://news.ycombinator.com/item?id=50690685",
+      "title": "Why I can't sell you a €1 email inbox",
+      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 553 # Comments: 278",
+      "publishedAt": "2026-11-29T18:35:02.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338194",
-      "title": "New rubber-like semiconductor stretches 100% and survives 1,000 cycles without cracking",
-      "link": "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles",
-      "summary": "Researchers have developed a rubber-like semiconductor that can stretch to twice its original length and...",
-      "publishedAt": "2026-11-29T13:49:20.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/rubber-like-semiconductor-illustration.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "TLciZYUTZj65SyiXTu3pJB",
-      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
-      "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
-      "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
-      "publishedAt": "2026-11-29T13:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/g2coZKRBaUhi9wcUkEio73-1920-80.jpg",
+      "id": "KRhQacfSrw5PpYCXUkrzMn",
+      "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
+      "link": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
+      "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/TtCoiSRP8adjw7fCLLvdQ7-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://coloradosun.com/?p=510842",
-      "title": "Martin J. Smith’s Vietnam vet brother opened up. A novel was born.",
-      "link": "https://coloradosun.com/2026/11/29/sunlit-martin-j-smith-27-knots/",
-      "summary": "Martin J. Smith's conversation with his older brother at the VA hospital sparked the what-if that inspired the author's post-Vietnam war thriller, \"27 Knots.\"",
-      "publishedAt": "2026-11-29T09:10:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Martin-Smith-logo.png?fit=1024%2C683&amp;ssl=1",
+      "id": "https://interestingengineering.com/?p=338227",
+      "title": "JUNO’s 12-story-tall neutrino ball buried 2,300 feet under rock wins top engineering prize",
+      "link": "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award",
+      "summary": "A transparent sphere as tall as a 12-story building, buried 2,300 feet under the hills...",
+      "publishedAt": "2026-11-29T14:44:26.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/giant-transparent-ball.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://coloradosun.com/?p=510831",
+      "title": "Vietnam-scarred protagonist of “27 Knots” explains how “I’m the sum of my experiences”",
+      "link": "https://coloradosun.com/2026/11/29/sunlit-27-knots-martin-j-smith/",
+      "summary": "\"27 Knots\": In a confessional letter to his wife, former Navy sniper Vance Leford begins to explain how his combat experience impacted his life.",
+      "publishedAt": "2026-11-29T09:15:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/27-Knots-logo.png?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
     },
     {
-      "id": "CBMi4AFBVV95cUxOTzY3eDhrODU3YlNwWUZ3bmNYQkZtVVdIVU9QT0kwZTlDSlVHOVAxaTlkYl84RmVPZVJBaTREUDZwcW9hV3lsZElaZUNwU21GU1lianQxeDBuS2l2V2hraklRNXNtVmZqWmtSOE1qa3dJZHVWTXpGR3IyNUZWYktJdHRaaFp4QnE0RkhPUTV6dnZHUXpMNWo1MmlUQWFMUldEbWtkQVFka1Jva0M5V2FSeGZibkFhTTdUVHoyclpSMUlJM3FzRXNLS1I5alZ1REl2OXFhRWRocHI3cjBmSXByNQ",
-      "title": "Colorado State football captains make statement in support of Jim Mora - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTzY3eDhrODU3YlNwWUZ3bmNYQkZtVVdIVU9QT0kwZTlDSlVHOVAxaTlkYl84RmVPZVJBaTREUDZwcW9hV3lsZElaZUNwU21GU1lianQxeDBuS2l2V2hraklRNXNtVmZqWmtSOE1qa3dJZHVWTXpGR3IyNUZWYktJdHRaaFp4QnE0RkhPUTV6dnZHUXpMNWo1MmlUQWFMUldEbWtkQVFka1Jva0M5V2FSeGZibkFhTTdUVHoyclpSMUlJM3FzRXNLS1I5alZ1REl2OXFhRWRocHI3cjBmSXByNQ?oc=5",
-      "summary": "Colorado State football captains make statement in support of Jim Mora The Coloradoan",
-      "publishedAt": "2026-11-29T04:07:00.000Z",
+      "id": "CBMi0AFBVV95cUxQdlBQUHUxTVJzZnA3UFExMGtaM211ekZ4NjdOSEN0cF9LQkdOUFhSQnJscVNrWm10SEpRRTZyT3BMU0F2SkFiSkFFSnJVV2NoTXhYNWdVQ3p1bnlTaTdlZTNvTkxIenBwYnpmVUw3U09fZHFMSDF3cVFZQmFNeU9MT1VNcnhWdno3dkZQQWlLN1NZSVJrUUV3S3NMRUNRa25ob2VXQ281S2ZobGtmVmFkX1pTVDJicGlZTTNnV01iQXZBRXBUdk5SNTdRSFp5N0h1",
+      "title": "Watch Jim Mora's press conference after loss to Boise State - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlBQUHUxTVJzZnA3UFExMGtaM211ekZ4NjdOSEN0cF9LQkdOUFhSQnJscVNrWm10SEpRRTZyT3BMU0F2SkFiSkFFSnJVV2NoTXhYNWdVQ3p1bnlTaTdlZTNvTkxIenBwYnpmVUw3U09fZHFMSDF3cVFZQmFNeU9MT1VNcnhWdno3dkZQQWlLN1NZSVJrUUV3S3NMRUNRa25ob2VXQ281S2ZobGtmVmFkX1pTVDJicGlZTTNnV01iQXZBRXBUdk5SNTdRSFp5N0h1?oc=5",
+      "summary": "Watch Jim Mora's press conference after loss to Boise State The Coloradoan",
+      "publishedAt": "2026-11-29T04:52:38.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131818&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
-      "title": "Why can’t the human heart repair itself? The answer is a heartbeat away",
-      "link": "https://www.thebrighterside.news/post/why-cant-the-human-heart-repair-itself-the-answer-is-a-heartbeat-away/",
-      "summary": "When researchers temporarily reduced contraction, more heart muscle cells began copying their DNA, and some lab-grown cells divided. The post Why can’t the human heart repair itself? The answer is a heartbeat away appeared first on The Brig…",
-      "publishedAt": "2026-11-28T15:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/heartbeat-main.png?auto=webp",
+      "id": "https://www.thebrighterside.news/api/preview?id=131664&secret=cM2XMtKpK3Lj&nonce=b1d0cba8f2",
+      "title": "Euclid finds record-distant quasar with a 360-million-solar-mass black hole",
+      "link": "https://www.thebrighterside.news/post/euclid-finds-record-distant-quasar-with-a-360-million-solar-mass-black-hole/",
+      "summary": "Euclid found a quasar just 630 million years after the Big Bang. Its massive black hole challenges explanations of early growth. The post Euclid finds record-distant quasar with a 360-million-solar-mass black hole appeared first on The Brig…",
+      "publishedAt": "2026-11-28T19:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/q-1-e1795912559229.webp?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
+    },
+    {
+      "id": "CBMidEFVX3lxTE5NNE1pOWloUkJLRGVaRnpXV1hfY3NmbkM2WFRWUWwxRk9ZMGFkV2NUNlpnbnpTRnJYQ3ZhNHN3aXdKWmlOc3l3bnphQXczckhmemQtM3hJX19mamw3d216ZnZQamhCb3d2dTEzdGZoTjBBa1JZ",
+      "title": "Monarch football prepares to take on top-seeded Roosevelt in 4A state semis - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNE1pOWloUkJLRGVaRnpXV1hfY3NmbkM2WFRWUWwxRk9ZMGFkV2NUNlpnbnpTRnJYQ3ZhNHN3aXdKWmlOc3l3bnphQXczckhmemQtM3hJX19mamw3d216ZnZQamhCb3d2dTEzdGZoTjBBa1JZ?oc=5",
+      "summary": "Monarch football prepares to take on top-seeded Roosevelt in 4A state semis Boulder Daily Camera",
+      "publishedAt": "2026-11-27T20:13:50.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
     },
     {
       "id": "https://nautil.us/?p=1287114",
@@ -1917,17 +1928,6 @@
       "category": "science"
     },
     {
-      "id": "CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z",
-      "title": "Longmont’s new technology board draws interest at national summit - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z?oc=5",
-      "summary": "Longmont’s new technology board draws interest at national summit Boulder Daily Camera",
-      "publishedAt": "2026-11-27T17:32:30.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
       "id": "6b09a473c27b6bf7f70b8b9e",
       "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
       "link": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
@@ -1937,6 +1937,17 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
+    },
+    {
+      "id": "https://thelocalproject.com.au/?p=473648",
+      "title": "Oria Spring Hill by Keylin – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/oria-spring-hill-by-keylin-the-local-project/",
+      "summary": "The post Oria Spring Hill by Keylin – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-26T22:43:47.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
     },
     {
       "id": "https://www.themarginalian.org/?p=77719",
@@ -1958,17 +1969,6 @@
       "imageUrl": null,
       "sourceId": "leibal",
       "sourceName": "Leibal",
-      "category": "design"
-    },
-    {
-      "id": "https://thelocalproject.com.au/?p=473724",
-      "title": "Rows End by Retallack Thompson – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/rows-end-by-retallack-thompson-the-local-project/",
-      "summary": "The post Rows End by Retallack Thompson – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-26T05:06:52.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
       "category": "design"
     },
     {
@@ -2060,6 +2060,17 @@
       "category": "design"
     },
     {
+      "id": "CBMiY0FVX3lxTE9sMnZiMTJKZm9ySjdrMHdPMThLMjA0NUQ3Nzg1NFB6M2tlR3RkaW4tQ0ZMZTk4OGNtdVd6VWd5ekJsdURFc2NBbFFTb0p1b2lwb0xjRW54bF84ODljcUk2d2xXdw",
+      "title": "Tide by Mehrdad Mosaferi - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sMnZiMTJKZm9ySjdrMHdPMThLMjA0NUQ3Nzg1NFB6M2tlR3RkaW4tQ0ZMZTk4OGNtdVd6VWd5ekJsdURFc2NBbFFTb0p1b2lwb0xjRW54bF84ODljcUk2d2xXdw?oc=5",
+      "summary": "Tide by Mehrdad Mosaferi Thisispaper",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "https://greatergood.berkeley.edu/article/item/most_teens_care_so_why_dont_they_always_help#When:12:36:00Z",
       "title": "Most Teens Care, So Why Don’t They Always Help?",
       "link": "https://greatergood.berkeley.edu/article/item/most_teens_care_so_why_dont_they_always_help",
@@ -2148,17 +2159,6 @@
       "category": "design"
     },
     {
-      "id": "CBMiUEFVX3lxTE9fb3lDaE9MNU5oaFAxYThFM3BCSjFjQ2pUZVJXaFdIaVZ4OHlhMl9MVlFOWHlNWko0MDNILTNxT1V6SzlPZ00wU2ViN3hidGJT",
-      "title": "New York Guide - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fb3lDaE9MNU5oaFAxYThFM3BCSjFjQ2pUZVJXaFdIaVZ4OHlhMl9MVlFOWHlNWko0MDNILTNxT1V6SzlPZ00wU2ViN3hidGJT?oc=5",
-      "summary": "New York Guide Thisispaper",
-      "publishedAt": "2025-04-04T09:14:10.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "https://assemblepapers.com.au/?p=33741",
       "title": "Home is where the land is",
       "link": "https://assemblepapers.com.au/2024/07/05/home-is-where-the-land-is/",
@@ -2225,70 +2225,81 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50687973",
-      "title": "Google account banned due to Gemini usage",
-      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 407 # Comments: 238",
-      "publishedAt": "2026-11-29T14:01:07.000Z",
+      "id": "https://news.ycombinator.com/item?id=50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 157 # Comments: 67",
+      "publishedAt": "2026-11-29T18:28:11.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "YJpRjHvh8DSFMJHuKt4gFh",
-      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-      "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
-      "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
-      "publishedAt": "2026-11-29T13:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2M7DPihE29KU7cJYeukUvb-1920-80.jpg",
+      "id": "SwgFDjxxJv9vhZfQoYZ5p7",
+      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
+      "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
+      "publishedAt": "2026-11-29T14:35:32.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/7hQ8F7a2pAj6m8nSwoC3G3-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=338159",
-      "title": "5.0 magnitude earthquake shakes Los Angeles’ Manhattan Beach, triggers 40+ aftershocks",
-      "link": "https://interestingengineering.com/culture/earthquake-manhattan-beach-rattles-la",
-      "summary": "A magnitude 5 earthquake struck off the coast of Manhattan Beach, California, on Saturday morning,...",
-      "publishedAt": "2026-11-29T12:39:32.000Z",
-      "imageUrl": "https://www.youtube.com/embed/RUdrCzgjawU",
+      "id": "https://interestingengineering.com/?p=338194",
+      "title": "New rubber-like semiconductor stretches 100% and survives 1,000 cycles without cracking",
+      "link": "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles",
+      "summary": "Researchers have developed a rubber-like semiconductor that can stretch to twice its original length and...",
+      "publishedAt": "2026-11-29T13:49:20.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/rubber-like-semiconductor-illustration.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
     },
     {
-      "id": "https://coloradosun.com/?p=510861",
-      "title": "Out West Books mixes thriller, sci-fi and holiday horror",
-      "link": "https://coloradosun.com/2026/11/29/out-west-books-november-recommendations-2026/",
-      "summary": "Out West Books in Grand Junction recommends Carter Wilson's latest thriller, a different alien invasion and an angel's bungled assignment.",
-      "publishedAt": "2026-11-29T09:05:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2023/01/Out-West-Books-picks.png?fit=1024%2C683&amp;ssl=1",
+      "id": "https://coloradosun.com/?p=510842",
+      "title": "Martin J. Smith’s Vietnam vet brother opened up. A novel was born.",
+      "link": "https://coloradosun.com/2026/11/29/sunlit-martin-j-smith-27-knots/",
+      "summary": "Martin J. Smith's conversation with his older brother at the VA hospital sparked the what-if that inspired the author's post-Vietnam war thriller, \"27 Knots.\"",
+      "publishedAt": "2026-11-29T09:10:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Martin-Smith-logo.png?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
     },
     {
-      "id": "CBMiggJBVV95cUxOZFB0QTZqQmdYVDVUNVVFMnVxQWR3V1VDYzJYTlFJZUJkeFNqcWcyWlpjN3I0V0w2NzhpbFlvMEpkQ0x0MmhJeXJtWFRDU19WcDFsQnB6OEc5WmpYLTYyZ2NQb1lQSEZwTTcyQ0E4RXh2SVZIV2pDVVU5aUFTZEJsLVJRSXJmMUc3Z0theERfREx1OVlUeW5SU1RTZVYteHRlaWVYNnZLTE9ldTRpUmpuSkpFeWhCd0s1VzBIVW9Vcm9xaDVTSUlOWk5PWmdaWWIyN2FnNFRUXzQyZFNncDFQMEdqMllyVjVNSnhjUFl6Y0JKSF9hM2E1WGNUZUZhTzQ5N1E",
-      "title": "Timnath football will play for Colorado 3A state title in Fort Collins - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZFB0QTZqQmdYVDVUNVVFMnVxQWR3V1VDYzJYTlFJZUJkeFNqcWcyWlpjN3I0V0w2NzhpbFlvMEpkQ0x0MmhJeXJtWFRDU19WcDFsQnB6OEc5WmpYLTYyZ2NQb1lQSEZwTTcyQ0E4RXh2SVZIV2pDVVU5aUFTZEJsLVJRSXJmMUc3Z0theERfREx1OVlUeW5SU1RTZVYteHRlaWVYNnZLTE9ldTRpUmpuSkpFeWhCd0s1VzBIVW9Vcm9xaDVTSUlOWk5PWmdaWWIyN2FnNFRUXzQyZFNncDFQMEdqMllyVjVNSnhjUFl6Y0JKSF9hM2E1WGNUZUZhTzQ5N1E?oc=5",
-      "summary": "Timnath football will play for Colorado 3A state title in Fort Collins The Coloradoan",
-      "publishedAt": "2026-11-29T01:07:00.000Z",
+      "id": "CBMi4AFBVV95cUxOTzY3eDhrODU3YlNwWUZ3bmNYQkZtVVdIVU9QT0kwZTlDSlVHOVAxaTlkYl84RmVPZVJBaTREUDZwcW9hV3lsZElaZUNwU21GU1lianQxeDBuS2l2V2hraklRNXNtVmZqWmtSOE1qa3dJZHVWTXpGR3IyNUZWYktJdHRaaFp4QnE0RkhPUTV6dnZHUXpMNWo1MmlUQWFMUldEbWtkQVFka1Jva0M5V2FSeGZibkFhTTdUVHoyclpSMUlJM3FzRXNLS1I5alZ1REl2OXFhRWRocHI3cjBmSXByNQ",
+      "title": "Colorado State football captains make statement in support of Jim Mora - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTzY3eDhrODU3YlNwWUZ3bmNYQkZtVVdIVU9QT0kwZTlDSlVHOVAxaTlkYl84RmVPZVJBaTREUDZwcW9hV3lsZElaZUNwU21GU1lianQxeDBuS2l2V2hraklRNXNtVmZqWmtSOE1qa3dJZHVWTXpGR3IyNUZWYktJdHRaaFp4QnE0RkhPUTV6dnZHUXpMNWo1MmlUQWFMUldEbWtkQVFka1Jva0M5V2FSeGZibkFhTTdUVHoyclpSMUlJM3FzRXNLS1I5alZ1REl2OXFhRWRocHI3cjBmSXByNQ?oc=5",
+      "summary": "Colorado State football captains make statement in support of Jim Mora The Coloradoan",
+      "publishedAt": "2026-11-29T04:07:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131807&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
-      "title": "Free will is not an illusion and now machines offer a way to test it",
-      "link": "https://www.thebrighterside.news/post/free-will-is-not-an-illusion-and-now-machines-offer-a-way-to-test-it/",
-      "summary": "Neuroscientist Paul Verschure proposes six capacities that could explain how choices become our own. The post Free will is not an illusion and now machines offer a way to test it appeared first on The Brighter Side of News.",
-      "publishedAt": "2026-11-28T12:51:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/numbered-blocks.png?auto=webp",
+      "id": "https://www.thebrighterside.news/api/preview?id=131832&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
+      "title": "Venus and Jupiter may have helped shape an ancient 405,000-year storm cycle on Earth",
+      "link": "https://www.thebrighterside.news/post/venus-and-jupiter-may-have-helped-shape-an-ancient-405000-year-storm-cycle-on-earth/",
+      "summary": "Rocks in China’s Sichuan Basin preserve 24 million years of storm deposits that appear to cluster during a 405,000-year orbital cycle. The post Venus and Jupiter may have helped shape an ancient 405,000-year storm cycle on Earth appeared fi…",
+      "publishedAt": "2026-11-28T17:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/storm-main.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
+    },
+    {
+      "id": "CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z",
+      "title": "Longmont’s new technology board draws interest at national summit - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z?oc=5",
+      "summary": "Longmont’s new technology board draws interest at national summit Boulder Daily Camera",
+      "publishedAt": "2026-11-27T17:32:30.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
     },
     {
       "id": "https://nautil.us/?p=1287089",
@@ -2313,17 +2324,6 @@
       "category": "art"
     },
     {
-      "id": "CBMijAFBVV95cUxQX2tNZkRDamN0UUdJSTRHcXl1bG1Xdi1mWEVfUU5tUVZtaktjRFJtUXJ0c0VwTVJqRlR6WW5sdXpoNXRoaVA3RllfVnBjbVdXMXQtOGRrVEk2V0JyVGpNanJQZTNfS3VPU25zWjVENFluTExsRjlrWlZsMDhUankxTHVIOE1sTUk2WFhiQw",
-      "title": "Hundreds without power in northern Colorado for more than a day on Thanksgiving - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2tNZkRDamN0UUdJSTRHcXl1bG1Xdi1mWEVfUU5tUVZtaktjRFJtUXJ0c0VwTVJqRlR6WW5sdXpoNXRoaVA3RllfVnBjbVdXMXQtOGRrVEk2V0JyVGpNanJQZTNfS3VPU25zWjVENFluTExsRjlrWlZsMDhUankxTHVIOE1sTUk2WFhiQw?oc=5",
-      "summary": "Hundreds without power in northern Colorado for more than a day on Thanksgiving Boulder Daily Camera",
-      "publishedAt": "2026-11-27T01:04:29.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
       "id": "https://leibal.com/?p=187106",
       "title": "House FC",
       "link": "https://leibal.com/interiors/house-fc/",
@@ -2335,11 +2335,11 @@
       "category": "design"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=473556",
-      "title": "The Tennyson by Simonds Homes – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/the-tennyson-by-simonds-homes-the-local-project/",
-      "summary": "The post The Tennyson by Simonds Homes – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-26T04:59:59.000Z",
+      "id": "https://thelocalproject.com.au/?p=473681",
+      "title": "Mutina Bricks at Artedomus – Issue 22 Feature – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/mutina-bricks-at-artedomus-issue-22-feature-the-local-project/",
+      "summary": "The post Mutina Bricks at Artedomus – Issue 22 Feature – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-26T05:24:41.000Z",
       "imageUrl": null,
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
@@ -2478,6 +2478,17 @@
       "category": "ideas"
     },
     {
+      "id": "CBMieEFVX3lxTE00alBqclFCblMxM1YtcFVIM2ppSlhfOFRNS0RMb3RyZHp0Ykh2dEZzNmw4OGRkeU9UQm45eFJPbFBXYWMyaWZBb2YxUXFucS1MYTRsUF9nbjZ3bDM2T1lrRDNWa1FfNGIzVzNtLTZpLUxaci11UTJXVg",
+      "title": "LV73 by Ana Victoria Pérez-Gil | Saúl Figueroa - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00alBqclFCblMxM1YtcFVIM2ppSlhfOFRNS0RMb3RyZHp0Ykh2dEZzNmw4OGRkeU9UQm45eFJPbFBXYWMyaWZBb2YxUXFucS1MYTRsUF9nbjZ3bDM2T1lrRDNWa1FfNGIzVzNtLTZpLUxaci11UTJXVg?oc=5",
+      "summary": "LV73 by Ana Victoria Pérez-Gil | Saúl Figueroa Thisispaper",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMi3wFBVV95cUxQVkMtQVRTOFl2dm9zTDZmaEVJbW5YbkhRRGxIckIwcVRKNkhRem1XNkxuLVBCcUhWZG9BTFNBNnI2Y0VfZGNoemhLRVpFTG5aRnFIZlYwNFQ1ejB0MkFVQldIanVMYXoxZVBubWtBMDV6U2EtYk1oNmdsSXdrSW1WdXpTV0ZZUDA2cWdLVGZMZ3NQaWlmN3o0dVQzaE54TTJhOGR2VGtjbWtySGF5MkR4amIyYVl6Q0o1SDZBRFR1ZEhRN09HVlFQTUNKS3VPdjVjem9DZlVUc25HZXA1LXA4",
       "title": "New Mexico communities reel from deadly floods, tornado - The Taos News",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVkMtQVRTOFl2dm9zTDZmaEVJbW5YbkhRRGxIckIwcVRKNkhRem1XNkxuLVBCcUhWZG9BTFNBNnI2Y0VfZGNoemhLRVpFTG5aRnFIZlYwNFQ1ejB0MkFVQldIanVMYXoxZVBubWtBMDV6U2EtYk1oNmdsSXdrSW1WdXpTV0ZZUDA2cWdLVGZMZ3NQaWlmN3o0dVQzaE54TTJhOGR2VGtjbWtySGF5MkR4amIyYVl6Q0o1SDZBRFR1ZEhRN09HVlFQTUNKS3VPdjVjem9DZlVUc25HZXA1LXA4?oc=5",
@@ -2530,17 +2541,6 @@
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
-      "category": "design"
-    },
-    {
-      "id": "CBMib0FVX3lxTFBNR3RDYl9HRWxrUGRKMUtKRHUwSjVfNXdIWnpScFFRbVJmSnZ3S2VCOW55RkJsQmxmTGtodXhNYXo0N0p4Mi15ZTNmUlhQOE84X1dUd0NuVV9qVmpqaHd2bzh4RHZOYVVGdDZkQlUyQQ",
-      "title": "Arc Canary Wharf by Cake Architecture - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNR3RDYl9HRWxrUGRKMUtKRHUwSjVfNXdIWnpScFFRbVJmSnZ3S2VCOW55RkJsQmxmTGtodXhNYXo0N0p4Mi15ZTNmUlhQOE84X1dUd0NuVV9qVmpqaHd2bzh4RHZOYVVGdDZkQlUyQQ?oc=5",
-      "summary": "Arc Canary Wharf by Cake Architecture Thisispaper",
-      "publishedAt": "2025-03-31T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
       "category": "design"
     },
     {
@@ -2610,56 +2610,67 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50687817",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "link": "https://pequalnp.com/pnp",
-      "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 81 # Comments: 73",
-      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "id": "https://news.ycombinator.com/item?id=50690404",
+      "title": "Underrated reasons to be thankful VI",
+      "link": "https://dynomight.net/thanks-6/",
+      "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 91 # Comments: 32",
+      "publishedAt": "2026-11-29T18:03:47.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337304",
-      "title": "Autonomous crane system reaches 60 port machines, handles 26 container moves an hour",
-      "link": "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes",
-      "summary": "Cranes are used in ports and must often place large containers into tight slots while...",
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/IE-ABxKK-34.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "rcUDDYHJYzsdtres6surRc",
-      "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
-      "link": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
-      "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
-      "publishedAt": "2026-11-29T11:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/XvxoJrCbJaFrnQsaPmfZpg-1920-80.jpg",
+      "id": "2AAfBvLGWEGNULFY4SdFNe",
+      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+      "link": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
+      "summary": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
+      "publishedAt": "2026-11-29T14:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2h6AXnpPzC4jpkRYNmqkVm-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw",
-      "title": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw?oc=5",
-      "summary": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 The Coloradoan",
-      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "id": "https://interestingengineering.com/?p=338159",
+      "title": "5.0 magnitude earthquake shakes Los Angeles’ Manhattan Beach, triggers 40+ aftershocks",
+      "link": "https://interestingengineering.com/culture/earthquake-manhattan-beach-rattles-la",
+      "summary": "A magnitude 5 earthquake struck off the coast of Manhattan Beach, California, on Saturday morning,...",
+      "publishedAt": "2026-11-29T12:39:32.000Z",
+      "imageUrl": "https://www.youtube.com/embed/RUdrCzgjawU",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://coloradosun.com/?p=510861",
+      "title": "Out West Books mixes thriller, sci-fi and holiday horror",
+      "link": "https://coloradosun.com/2026/11/29/out-west-books-november-recommendations-2026/",
+      "summary": "Out West Books in Grand Junction recommends Carter Wilson's latest thriller, a different alien invasion and an angel's bungled assignment.",
+      "publishedAt": "2026-11-29T09:05:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2023/01/Out-West-Books-picks.png?fit=1024%2C683&amp;ssl=1",
+      "sourceId": "colorado-sun",
+      "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "CBMi1AFBVV95cUxOTW1VcWhISEdsejFfUW9xdVk3UHRKa0Y1N0I5UkRxejc1bUswVFJZYlZUbzVmTmlmbVlNRUNIWlhWZ05Nb2tpZlpISXE5b2tITm9mQ2FZQjVPY1h3bFQ1NFdEWkFzTGFORFJseHE3QUZobkdXeFdnaXY4OVd4R25ubGdYM2lrNF9WX3IxX0dSMG93R1JSal9ZcFZGQ0tjM2JEWlB4MEdpcS1JbGZ1bVh4XzRJVWtYVDI1VjRvVGVtbEZCN0VMaVVEWG9tTEJfaTZmQlhCVg",
+      "title": "Boise State scores 35 unanswered to end CSU’s season | Takeaways - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTW1VcWhISEdsejFfUW9xdVk3UHRKa0Y1N0I5UkRxejc1bUswVFJZYlZUbzVmTmlmbVlNRUNIWlhWZ05Nb2tpZlpISXE5b2tITm9mQ2FZQjVPY1h3bFQ1NFdEWkFzTGFORFJseHE3QUZobkdXeFdnaXY4OVd4R25ubGdYM2lrNF9WX3IxX0dSMG93R1JSal9ZcFZGQ0tjM2JEWlB4MEdpcS1JbGZ1bVh4XzRJVWtYVDI1VjRvVGVtbEZCN0VMaVVEWG9tTEJfaTZmQlhCVg?oc=5",
+      "summary": "Boise State scores 35 unanswered to end CSU’s season | Takeaways The Coloradoan",
+      "publishedAt": "2026-11-29T02:45:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131595&secret=cM2XMtKpK3Lj&nonce=b1d0cba8f2",
-      "title": "Tiny Alabama fossil reveals an early relative of modern scorpions",
-      "link": "https://www.thebrighterside.news/post/tiny-alabama-fossil-reveals-an-early-relative-of-modern-scorpions/",
-      "summary": "A roughly 318-million-year-old Alabama scorpion fossil preserves probable breathing openings and may be a juvenile's shed shell. The post Tiny Alabama fossil reveals an early relative of modern scorpions appeared first on The Brighter Side …",
-      "publishedAt": "2026-11-27T21:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/scorpion-1.png?auto=webp",
+      "id": "https://www.thebrighterside.news/api/preview?id=131818&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
+      "title": "Why can’t the human heart repair itself? The answer is a heartbeat away",
+      "link": "https://www.thebrighterside.news/post/why-cant-the-human-heart-repair-itself-the-answer-is-a-heartbeat-away/",
+      "summary": "When researchers temporarily reduced contraction, more heart muscle cells began copying their DNA, and some lab-grown cells divided. The post Why can’t the human heart repair itself? The answer is a heartbeat away appeared first on The Brig…",
+      "publishedAt": "2026-11-28T15:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/heartbeat-main.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -2676,14 +2687,14 @@
       "category": "science"
     },
     {
-      "id": "https://coloradosun.com/?p=511157",
-      "title": "How are local Colorado merchants are competing with AI this holiday? They’re not.",
-      "link": "https://coloradosun.com/2026/11/27/black-friday-retail-ai-sales-saturday/",
-      "summary": "Black Friday, Small Business Saturday and Cyber Monday may be marketing inventions, but the local spotlight helps",
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Wax_Trax_JS__4083-1.jpg?fit=1024%2C683&amp;ssl=1",
-      "sourceId": "colorado-sun",
-      "sourceName": "The Colorado Sun",
+      "id": "CBMiW0FVX3lxTE41UklEOUlDa0JEbjNTdWhmekZFUzYtb1d3SDlTYUtNUjI1UTFjeEoxVUR6N2JLUnZpRDExWmZKQWFwaXNlTTFlUnBhSGxSSlkwbm83SDZHTkZRYVE",
+      "title": "Sitemap - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41UklEOUlDa0JEbjNTdWhmekZFUzYtb1d3SDlTYUtNUjI1UTFjeEoxVUR6N2JLUnZpRDExWmZKQWFwaXNlTTFlUnBhSGxSSlkwbm83SDZHTkZRYVE?oc=5",
+      "summary": "Sitemap Boulder Daily Camera",
+      "publishedAt": "2026-11-27T07:43:32.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -2698,11 +2709,11 @@
       "category": "art"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=473583",
-      "title": "Bower Studios and the Art of Reflection – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/bower-studios-and-the-art-of-reflection-the-local-project/",
-      "summary": "The post Bower Studios and the Art of Reflection – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-26T04:52:27.000Z",
+      "id": "https://thelocalproject.com.au/?p=473472",
+      "title": "Pohutukawa House by NOTT Architects and Forté – Issue 22 Feature – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/pohutukawa-house-by-nott-architects-and-forte-issue-22-feature-the-local-project/",
+      "summary": "The post Pohutukawa House by NOTT Architects and Forté – Issue 22 Feature – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-26T05:18:16.000Z",
       "imageUrl": null,
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
@@ -2740,17 +2751,6 @@
       "sourceId": "leibal",
       "sourceName": "Leibal",
       "category": "design"
-    },
-    {
-      "id": "CBMickFVX3lxTE9lc0pPdTRSbnE1ZnZNa3IxNlkxVDBzQzZTb2swVFNSLWxOeDBkZlFIaWRRSXliM1Q2VlhkTkxaaXNhQ1lhYW1NZGp3TEw1QnhGeGNwZVdKd0FmbnVpYnR5Q2tZX3JfbHlGcFI5VWh0Ql8wUQ",
-      "title": "RTD launches Sundance webpage to help visitors plan their trip to Boulder - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lc0pPdTRSbnE1ZnZNa3IxNlkxVDBzQzZTb2swVFNSLWxOeDBkZlFIaWRRSXliM1Q2VlhkTkxaaXNhQ1lhYW1NZGp3TEw1QnhGeGNwZVdKd0FmbnVpYnR5Q2tZX3JfbHlGcFI5VWh0Ql8wUQ?oc=5",
-      "summary": "RTD launches Sundance webpage to help visitors plan their trip to Boulder Daily Camera",
-      "publishedAt": "2026-11-25T09:11:15.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.surfacemag.com/?p=215443",
@@ -2885,6 +2885,17 @@
       "category": "design"
     },
     {
+      "id": "CBMiYkFVX3lxTFBkNjN5X3JaaWtaVy1MRTlKR3hJUWVFSUs3RlNFd1VqQl9rMVFvbXVYbC1DYzlMcG10S2NhT1NPMzNWVW9oYnhHZ0ZpeGFPWHVieHV0WDZIbEVobEpJUmdmRWxR",
+      "title": "Tinos House by Kelly Spanou - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkNjN5X3JaaWtaVy1MRTlKR3hJUWVFSUs3RlNFd1VqQl9rMVFvbXVYbC1DYzlMcG10S2NhT1NPMzNWVW9oYnhHZ0ZpeGFPWHVieHV0WDZIbEVobEpJUmdmRWxR?oc=5",
+      "summary": "Tinos House by Kelly Spanou Thisispaper",
+      "publishedAt": "2026-08-10T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiZEFVX3lxTE1EeTAzZEhERGxDUGJwaUxnaHN4YzIyZnJib3h3WHRPekRXYTZ2dnpDYjR3Rm5UU1RwRUhHeWxQdDZTX3loR0NDU0VYMGx0eTBjNHBPR2NBYmNVVm5ybVFCSzBrcHE",
       "title": "Trae Stephens on Rebuilding the American Arsenal - Arena Magazine",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeTAzZEhERGxDUGJwaUxnaHN4YzIyZnJib3h3WHRPekRXYTZ2dnpDYjR3Rm5UU1RwRUhHeWxQdDZTX3loR0NDU0VYMGx0eTBjNHBPR2NBYmNVVm5ybVFCSzBrcHE?oc=5",
@@ -2915,17 +2926,6 @@
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
-      "category": "design"
-    },
-    {
-      "id": "CBMilAFBVV95cUxQMThuWVNETFc2UGpMUHlsUlV5XzFwZ242NzlPaVZIQ2c2QjVVRUczc2QwaUQybnpNX2JnNEtzYmRvYzVwN2RqdHAtMnI3TU9Xd1lkdWwxdjlPNndiODRrMjNnZUg3U2NJc3NiNmNUY1ZSaDlyQ05peE1QVlpsWDRDaDJHdzJURXIzRXhETkp3czRndXQw",
-      "title": "Kawamichiya Kosho-An Restaurant by td-Atelier + Endo Shorijo Design - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMThuWVNETFc2UGpMUHlsUlV5XzFwZ242NzlPaVZIQ2c2QjVVRUczc2QwaUQybnpNX2JnNEtzYmRvYzVwN2RqdHAtMnI3TU9Xd1lkdWwxdjlPNndiODRrMjNnZUg3U2NJc3NiNmNUY1ZSaDlyQ05peE1QVlpsWDRDaDJHdzJURXIzRXhETkp3czRndXQw?oc=5",
-      "summary": "Kawamichiya Kosho-An Restaurant by td-Atelier + Endo Shorijo Design Thisispaper",
-      "publishedAt": "2024-10-23T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
       "category": "design"
     },
     {
@@ -2995,56 +2995,56 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50687538",
-      "title": "Your family should have a shared two-factor authentication code",
-      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 142 # Comments: 51",
-      "publishedAt": "2026-11-29T13:02:00.000Z",
+      "id": "https://news.ycombinator.com/item?id=50690267",
+      "title": "Microplastics in household dust",
+      "link": "https://idw-online.de/en/news881452",
+      "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 106 # Comments: 129",
+      "publishedAt": "2026-11-29T17:48:42.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338131",
-      "title": "Mystery white AIM-9X Sidewinder missiles on US F-35s hint at secret stealth upgrade",
-      "link": "https://interestingengineering.com/military/mystery-white-sidewinder-missiles-f35",
-      "summary": "U.S. Air Force F-35A “Lightning II” Joint Strike Fighters in the Middle East have reportedly...",
-      "publishedAt": "2026-11-29T11:23:57.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/A-U.S.-Air-Force-F-35-Lightning-II-aircraft-conducts-operations-in-the-U.S.-Central-Command-area-of-responsibility-Nov.-14-2026.-U.S.-Air-Force-photo-by-Senior-Airman-Thomas-Hansford.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "53y4hN7BZeNe56BPfuWVF5",
-      "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-      "summary": "A SpaceX Falcon 9 rocket launched Northrop Grumman's robotic Cygnus XL freighter today (Nov. 29), sending more than 5 tons of cargo to the International Space Station.",
-      "publishedAt": "2026-11-29T11:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/T7rYLYwZ5BeEFixLQWwBBm-1920-80.jpg",
+      "id": "TLciZYUTZj65SyiXTu3pJB",
+      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+      "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
+      "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
+      "publishedAt": "2026-11-29T13:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/g2coZKRBaUhi9wcUkEio73-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "CBMi1AFBVV95cUxQS3BDdDQ0WU5Bc21maThETWFlLUszT2d4NEUwamdsOGszVVNaM09vMTIxb2dEZ1NadWNjZE9ZejBDcUVHdmpZMEpEUDZEcWRCWlYxUjAxTW4waGQwUXB1VG5ZYVoybjVBVkQ0aldjX2ppMFloNVZIb2pPVGdZMG96UTAzekZIMFp1ZUFIWWFvVE1JbC1oaUdMUFFXUXV5ajZvQUVtOWxsQy1wOWxBQ1ZGMEE4WUNhZzJrMC01LXRuZ3FBbXlXaXFWVUxuZVQzcjlfY2o5Vg",
-      "title": "Fort Collins City Council to vote on safe parking program for homeless - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS3BDdDQ0WU5Bc21maThETWFlLUszT2d4NEUwamdsOGszVVNaM09vMTIxb2dEZ1NadWNjZE9ZejBDcUVHdmpZMEpEUDZEcWRCWlYxUjAxTW4waGQwUXB1VG5ZYVoybjVBVkQ0aldjX2ppMFloNVZIb2pPVGdZMG96UTAzekZIMFp1ZUFIWWFvVE1JbC1oaUdMUFFXUXV5ajZvQUVtOWxsQy1wOWxBQ1ZGMEE4WUNhZzJrMC01LXRuZ3FBbXlXaXFWVUxuZVQzcjlfY2o5Vg?oc=5",
-      "summary": "Fort Collins City Council to vote on safe parking program for homeless The Coloradoan",
-      "publishedAt": "2026-11-28T12:03:00.000Z",
+      "id": "https://interestingengineering.com/?p=337304",
+      "title": "Autonomous crane system reaches 60 port machines, handles 26 container moves an hour",
+      "link": "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes",
+      "summary": "Cranes are used in ports and must often place large containers into tight slots while...",
+      "publishedAt": "2026-11-29T12:00:00.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/IE-ABxKK-34.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw",
+      "title": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw?oc=5",
+      "summary": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 The Coloradoan",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131359&secret=cM2XMtKpK3Lj&nonce=616ce88ef1",
-      "title": "Scientists discover a surprising link between breathing and reaction time",
-      "link": "https://www.thebrighterside.news/post/scientists-discover-a-surprising-link-between-breathing-and-reaction-time/",
-      "summary": "A study of 35 adults links breathing phase and reaction time, but does not show that changing breaths improves real-world performance. The post Scientists discover a surprising link between breathing and reaction time appeared first on The …",
-      "publishedAt": "2026-11-27T19:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/breathing-deeply.png?auto=webp",
+      "id": "https://www.thebrighterside.news/api/preview?id=131807&secret=cM2XMtKpK3Lj&nonce=6cde91f2c4",
+      "title": "Free will is not an illusion and now machines offer a way to test it",
+      "link": "https://www.thebrighterside.news/post/free-will-is-not-an-illusion-and-now-machines-offer-a-way-to-test-it/",
+      "summary": "Neuroscientist Paul Verschure proposes six capacities that could explain how choices become our own. The post Free will is not an illusion and now machines offer a way to test it appeared first on The Brighter Side of News.",
+      "publishedAt": "2026-11-28T12:51:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/numbered-blocks.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -3061,14 +3061,25 @@
       "category": "science"
     },
     {
-      "id": "https://coloradosun.com/?p=511165",
-      "title": "The $25.5M question hanging over Deion Sanders and the University of Colorado",
-      "link": "https://coloradosun.com/2026/11/27/deion-sanders-colorado-football-contract/",
-      "summary": "Come with us on a guided tour through Coach Prime’s 5-year, $54M contract",
-      "publishedAt": "2026-11-27T10:24:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2024/12/AP24245071581335.jpg?fit=1024%2C683&amp;ssl=1",
+      "id": "https://coloradosun.com/?p=511157",
+      "title": "How are local Colorado merchants are competing with AI this holiday? They’re not.",
+      "link": "https://coloradosun.com/2026/11/27/black-friday-retail-ai-sales-saturday/",
+      "summary": "Black Friday, Small Business Saturday and Cyber Monday may be marketing inventions, but the local spotlight helps",
+      "publishedAt": "2026-11-27T11:00:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Wax_Trax_JS__4083-1.jpg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "CBMijAFBVV95cUxQX2tNZkRDamN0UUdJSTRHcXl1bG1Xdi1mWEVfUU5tUVZtaktjRFJtUXJ0c0VwTVJqRlR6WW5sdXpoNXRoaVA3RllfVnBjbVdXMXQtOGRrVEk2V0JyVGpNanJQZTNfS3VPU25zWjVENFluTExsRjlrWlZsMDhUankxTHVIOE1sTUk2WFhiQw",
+      "title": "Hundreds without power in northern Colorado for more than a day on Thanksgiving - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2tNZkRDamN0UUdJSTRHcXl1bG1Xdi1mWEVfUU5tUVZtaktjRFJtUXJ0c0VwTVJqRlR6WW5sdXpoNXRoaVA3RllfVnBjbVdXMXQtOGRrVEk2V0JyVGpNanJQZTNfS3VPU25zWjVENFluTExsRjlrWlZsMDhUankxTHVIOE1sTUk2WFhiQw?oc=5",
+      "summary": "Hundreds without power in northern Colorado for more than a day on Thanksgiving Boulder Daily Camera",
+      "publishedAt": "2026-11-27T01:04:29.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -3081,6 +3092,17 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
+    },
+    {
+      "id": "https://thelocalproject.com.au/?p=473724",
+      "title": "Rows End by Retallack Thompson – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/rows-end-by-retallack-thompson-the-local-project/",
+      "summary": "The post Rows End by Retallack Thompson – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-26T05:06:52.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
     },
     {
       "id": "https://www.dwell.com/article/benfica-am-and-mr-villa-joao-tiago-aguiar-arquitectos-light-screens-e663590d",
@@ -3102,28 +3124,6 @@
       "imageUrl": null,
       "sourceId": "leibal",
       "sourceName": "Leibal",
-      "category": "design"
-    },
-    {
-      "id": "CBMiW0FVX3lxTFBjLUt6WVlPLTIxV1RwM2NNUW1lNGtkODVaYk9OeEN0ekt0dHI2NUxKckd2R25ncTlsZml0NFIxb2g1VGgzSVNBNi1ROFpBS2lXTVJjaklQbVFHbVk",
-      "title": "Sitemap - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjLUt6WVlPLTIxV1RwM2NNUW1lNGtkODVaYk9OeEN0ekt0dHI2NUxKckd2R25ncTlsZml0NFIxb2g1VGgzSVNBNi1ROFpBS2lXTVJjaklQbVFHbVk?oc=5",
-      "summary": "Sitemap Daily Camera",
-      "publishedAt": "2026-11-25T08:51:23.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
-      "id": "https://thelocalproject.com.au/?p=473309",
-      "title": "Q&A with GUIDA – Issue 22 Feature – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/qa-with-guida-issue-22-feature-the-local-project/",
-      "summary": "The post Q&A with GUIDA – Issue 22 Feature – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-25T04:57:45.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
       "category": "design"
     },
     {
@@ -3270,6 +3270,17 @@
       "category": "design"
     },
     {
+      "id": "CBMiX0FVX3lxTE1aaGM0U2FRMzZSb1VZbWcyTFdiNk12RXFyR2NFMVlWRkc3cmo0bkJWS2lQNHlIdzNtMmViX2pKeGNZRkhlV2ktcEJLcVMtSVJzeW9jLWtXc2pCTm9rRmtN",
+      "title": "Artists Atelier - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aaGM0U2FRMzZSb1VZbWcyTFdiNk12RXFyR2NFMVlWRkc3cmo0bkJWS2lQNHlIdzNtMmViX2pKeGNZRkhlV2ktcEJLcVMtSVJzeW9jLWtXc2pCTm9rRmtN?oc=5",
+      "summary": "Artists Atelier Thisispaper",
+      "publishedAt": "2026-07-28T13:05:40.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiVEFVX3lxTE55NzVxSkt3SG43RWkxQjF2OUxYa2tsU3FKVW5OSlVJMTBtZllOVDl6U01oWGVvN0M5aWFoSFFfQjFqTU1oekF1WGFFNzhLRWI3d2h2VA",
       "title": "Cold Passage - Arena Magazine",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NzVxSkt3SG43RWkxQjF2OUxYa2tsU3FKVW5OSlVJMTBtZllOVDl6U01oWGVvN0M5aWFoSFFfQjFqTU1oekF1WGFFNzhLRWI3d2h2VA?oc=5",
@@ -3300,17 +3311,6 @@
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
-      "category": "design"
-    },
-    {
-      "id": "CBMicEFVX3lxTFBkTWFqdk5xa1dvdkVVaGt0ZWpTXzlScmlPU3N5S2tGZzQwYmZDdXhRbWdSeHNhMFhDeUFfSTA2aERJM3hoLWtiSnZtNDNTWEFFa1oxRG1LR3NjYXB3M3o1RGtGT256SU9DamVoQ3RBcUw",
-      "title": "Moriyama House by Ryue Nishizawa / SANAA - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkTWFqdk5xa1dvdkVVaGt0ZWpTXzlScmlPU3N5S2tGZzQwYmZDdXhRbWdSeHNhMFhDeUFfSTA2aERJM3hoLWtiSnZtNDNTWEFFa1oxRG1LR3NjYXB3M3o1RGtGT256SU9DamVoQ3RBcUw?oc=5",
-      "summary": "Moriyama House by Ryue Nishizawa / SANAA Thisispaper",
-      "publishedAt": "2024-06-03T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
       "category": "design"
     },
     {
@@ -3369,45 +3369,56 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50687448",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "link": "https://github.com/abedegno/borland-reborn",
-      "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 106 # Comments: 34",
-      "publishedAt": "2026-11-29T12:51:39.000Z",
+      "id": "https://news.ycombinator.com/item?id=50690043",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 161 # Comments: 75",
+      "publishedAt": "2026-11-29T17:26:09.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338111",
-      "title": "AI tracks electron charge shifts missed by simulations, could aid new material design",
-      "link": "https://interestingengineering.com/science/ai-simulates-electron-movment",
-      "summary": "An electron can change how an atom behaves without moving the atom itself. In materials...",
-      "publishedAt": "2026-11-29T10:35:02.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/DynTrap.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "a62gaTKf54rgr9B9jAnF6N",
-      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
-      "link": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
-      "summary": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
-      "publishedAt": "2026-11-28T20:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2y7mfHdeJaBPWG6GtihKLg-1920-80.jpg",
+      "id": "YJpRjHvh8DSFMJHuKt4gFh",
+      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+      "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+      "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+      "publishedAt": "2026-11-29T13:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2M7DPihE29KU7cJYeukUvb-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131752&secret=cM2XMtKpK3Lj&nonce=b1d0cba8f2",
-      "title": "Whole wheat bread improves glucose tolerance, study finds",
-      "link": "https://www.thebrighterside.news/post/whole-wheat-bread-improves-glucose-tolerance-study-finds/",
-      "summary": "A 39-person trial found a lower glucose-test response after whole wheat bread, with preliminary clues involving gut bacteria. The post Whole wheat bread improves glucose tolerance, study finds appeared first on The Brighter Side of News.",
-      "publishedAt": "2026-11-27T17:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/whole-wheat-bread.png?auto=webp",
+      "id": "https://interestingengineering.com/?p=338131",
+      "title": "Mystery white AIM-9X Sidewinder missiles on US F-35s hint at secret stealth upgrade",
+      "link": "https://interestingengineering.com/military/mystery-white-sidewinder-missiles-f35",
+      "summary": "U.S. Air Force F-35A “Lightning II” Joint Strike Fighters in the Middle East have reportedly...",
+      "publishedAt": "2026-11-29T11:23:57.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/A-U.S.-Air-Force-F-35-Lightning-II-aircraft-conducts-operations-in-the-U.S.-Central-Command-area-of-responsibility-Nov.-14-2026.-U.S.-Air-Force-photo-by-Senior-Airman-Thomas-Hansford.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "CBMi1AFBVV95cUxQS3BDdDQ0WU5Bc21maThETWFlLUszT2d4NEUwamdsOGszVVNaM09vMTIxb2dEZ1NadWNjZE9ZejBDcUVHdmpZMEpEUDZEcWRCWlYxUjAxTW4waGQwUXB1VG5ZYVoybjVBVkQ0aldjX2ppMFloNVZIb2pPVGdZMG96UTAzekZIMFp1ZUFIWWFvVE1JbC1oaUdMUFFXUXV5ajZvQUVtOWxsQy1wOWxBQ1ZGMEE4WUNhZzJrMC01LXRuZ3FBbXlXaXFWVUxuZVQzcjlfY2o5Vg",
+      "title": "Fort Collins City Council to vote on safe parking program for homeless - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS3BDdDQ0WU5Bc21maThETWFlLUszT2d4NEUwamdsOGszVVNaM09vMTIxb2dEZ1NadWNjZE9ZejBDcUVHdmpZMEpEUDZEcWRCWlYxUjAxTW4waGQwUXB1VG5ZYVoybjVBVkQ0aldjX2ppMFloNVZIb2pPVGdZMG96UTAzekZIMFp1ZUFIWWFvVE1JbC1oaUdMUFFXUXV5ajZvQUVtOWxsQy1wOWxBQ1ZGMEE4WUNhZzJrMC01LXRuZ3FBbXlXaXFWVUxuZVQzcjlfY2o5Vg?oc=5",
+      "summary": "Fort Collins City Council to vote on safe parking program for homeless The Coloradoan",
+      "publishedAt": "2026-11-28T12:03:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=131595&secret=cM2XMtKpK3Lj&nonce=b1d0cba8f2",
+      "title": "Tiny Alabama fossil reveals an early relative of modern scorpions",
+      "link": "https://www.thebrighterside.news/post/tiny-alabama-fossil-reveals-an-early-relative-of-modern-scorpions/",
+      "summary": "A roughly 318-million-year-old Alabama scorpion fossil preserves probable breathing openings and may be a juvenile's shed shell. The post Tiny Alabama fossil reveals an early relative of modern scorpions appeared first on The Brighter Side …",
+      "publishedAt": "2026-11-27T21:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/scorpion-1.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -3424,25 +3435,25 @@
       "category": "science"
     },
     {
-      "id": "CBMitgFBVV95cUxQMG9pWEJTSHBPOS14NUhSWl9vcnZYOVRIRHlJcTVtakxIbDNHdExJbGNKREtxbC00SnRGb0tmSWctcnViSXRqaFp2YURLWWNPbmFxNlRNOURUUU9jcEhKZXhGOWhIdFBqOU52ei1BMHFQNXJoYnJIODhfSDE1VFRfMEpiUDZ1ZnFzNVlqSEFGRGZ3X1lwR2EyRGd2MmRvRHJRQzNreWhrdWZlRmFlT1llUTlTaGRsdw",
-      "title": "Where should I set my heat during winter in Colorado? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMG9pWEJTSHBPOS14NUhSWl9vcnZYOVRIRHlJcTVtakxIbDNHdExJbGNKREtxbC00SnRGb0tmSWctcnViSXRqaFp2YURLWWNPbmFxNlRNOURUUU9jcEhKZXhGOWhIdFBqOU52ei1BMHFQNXJoYnJIODhfSDE1VFRfMEpiUDZ1ZnFzNVlqSEFGRGZ3X1lwR2EyRGd2MmRvRHJRQzNreWhrdWZlRmFlT1llUTlTaGRsdw?oc=5",
-      "summary": "Where should I set my heat during winter in Colorado? The Coloradoan",
-      "publishedAt": "2026-11-27T12:02:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
+      "id": "https://coloradosun.com/?p=511165",
+      "title": "The $25.5M question hanging over Deion Sanders and the University of Colorado",
+      "link": "https://coloradosun.com/2026/11/27/deion-sanders-colorado-football-contract/",
+      "summary": "Come with us on a guided tour through Coach Prime’s 5-year, $54M contract",
+      "publishedAt": "2026-11-27T10:24:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2024/12/AP24245071581335.jpg?fit=1024%2C683&amp;ssl=1",
+      "sourceId": "colorado-sun",
+      "sourceName": "The Colorado Sun",
       "category": "local"
     },
     {
-      "id": "https://coloradosun.com/?p=510670",
-      "title": "Diana DeGette reflects on her loss, legacy and next chapter",
-      "link": "https://coloradosun.com/2026/11/27/diana-degette-reflects-on-loss-legacy/",
-      "summary": "DeGette, who was unseated by democratic socialist Melat Kiros in the June primary, plans to work on healthcare issues moving forward",
-      "publishedAt": "2026-11-27T10:15:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/261116-DIANA-DEGETTE-COPOLITICS-UNION-STATION-DOWNTOWN-DENVER-KEVINJBEATY-12.jpg?fit=1024%2C683&amp;ssl=1",
-      "sourceId": "colorado-sun",
-      "sourceName": "The Colorado Sun",
+      "id": "CBMikwFBVV95cUxOM3A2b1VzcVpMd1hHamptR0NYbFBxckYtV2xIT3FaSjEwaERmMmZ5SFpUbURBR0c4MkNvdlJwWXl5azJWUU5NMHVIT3VSSXc0cWlhT3NWRHFndWF3WTV2WnlZYTNQdjZqYldod0N3VU1iQVBpc04zd1UwVHFXNGVVa2h0b3dkZDgwMXQ5NnhiMkdJSzA",
+      "title": "Turkey Trot and other Boulder events for Thursday - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM3A2b1VzcVpMd1hHamptR0NYbFBxckYtV2xIT3FaSjEwaERmMmZ5SFpUbURBR0c4MkNvdlJwWXl5azJWUU5NMHVIT3VSSXc0cWlhT3NWRHFndWF3WTV2WnlZYTNQdjZqYldod0N3VU1iQVBpc04zd1UwVHFXNGVVa2h0b3dkZDgwMXQ5NnhiMkdJSzA?oc=5",
+      "summary": "Turkey Trot and other Boulder events for Thursday Boulder Daily Camera",
+      "publishedAt": "2026-11-26T18:54:40.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -3457,26 +3468,15 @@
       "category": "art"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=473263",
-      "title": "Sails and The Sundays by Basil Bangs – Issue 22 Feature – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/sails-and-the-sundays-by-basil-bangs-issue-22-feature-the-local-project/",
-      "summary": "The post Sails and The Sundays by Basil Bangs – Issue 22 Feature – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-25T04:44:08.000Z",
+      "id": "https://thelocalproject.com.au/?p=473556",
+      "title": "The Tennyson by Simonds Homes – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/the-tennyson-by-simonds-homes-the-local-project/",
+      "summary": "The post The Tennyson by Simonds Homes – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-26T04:59:59.000Z",
       "imageUrl": null,
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
       "category": "design"
-    },
-    {
-      "id": "CBMiogFBVV95cUxPYUJWV2NRcDN4S1R3Rnp2U2VGd3luVWNyT0h4eVVxWGIxSEdfWGxSU0ZkbE1mQWowVHpNWFhmN3hoS1NuX2Yxc3l4OG9JLXVhZDJRNE5LdlJRbFZlSTZVZFl2UGNiX1I2NzVXdmt2QmhBa3dmUmRJWnA5dFl4ZS00WkdXdFBhTzZFTy1MVWN5TjR6cjhBaUpDUVZTcVJ2a1Fjd2c",
-      "title": "Deion Sanders says he’s “winning life” as CU Buffs close vs. UCF - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJWV2NRcDN4S1R3Rnp2U2VGd3luVWNyT0h4eVVxWGIxSEdfWGxSU0ZkbE1mQWowVHpNWFhmN3hoS1NuX2Yxc3l4OG9JLXVhZDJRNE5LdlJRbFZlSTZVZFl2UGNiX1I2NzVXdmt2QmhBa3dmUmRJWnA5dFl4ZS00WkdXdFBhTzZFTy1MVWN5TjR6cjhBaUpDUVZTcVJ2a1Fjd2c?oc=5",
-      "summary": "Deion Sanders says he’s “winning life” as CU Buffs close vs. UCF Boulder Daily Camera",
-      "publishedAt": "2026-11-25T01:36:17.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=186918",
@@ -3644,6 +3644,17 @@
       "category": "design"
     },
     {
+      "id": "CBMibEFVX3lxTFBmRGppMzNCejVkeWVHaF84MHY5cW5YdllLd1ZNaEhsR00tbEEtLVMzamp0a0hnMmZ6X3ZBNGxENURpMU5Tci1pSzBDdjduNmRPaVNuSGdyMVp5TlZrOXRBTE5VOWUxWm9nS1dhdA",
+      "title": "Ford World Headquarters by Snøhetta - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRGppMzNCejVkeWVHaF84MHY5cW5YdllLd1ZNaEhsR00tbEEtLVMzamp0a0hnMmZ6X3ZBNGxENURpMU5Tci1pSzBDdjduNmRPaVNuSGdyMVp5TlZrOXRBTE5VOWUxWm9nS1dhdA?oc=5",
+      "summary": "Ford World Headquarters by Snøhetta Thisispaper",
+      "publishedAt": "2026-07-27T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiY0FVX3lxTE5CTWFORmZqNE1Tb1l3bzUwZlNKdUR0bHFqbGxUZUtSMk9mdk9wV1IwMUowdVF1WmJFUElIREczS0dTWXJvak1ueFpyZmRGR3FiNnVyRnhBaWVzUXRwT3F4akpocw",
       "title": "Build Your Own Frontier - Arena Magazine",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CTWFORmZqNE1Tb1l3bzUwZlNKdUR0bHFqbGxUZUtSMk9mdk9wV1IwMUowdVF1WmJFUElIREczS0dTWXJvak1ueFpyZmRGR3FiNnVyRnhBaWVzUXRwT3F4akpocw?oc=5",
@@ -3685,17 +3696,6 @@
       "imageUrl": "https://assemblepapers.com.au/assemblepapers/wp-content/uploads/2024/05/14042024_assemble_assemblepapers_birrarungmarr_jacintakeefe_0-jpg5_-1200x800.jpg",
       "sourceId": "assemble-papers",
       "sourceName": "Assemble Papers",
-      "category": "design"
-    },
-    {
-      "id": "CBMic0FVX3lxTE9oLUo1ajhKMnBUNEJ5by1IQTVsaGZWNVJvazJxRm5jNVJMTnVrdDB5REFCTmp6UmY0d1g3UjNHN05kMHlpaERSOFlMQ0hmSkRUSmY1R2lnVllKLWRvTm94ZEVieHdDYTZaNXRXS3hRNmIwVFE",
-      "title": "Meridiano by Tatsuro Miki and Axel Vervoordt - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oLUo1ajhKMnBUNEJ5by1IQTVsaGZWNVJvazJxRm5jNVJMTnVrdDB5REFCTmp6UmY0d1g3UjNHN05kMHlpaERSOFlMQ0hmSkRUSmY1R2lnVllKLWRvTm94ZEVieHdDYTZaNXRXS3hRNmIwVFE?oc=5",
-      "summary": "Meridiano by Tatsuro Miki and Axel Vervoordt Thisispaper",
-      "publishedAt": "2024-04-09T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
       "category": "design"
     },
     {
@@ -3743,56 +3743,56 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50687017",
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "link": "https://danilafe.com/blog/verifiable_language/",
-      "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 49 # Comments: 16",
-      "publishedAt": "2026-11-29T11:37:24.000Z",
+      "id": "https://news.ycombinator.com/item?id=50689903",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 176 # Comments: 64",
+      "publishedAt": "2026-11-29T17:12:02.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=338120",
-      "title": "US ally’s 1,300-mile show of naval power forces Russia to rethink its overseas defenses",
-      "link": "https://interestingengineering.com/military/us-allys-forces-russia-rethink-overseas-defense",
-      "summary": "Russia is reportedly on the hunt for the Ukrainian drone mothership used to strike some...",
-      "publishedAt": "2026-11-29T10:08:10.000Z",
-      "imageUrl": "https://www.youtube.com/embed/hCDDpOT9YoY",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "4GLRshM4CCkPhggnf2sns3",
-      "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
-      "link": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
-      "summary": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
-      "publishedAt": "2026-11-28T17:35:14.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/jYg73A8cgtnFKDQM8fX2D9-1920-80.jpg",
+      "id": "rcUDDYHJYzsdtres6surRc",
+      "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
+      "link": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
+      "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
+      "publishedAt": "2026-11-29T11:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/XvxoJrCbJaFrnQsaPmfZpg-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131507&secret=cM2XMtKpK3Lj&nonce=b1d0cba8f2",
-      "title": "Planet X2: A hidden world twice Earth’s mass could be lurking beyond Neptune",
-      "link": "https://www.thebrighterside.news/post/planet-x2-a-hidden-world-twice-earths-mass-could-be-lurking-beyond-neptune/",
-      "summary": "Planet X2 simulations explain several distant orbital patterns, but survey mismatches remain and no planet has been detected. The post Planet X2: A hidden world twice Earth’s mass could be lurking beyond Neptune appeared first on The Bright…",
-      "publishedAt": "2026-11-27T15:44:34.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/x-1.webp?auto=webp",
+      "id": "https://interestingengineering.com/?p=338111",
+      "title": "AI tracks electron charge shifts missed by simulations, could aid new material design",
+      "link": "https://interestingengineering.com/science/ai-simulates-electron-movment",
+      "summary": "An electron can change how an atom behaves without moving the atom itself. In materials...",
+      "publishedAt": "2026-11-29T10:35:02.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/DynTrap.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=131359&secret=cM2XMtKpK3Lj&nonce=616ce88ef1",
+      "title": "Scientists discover a surprising link between breathing and reaction time",
+      "link": "https://www.thebrighterside.news/post/scientists-discover-a-surprising-link-between-breathing-and-reaction-time/",
+      "summary": "A study of 35 adults links breathing phase and reaction time, but does not show that changing breaths improves real-world performance. The post Scientists discover a surprising link between breathing and reaction time appeared first on The …",
+      "publishedAt": "2026-11-27T19:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/breathing-deeply.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
     },
     {
-      "id": "https://coloradosun.com/?p=511160",
-      "title": "Drew Litton: Black Friday in Pittsburgh",
-      "link": "https://coloradosun.com/2026/11/27/drew-litton-denver-broncos-aaron-rodgers-mike-mccarthy-black-friday/",
-      "summary": "Cartoonist Drew Litton sees the Denver Broncos having to, um, adjust after Aaron Rodgers and the Pittsburgh Steelers basically imploded.",
-      "publishedAt": "2026-11-27T09:10:00.000Z",
-      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/11-27-26-Drew-Litton.jpg?fit=1024%2C698&amp;ssl=1",
+      "id": "https://coloradosun.com/?p=510670",
+      "title": "Diana DeGette reflects on her loss, legacy and next chapter",
+      "link": "https://coloradosun.com/2026/11/27/diana-degette-reflects-on-loss-legacy/",
+      "summary": "DeGette, who was unseated by democratic socialist Melat Kiros in the June primary, plans to work on healthcare issues moving forward",
+      "publishedAt": "2026-11-27T10:15:00.000Z",
+      "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/261116-DIANA-DEGETTE-COPOLITICS-UNION-STATION-DOWNTOWN-DENVER-KEVINJBEATY-12.jpg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
@@ -3820,6 +3820,28 @@
       "category": "local"
     },
     {
+      "id": "CBMiogFBVV95cUxPbF9YMHBmUHJwbFNFZ3NVZ1REVlFxLWYzaW9lTE5XZ2RVZ2lKRzVJdkZ4S3hITFdMTERVMmlQMEdWRmc0UEJZZE9LX05HdG9CVzdBSGc5LWs3NW1tQlJCaWhCTEpHZjA1eEx4a2l5UkNyQkpwUGZELWRWNmxESWN4ZUczajVxdl9RWGxBa0FOYnRNTDB4UUJOakQ1ZmtxMExZUWc",
+      "title": "A different way to think about homelessness this giving season (Opinion) - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbF9YMHBmUHJwbFNFZ3NVZ1REVlFxLWYzaW9lTE5XZ2RVZ2lKRzVJdkZ4S3hITFdMTERVMmlQMEdWRmc0UEJZZE9LX05HdG9CVzdBSGc5LWs3NW1tQlJCaWhCTEpHZjA1eEx4a2l5UkNyQkpwUGZELWRWNmxESWN4ZUczajVxdl9RWGxBa0FOYnRNTDB4UUJOakQ1ZmtxMExZUWc?oc=5",
+      "summary": "A different way to think about homelessness this giving season (Opinion) Boulder Daily Camera",
+      "publishedAt": "2026-11-26T14:57:18.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
+      "id": "https://thelocalproject.com.au/?p=473583",
+      "title": "Bower Studios and the Art of Reflection – The Local Project",
+      "link": "https://thelocalproject.com.au/articles/bower-studios-and-the-art-of-reflection-the-local-project/",
+      "summary": "The post Bower Studios and the Art of Reflection – The Local Project appeared first on The Local Project.",
+      "publishedAt": "2026-11-26T04:52:27.000Z",
+      "imageUrl": null,
+      "sourceId": "the-local-project",
+      "sourceName": "The Local Project",
+      "category": "design"
+    },
+    {
       "id": "6b076c047ac6807126674680",
       "title": "King Crimson Co-Founder Michael Giles Dies at 84",
       "link": "https://pitchfork.com/story/king-crimson-co-founder-michael-giles-dies-at-84/",
@@ -3831,17 +3853,6 @@
       "category": "art"
     },
     {
-      "id": "https://thelocalproject.com.au/?p=347716",
-      "title": "Daddy Cool by Pattern Studio – Book Feature – The Local Project",
-      "link": "https://thelocalproject.com.au/articles/daddy-cool-by-pattern-studio-book-20-feature-the-local-project/",
-      "summary": "The post Daddy Cool by Pattern Studio – Book Feature – The Local Project appeared first on The Local Project.",
-      "publishedAt": "2026-11-25T04:00:02.000Z",
-      "imageUrl": null,
-      "sourceId": "the-local-project",
-      "sourceName": "The Local Project",
-      "category": "design"
-    },
-    {
       "id": "https://www.dwell.com/article/tucker-ssdh-renovated-warehouse-industrial-home-d47a316c",
       "title": "An Industrial Garage Door Hides a Luminous, Airy Home in Melbourne",
       "link": "https://www.dwell.com/article/tucker-ssdh-renovated-warehouse-industrial-home-d47a316c",
@@ -3851,17 +3862,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMikAFBVV95cUxNa2RMWmQ2ZmR6VWZfMXhLd3ZxNkh4SmJWLThJd3gzVDlJb2I4R0FqUEM3Ulh0OWhzYTRSazhnZGM5WlI0cVBIQVJoWXRwZjF5SWFPTDJHX2VUU1BJTC1FbWVRajBFeEhGc0RKTmhabjBUOHl2bEpYdldwZ3BXaHFaRnZhTTU2aGstZExaYm5UXzI",
-      "title": "After contentious loss of Space Command, Colorado officials hope for fresh start by seeking new academy - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa2RMWmQ2ZmR6VWZfMXhLd3ZxNkh4SmJWLThJd3gzVDlJb2I4R0FqUEM3Ulh0OWhzYTRSazhnZGM5WlI0cVBIQVJoWXRwZjF5SWFPTDJHX2VUU1BJTC1FbWVRajBFeEhGc0RKTmhabjBUOHl2bEpYdldwZ3BXaHFaRnZhTTU2aGstZExaYm5UXzI?oc=5",
-      "summary": "After contentious loss of Space Command, Colorado officials hope for fresh start by seeking new academy Daily Camera",
-      "publishedAt": "2026-11-24T17:24:46.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=186894",
@@ -4029,6 +4029,17 @@
       "category": "ideas"
     },
     {
+      "id": "CBMiZkFVX3lxTE83RWlCdHVCNXVPR2VuOU5Zd3VtXzZoZHphT2QxVGtXTEl5VTZ4R3ZHS1EyeU81TmQ2ZDFXWWhFT3lxQ1pLc0FRQ2k5ZmFOcXR6YkMtY1hvbVJGYzhOZUR2Zi1vUGN5dw",
+      "title": "Selected works by Christopher Postlewaite - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83RWlCdHVCNXVPR2VuOU5Zd3VtXzZoZHphT2QxVGtXTEl5VTZ4R3ZHS1EyeU81TmQ2ZDFXWWhFT3lxQ1pLc0FRQ2k5ZmFOcXR6YkMtY1hvbVJGYzhOZUR2Zi1vUGN5dw?oc=5",
+      "summary": "Selected works by Christopher Postlewaite Thisispaper",
+      "publishedAt": "2026-06-24T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiwwFBVV95cUxNR1d5cGR1bVF3dk1kOF9zWWVVNXEwYUVuU0FoWmNwQ2d1UmxkTWV6UnhmdVdJYkVVbW8tMTYzSHlFcWFHSHlfU09obDVOeGhvMm90bkdwLUJaRGZpLUszN1ZqYnhzbG1wUDFTWGU5UGpIVjRGWU4yVHdVWFctQkNUVEVpM1YtSDhwZVVfWkFIY2ppc01Jc2dSaFdISU5FanhsYmJNdHFJQ0dZTXNGalVnQ1BGVDBSSU8yV09Ld1hwRFBSdGM",
       "title": "Colorado gray wolf captured in NM - The Taos News",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1d5cGR1bVF3dk1kOF9zWWVVNXEwYUVuU0FoWmNwQ2d1UmxkTWV6UnhmdVdJYkVVbW8tMTYzSHlFcWFHSHlfU09obDVOeGhvMm90bkdwLUJaRGZpLUszN1ZqYnhzbG1wUDFTWGU5UGpIVjRGWU4yVHdVWFctQkNUVEVpM1YtSDhwZVVfWkFIY2ppc01Jc2dSaFdISU5FanhsYmJNdHFJQ0dZTXNGalVnQ1BGVDBSSU8yV09Ld1hwRFBSdGM?oc=5",
@@ -4059,17 +4070,6 @@
       "imageUrl": "https://assemblepapers.com.au/assemblepapers/wp-content/uploads/2024/05/14042024_assemble_assemblepapers_urbangardens_krystaltorre_03-1200x979.jpg",
       "sourceId": "assemble-papers",
       "sourceName": "Assemble Papers",
-      "category": "design"
-    },
-    {
-      "id": "CBMiZkFVX3lxTFBucW13a05fMjZvRV9MLU5ZdzNOc3ZOUHJwWDZRUmpoLUdEbWNlVmFTZlZralZSdlRKTjdRRlNJeFhLV2RJWXhqWTh2M0VQdE5UWktBMVVkdi1xMVFRLV9Hc0k5bG9mZw",
-      "title": "The Water by Hiroshi Sambuichi at Cisternerne - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBucW13a05fMjZvRV9MLU5ZdzNOc3ZOUHJwWDZRUmpoLUdEbWNlVmFTZlZralZSdlRKTjdRRlNJeFhLV2RJWXhqWTh2M0VQdE5UWktBMVVkdi1xMVFRLV9Hc0k5bG9mZw?oc=5",
-      "summary": "The Water by Hiroshi Sambuichi at Cisternerne Thisispaper",
-      "publishedAt": "2023-11-02T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
       "category": "design"
     },
     {
@@ -4117,23 +4117,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50686688",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 414 # Comments: 204",
-      "publishedAt": "2026-11-29T10:46:31.000Z",
+      "id": "https://news.ycombinator.com/item?id=50689816",
+      "title": "If you want failover to work well, use it often",
+      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 232 # Comments: 63",
+      "publishedAt": "2026-11-29T17:02:54.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "LrKmHGLNiAXWdKUXkcxSSY",
-      "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-      "link": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
-      "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
-      "publishedAt": "2026-11-28T15:52:43.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/xr568D4eUtv25E3xkR4JPH-1920-80.jpg",
+      "id": "53y4hN7BZeNe56BPfuWVF5",
+      "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "summary": "A SpaceX Falcon 9 rocket launched Northrop Grumman's robotic Cygnus XL freighter today (Nov. 29), sending more than 5 tons of cargo to the International Space Station.",
+      "publishedAt": "2026-11-29T11:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/T7rYLYwZ5BeEFixLQWwBBm-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -4150,6 +4150,17 @@
       "category": "local"
     },
     {
+      "id": "CBMijgFBVV95cUxNbHNrbmRUZHY4OC01M09KMFVYcm11cndhSGI5ajN0ajJucHNKVVBhZ3VNMHUtNWQ4Vk5BYU81T1RtWXI5Snh5SjBZcnpoX05jYkdoQWNyNE9BanlIbGlEZkk5OVVZZUxYZU5iSnJhbEdpOUcwb2J2QmZKVFhETWJMMjIzaG1HVGxYVzNUZ2FR",
+      "title": "Giving thanks with ‘one heart and voice by the whole American people’ (Editorial) - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHNrbmRUZHY4OC01M09KMFVYcm11cndhSGI5ajN0ajJucHNKVVBhZ3VNMHUtNWQ4Vk5BYU81T1RtWXI5Snh5SjBZcnpoX05jYkdoQWNyNE9BanlIbGlEZkk5OVVZZUxYZU5iSnJhbEdpOUcwb2J2QmZKVFhETWJMMjIzaG1HVGxYVzNUZ2FR?oc=5",
+      "summary": "Giving thanks with ‘one heart and voice by the whole American people’ (Editorial) Boulder Daily Camera",
+      "publishedAt": "2026-11-26T11:32:42.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "6b075ba078b1273b01619cb7",
       "title": "Duran Duran’s Andy Taylor Dies at 65",
       "link": "https://pitchfork.com/story/duran-durans-andy-taylor-dies-at-65/",
@@ -4159,17 +4170,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "CBMiqAFBVV95cUxQUWszSEZWMldCNDdHQmR2ckNrS2lLdVhxRERaaTV1T2UtdzBLeEpJWFRsVmI1SGFQbWxFcGpZZ015S3NUQnd5SVZKMi1RQVMtTzhwTDVtTHYweVFKaDFLSkE5WUk3Zlgyc3pNejhQZmFXOWR0RHF6bHBna0ZNcTVqRmxtbG1ocXFIUU1sazY5WldTbFlVSlpkaGVYR1QxU3EyVzdva1ZHTjg",
-      "title": "Well, Colorado, you got what you wanted. Now own the results. (Opinion) - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWszSEZWMldCNDdHQmR2ckNrS2lLdVhxRERaaTV1T2UtdzBLeEpJWFRsVmI1SGFQbWxFcGpZZ015S3NUQnd5SVZKMi1RQVMtTzhwTDVtTHYweVFKaDFLSkE5WUk3Zlgyc3pNejhQZmFXOWR0RHF6bHBna0ZNcTVqRmxtbG1ocXFIUU1sazY5WldTbFlVSlpkaGVYR1QxU3EyVzdva1ZHTjg?oc=5",
-      "summary": "Well, Colorado, you got what you wanted. Now own the results. (Opinion) Boulder Daily Camera",
-      "publishedAt": "2026-11-24T15:35:46.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.dwell.com/article/who-needs-doors-not-this-two-level-cabin-in-slovakia-b3d3d2ac",
@@ -4271,6 +4271,17 @@
       "category": "ideas"
     },
     {
+      "id": "CBMiYEFVX3lxTE9DWHZoUWFha2dLRzVUN0Q3RGRMUUdFTktWeHR4X3FTUzk0VElILWM3dnVtRno5Q1dPXzVZX3pNTkh0MllDNURNNjBNS2NrYW1NWS1GTjBJTzh4b3o0QmxRdA",
+      "title": "Casas da Quinta de Cima - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DWHZoUWFha2dLRzVUN0Q3RGRMUUdFTktWeHR4X3FTUzk0VElILWM3dnVtRno5Q1dPXzVZX3pNTkh0MllDNURNNjBNS2NrYW1NWS1GTjBJTzh4b3o0QmxRdA?oc=5",
+      "summary": "Casas da Quinta de Cima Thisispaper",
+      "publishedAt": "2026-05-28T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiW0FVX3lxTFBNMWhkVTRPaU5pYXJfdnNTOTRfRjdaYWpWLXV6V2JiaDRFdHFsSnJmSWpvR2Vlcl9vcklqWXZvX2FlMFA0cmZzOWE4OU9mdV9OZXVEUjdPaDM4OFE",
       "title": "FOX Home by Yara Lysiuk - New Norm Magazine",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMWhkVTRPaU5pYXJfdnNTOTRfRjdaYWpWLXV6V2JiaDRFdHFsSnJmSWpvR2Vlcl9vcklqWXZvX2FlMFA0cmZzOWE4OU9mdV9OZXVEUjdPaDM4OFE?oc=5",
@@ -4293,17 +4304,6 @@
       "category": "local"
     },
     {
-      "id": "CBMiZ0FVX3lxTE56SHE5RXRVaHJxWlNyUF82aHhEeVd3Q0JnS09aaXJ3YnNwRll3RElET1NBODQ0b01TbVpnZFltX3ZqMGdnallTenc4aUhGUmFiUi0tc1FkUUZzNlozaU1vSlo2QWFjYUE",
-      "title": "Chichu Art Museum by Tadao Ando - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56SHE5RXRVaHJxWlNyUF82aHhEeVd3Q0JnS09aaXJ3YnNwRll3RElET1NBODQ0b01TbVpnZFltX3ZqMGdnallTenc4aUhGUmFiUi0tc1FkUUZzNlozaU1vSlo2QWFjYUE?oc=5",
-      "summary": "Chichu Art Museum by Tadao Ando Thisispaper",
-      "publishedAt": "2022-11-17T08:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "CBMiZ0FVX3lxTE9JMlhTU1NJeXFmVzA0cHZGX1IzcGJPT3ZUNkNFekZrVHBuM2FpYlFWUkFiakltVlNMYkdLemozWWU5czBsRk05c2FlaXpPeTJJN3FsdzgzelZ0bDdKQ3BueE9HaE5yRkE",
       "title": "The After Series: Till Death Do Us Part - Headspace",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMlhTU1NJeXFmVzA0cHZGX1IzcGJPT3ZUNkNFekZrVHBuM2FpYlFWUkFiakltVlNMYkdLemozWWU5czBsRk05c2FlaXpPeTJJN3FsdzgzelZ0bDdKQ3BueE9HaE5yRkE?oc=5",
@@ -4315,23 +4315,23 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50686603",
-      "title": "Domes",
-      "link": "https://www.shelterpub.com/domes",
-      "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 31 # Comments: 10",
-      "publishedAt": "2026-11-29T10:27:46.000Z",
+      "id": "https://news.ycombinator.com/item?id=50689469",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "link": "https://bbenchoff.com/pages/Salesforce.html",
+      "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 63 # Comments: 24",
+      "publishedAt": "2026-11-29T16:32:52.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "ncLW24ogec7YtVff9nbpUb",
-      "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-      "link": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-      "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
-      "publishedAt": "2026-11-28T15:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
+      "id": "a62gaTKf54rgr9B9jAnF6N",
+      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
+      "link": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
+      "summary": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2y7mfHdeJaBPWG6GtihKLg-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -4348,6 +4348,17 @@
       "category": "local"
     },
     {
+      "id": "CBMiygFBVV95cUxOcHdfbUpNcERteHZGOV9Ycm9JMVRpUlVPbEs0MFBsZW9oQ0ZENHJkaW9HeUxueE81Z3lDUjQ2V09lOFdGaHFlZ2lnVnU3UjhCZWR6NTE0WG5tVHBnUXJheTl6cXFIR3plY2xmeW9rUkNLanJfWDhiNEg2QXkyWmo1TlJUUEJZNkptenduT1p0TmwtNW9wY0NQdDBwRkRkUzllVlhlaENLemNraGRhc1BrbzdES3RCUVNQbmVCSnhzb3lEVmNhSmpUMkl3",
+      "title": "Centennial State Ballet to host 15th annual sensory-friendly mini ‘Nutcracker’ and tea party - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcHdfbUpNcERteHZGOV9Ycm9JMVRpUlVPbEs0MFBsZW9oQ0ZENHJkaW9HeUxueE81Z3lDUjQ2V09lOFdGaHFlZ2lnVnU3UjhCZWR6NTE0WG5tVHBnUXJheTl6cXFIR3plY2xmeW9rUkNLanJfWDhiNEg2QXkyWmo1TlJUUEJZNkptenduT1p0TmwtNW9wY0NQdDBwRkRkUzllVlhlaENLemNraGRhc1BrbzdES3RCUVNQbmVCSnhzb3lEVmNhSmpUMkl3?oc=5",
+      "summary": "Centennial State Ballet to host 15th annual sensory-friendly mini ‘Nutcracker’ and tea party Boulder Daily Camera",
+      "publishedAt": "2026-11-25T22:23:21.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "6b071b73c72a3d92d4ca21b6",
       "title": "Bradford Cox Reveals Autism Diagnosis",
       "link": "https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
@@ -4357,17 +4368,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "CBMihgFBVV95cUxNeDNMSlVNN1FNRmpGWmpZOHhVSkJxb0RXVjdVNEdCdmZVdXF6RjRKZEdTSS1pUU5vcE1jZkV1N1V0TGd4a0NZZGFDaTFRQm9OUnN4LW5TUnd6VDNxWWlHVHZHUERmSkZJeGhVbGw0b1ZvSU82RHRKZWthY2pneEZvbDBFTklEdw",
-      "title": "Joseph Williams joins short list of CU Buffs’ 1,000-yard receivers - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDNMSlVNN1FNRmpGWmpZOHhVSkJxb0RXVjdVNEdCdmZVdXF6RjRKZEdTSS1pUU5vcE1jZkV1N1V0TGd4a0NZZGFDaTFRQm9OUnN4LW5TUnd6VDNxWWlHVHZHUERmSkZJeGhVbGw0b1ZvSU82RHRKZWthY2pneEZvbDBFTklEdw?oc=5",
-      "summary": "Joseph Williams joins short list of CU Buffs’ 1,000-yard receivers Daily Camera",
-      "publishedAt": "2026-11-24T02:13:57.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.dwell.com/article/before-and-after-b6-apartment-renovation-studio-sarolta-huttle-budapest-hungary-cecf1b62",
@@ -4469,6 +4469,17 @@
       "category": "ideas"
     },
     {
+      "id": "CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR",
+      "title": "A Potter's Studio by Piercy&Company - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR?oc=5",
+      "summary": "A Potter's Studio by Piercy&Company Thisispaper",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiVEFVX3lxTE5IbnpWMWpoSkVncUVEZGx4U2JRUTROTGlaRERWLTJUQjhhZWRSeGFycllwNW5UOGNTWVFtRlNhSy02aXRIaWtCa3JrenUtMG9ab2lZWg",
       "title": "Pantheone Audio - New Norm Magazine",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IbnpWMWpoSkVncUVEZGx4U2JRUTROTGlaRERWLTJUQjhhZWRSeGFycllwNW5UOGNTWVFtRlNhSy02aXRIaWtCa3JrenUtMG9ab2lZWg?oc=5",
@@ -4491,17 +4502,6 @@
       "category": "local"
     },
     {
-      "id": "CBMiTEFVX3lxTE5OYUxLc2tudDY3UzR0WHFRWEYtVWtKS3hTYXVjTFJrVVVrc0pVVlVaSV9LUXVUR2o1ZlN1YU01dG8yUGxxR2hPWjVRNS0",
-      "title": "Milan Guide - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OYUxLc2tudDY3UzR0WHFRWEYtVWtKS3hTYXVjTFJrVVVrc0pVVlVaSV9LUXVUR2o1ZlN1YU01dG8yUGxxR2hPWjVRNS0?oc=5",
-      "summary": "Milan Guide Thisispaper",
-      "publishedAt": "2022-08-13T13:19:01.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
-      "category": "design"
-    },
-    {
       "id": "CBMiYkFVX3lxTFBEdXBfd1ZWN2JxWTV6UmhzcW9iRDNfRGJnS1ZsTmpFTFpuVlpLQXA4N3A2YksxR2xxaW5YaWphQ0YzeERzMXB1bXlLLURFZmQxeFNzZjFuVFNZYW5FTXZZNWh3",
       "title": "The secret life of silence - Headspace",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEdXBfd1ZWN2JxWTV6UmhzcW9iRDNfRGJnS1ZsTmpFTFpuVlpLQXA4N3A2YksxR2xxaW5YaWphQ0YzeERzMXB1bXlLLURFZmQxeFNzZjFuVFNZYW5FTXZZNWh3?oc=5",
@@ -4513,23 +4513,23 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50686078",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 132 # Comments: 69",
-      "publishedAt": "2026-11-29T08:37:49.000Z",
+      "id": "https://news.ycombinator.com/item?id=50689389",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 267 # Comments: 72",
+      "publishedAt": "2026-11-29T16:24:27.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "uKn8TWiiEpZSV39C7mYRQD",
-      "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
-      "link": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
-      "summary": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
-      "publishedAt": "2026-11-28T14:45:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/6bfowbmzsVru9t4VcottmS-1920-80.jpg",
+      "id": "4GLRshM4CCkPhggnf2sns3",
+      "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+      "link": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+      "summary": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
+      "publishedAt": "2026-11-28T17:35:14.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/jYg73A8cgtnFKDQM8fX2D9-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -4543,6 +4543,17 @@
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
+      "id": "CBMimgFBVV95cUxOTWRrSXVsSlJOU0RiY3JRZ2MwdXNvc1dYWmJ6WWxhUzRkd1RXZ29Wa2tRSUVNWjFvY0hrU21GSFFzSmNXUElNTGliQWxYV1VuLU12TDZMMzNQenR5TjNlbk5fMVU2SVlxZ0o1NVZSREtfbFBfclhxZ28zYmViVXdXVVpaTWtQelJhMWJUeEI3RUZZMG1iZEhlcWZn",
+      "title": "Fix the Electoral College, but not like this (Opinion) - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWRrSXVsSlJOU0RiY3JRZ2MwdXNvc1dYWmJ6WWxhUzRkd1RXZ29Wa2tRSUVNWjFvY0hrU21GSFFzSmNXUElNTGliQWxYV1VuLU12TDZMMzNQenR5TjNlbk5fMVU2SVlxZ0o1NVZSREtfbFBfclhxZ28zYmViVXdXVVpaTWtQelJhMWJUeEI3RUZZMG1iZEhlcWZn?oc=5",
+      "summary": "Fix the Electoral College, but not like this (Opinion) Boulder Daily Camera",
+      "publishedAt": "2026-11-25T14:57:09.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -4566,17 +4577,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMidEFVX3lxTFBTUTFKSV9NRVh0b0xoeDNCbnJoc3Ata2FHNnlwbGxabVBGUWdMT1NxckJZR0NlZ1RKSFp5NWlDVnJoWFFYQXBFLVRhYUVPRFVVa1daRElrYlZMenJWcHdHakZUT0FxRXliZzFJV2xRR3VQZHlo",
-      "title": "Mead football rolls past Evergreen and into 3A semifinals - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTUTFKSV9NRVh0b0xoeDNCbnJoc3Ata2FHNnlwbGxabVBGUWdMT1NxckJZR0NlZ1RKSFp5NWlDVnJoWFFYQXBFLVRhYUVPRFVVa1daRElrYlZMenJWcHdHakZUT0FxRXliZzFJV2xRR3VQZHlo?oc=5",
-      "summary": "Mead football rolls past Evergreen and into 3A semifinals Boulder Daily Camera",
-      "publishedAt": "2026-11-23T01:21:58.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=87361",
@@ -4667,6 +4667,17 @@
       "category": "ideas"
     },
     {
+      "id": "CBMijAFBVV95cUxNUV9ZVUU5eXhoQl8zYlR3dWNGczZUOUplSjlOT1JJNmhVaXU2aERXWXp2cFowNERabHA1VFZmY3NfRHdRa2NvdDVfSTRMUDlSVHE1QjRhZWZfelZxUHN4WE0zOE1iNE5maFFwM0dTdm0xRUVoTkwwbnE4RW1UZnQzanhpTnphcmlxNzVUNg",
+      "title": "Sayama Lakeside Cemetery Community Hall by Hiroshi Nakamura & NAP - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUV9ZVUU5eXhoQl8zYlR3dWNGczZUOUplSjlOT1JJNmhVaXU2aERXWXp2cFowNERabHA1VFZmY3NfRHdRa2NvdDVfSTRMUDlSVHE1QjRhZWZfelZxUHN4WE0zOE1iNE5maFFwM0dTdm0xRUVoTkwwbnE4RW1UZnQzanhpTnphcmlxNzVUNg?oc=5",
+      "summary": "Sayama Lakeside Cemetery Community Hall by Hiroshi Nakamura & NAP Thisispaper",
+      "publishedAt": "2025-06-17T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "thisispaper",
+      "sourceName": "This is Paper",
+      "category": "design"
+    },
+    {
       "id": "CBMiZ0FVX3lxTE8tYk5ZU0JzYTFob2tNOUxVazZEX0YxYnJMblpUT1RodTRqSE9aTnl5dTZmUVEwdVVkQmhVNzk5Wnh2YkhZUUVLM0NnUkQ0V1VPM0NDQVFvM0pBNEtqYWlQVUptQ1J1MFU",
       "title": "PNY in Reims, France by Rudy Guénaire - New Norm Magazine",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tYk5ZU0JzYTFob2tNOUxVazZEX0YxYnJMblpUT1RodTRqSE9aTnl5dTZmUVEwdVVkQmhVNzk5Wnh2YkhZUUVLM0NnUkQ0V1VPM0NDQVFvM0pBNEtqYWlQVUptQ1J1MFU?oc=5",
@@ -4675,17 +4686,6 @@
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
-      "category": "design"
-    },
-    {
-      "id": "CBMiUkFVX3lxTE9hOXJtZE43U25nZnZiTVpkLVIxbWpVd0trWnR6ZlBTZkc1Y2ItUTliZHI1Z2JmMjZxdmU3ajMxbnRVY05lVEJOeGJESkZLRG03Y0E",
-      "title": "Barcelona Guide - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hOXJtZE43U25nZnZiTVpkLVIxbWpVd0trWnR6ZlBTZkc1Y2ItUTliZHI1Z2JmMjZxdmU3ajMxbnRVY05lVEJOeGJESkZLRG03Y0E?oc=5",
-      "summary": "Barcelona Guide Thisispaper",
-      "publishedAt": "2021-10-05T11:49:25.000Z",
-      "imageUrl": null,
-      "sourceId": "thisispaper",
-      "sourceName": "This is Paper",
       "category": "design"
     },
     {
