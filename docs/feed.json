@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:45:28.803Z",
+  "generatedAt": "2026-11-29T08:19:31.460Z",
   "sources": [
     {
       "id": "read-something-great",
@@ -22,8 +22,8 @@
       "name": "Philosophy Now",
       "siteUrl": "https://philosophynow.org",
       "category": "ideas",
-      "status": "error",
-      "error": "fetch failed"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "dense-discovery",
@@ -126,8 +126,8 @@
       "name": "Daily Stoic",
       "siteUrl": "https://dailystoic.com",
       "category": "ideas",
-      "status": "error",
-      "error": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "the-marginalian",
@@ -300,15 +300,59 @@
   ],
   "articles": [
     {
-      "id": "https://news.ycombinator.com/item?id=50682897",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "link": "https://github.com/Zabaca/peat",
-      "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 16 # Comments: 4",
-      "publishedAt": "2026-11-28T22:39:20.000Z",
+      "id": "https://news.ycombinator.com/item?id=50685643",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "link": "https://arxiv.org/abs/2609.37693",
+      "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 21 # Comments: 4",
+      "publishedAt": "2026-11-29T06:58:25.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
+    },
+    {
+      "id": "CBMikwJBVV95cUxPbTZSVDBka2dfUXNWVkdCWjg3R3hLcUtyWnRSemNNUkwxbFJRUUdZNmZ6TmxORk9kSTJXbDVzclByWHdlVmVSWkw5ckRROEpGNWdYbFFNaEI3WWRPUXItdlpydkRkRUZNTXRfRENIM05kc0tZQ1pKR0N6WWxlSWxMaXNzSEoxWTBRak8wTGVxUDZueV85TXhPazNwd3ByRHpnT1VIeWw0aVZmcnM3c2RMUndHOXo2eEtIR3VTVUk0dGNHdWlMVllMaXNMMEFCMjYzbk9fMkEzbzA5U0YwRUdxdFZsNmZ6S1pJTXpkdk5IRlhyVDFOSDQzNnJhZE5XQS02TFNhVlFpdTZ4cEZweW1LZVNsQQ",
+      "title": "State champs, again! Best sights from Wellington football repeat title - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbTZSVDBka2dfUXNWVkdCWjg3R3hLcUtyWnRSemNNUkwxbFJRUUdZNmZ6TmxORk9kSTJXbDVzclByWHdlVmVSWkw5ckRROEpGNWdYbFFNaEI3WWRPUXItdlpydkRkRUZNTXRfRENIM05kc0tZQ1pKR0N6WWxlSWxMaXNzSEoxWTBRak8wTGVxUDZueV85TXhPazNwd3ByRHpnT1VIeWw0aVZmcnM3c2RMUndHOXo2eEtIR3VTVUk0dGNHdWlMVllMaXNMMEFCMjYzbk9fMkEzbzA5U0YwRUdxdFZsNmZ6S1pJTXpkdk5IRlhyVDFOSDQzNnJhZE5XQS02TFNhVlFpdTZ4cEZweW1LZVNsQQ?oc=5",
+      "summary": "State champs, again! Best sights from Wellington football repeat title The Coloradoan",
+      "publishedAt": "2026-11-29T04:51:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
+      "id": "592f50cde972aa38417253de",
+      "title": "The Beach Boys’ Mike Love Dies at 85",
+      "link": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+      "summary": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades",
+      "publishedAt": "2026-11-29T04:48:23.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b0bb0fb68882ac63da1457c/master/pass/GettyImages-73906715.jpg",
+      "sourceId": "pitchfork",
+      "sourceName": "Pitchfork",
+      "category": "art"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=336752",
+      "title": "What melting sea ice reveals about the Arctic’s unusually rapid warming",
+      "link": "https://interestingengineering.com/science/what-melting-sea-ice-reveals-about-the-arctic",
+      "summary": "Sea ice expands across the Arctic Ocean each winter and retreats as temperatures rise in...",
+      "publishedAt": "2026-11-29T04:41:21.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/new-glacier.png",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "CBMilwFBVV95cUxOTnJZQ1FQTWJMbkVxeF9ueGlCMy00QUM4S1EzcmVpejYtRWNHdUdjd2s3UTdaZFdoU0xGNG1qc0NyZl9qcTR1eGtESmtlSG5lY2doWUZpYXEyRFJoVEl2cmRhRDBPQUNSam4xT0hJUUNCYk9sM1NKZXp4V0xVWFZyYmtzeDZBdE1rV3N1VW8zaHNSRlJ3NUlz",
+      "title": "Rooney: CU Buffs’ rout of UCF shouldn’t influence Deion Sanders’ fate (column) - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnJZQ1FQTWJMbkVxeF9ueGlCMy00QUM4S1EzcmVpejYtRWNHdUdjd2s3UTdaZFdoU0xGNG1qc0NyZl9qcTR1eGtESmtlSG5lY2doWUZpYXEyRFJoVEl2cmRhRDBPQUNSam4xT0hJUUNCYk9sM1NKZXp4V0xVWFZyYmtzeDZBdE1rV3N1VW8zaHNSRlJ3NUlz?oc=5",
+      "summary": "Rooney: CU Buffs’ rout of UCF shouldn’t influence Deion Sanders’ fate (column) Boulder Daily Camera",
+      "publishedAt": "2026-11-29T03:27:31.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
     },
     {
       "id": "a62gaTKf54rgr9B9jAnF6N",
@@ -333,17 +377,6 @@
       "category": "general"
     },
     {
-      "id": "https://interestingengineering.com/?p=337886",
-      "title": "US ally’s 45 drones targeted Russia as NATO ‘flying radar’ orbits nearby",
-      "link": "https://interestingengineering.com/military/nato-e3-sentry-patrols-baltic-airspace",
-      "summary": "A NATO Boeing E-3A Sentry airborne early warning and control (AWACS) aircraft patrolled Baltic airspace...",
-      "publishedAt": "2026-11-28T18:46:21.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-flying-radar.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
       "id": "https://nautil.us/?p=1287047",
       "title": "Heat Can Kill. It Can Also Heal",
       "link": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
@@ -353,17 +386,6 @@
       "sourceId": "nautilus",
       "sourceName": "Nautilus",
       "category": "science"
-    },
-    {
-      "id": "CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw",
-      "title": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw?oc=5",
-      "summary": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 The Coloradoan",
-      "publishedAt": "2026-11-28T15:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
     },
     {
       "id": "https://minimalissimo.com/articles/single-family-home-light-01",
@@ -410,17 +432,6 @@
       "category": "ideas"
     },
     {
-      "id": "6b0462903d08ab0a4b79fbc3",
-      "title": "La Ola Nocturna: Experimental Songs & Deviant Pop From the Spanish ’80s",
-      "link": "https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/",
-      "summary": "The third in a series dedicated to the Spanish pop vanguard of the 1980s captures a moment when Franco’s dictatorship gave way to an explosion of youthful creativity across post-punk, new wave, and more.",
-      "publishedAt": "2026-11-28T05:00:00.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b04602d03ced2e43b60b771/master/pass/La%20Ola%20Nocturna.jpg",
-      "sourceId": "pitchfork",
-      "sourceName": "Pitchfork",
-      "category": "art"
-    },
-    {
       "id": "https://www.themarginalian.org/?p=88284",
       "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
       "link": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
@@ -430,17 +441,6 @@
       "sourceId": "the-marginalian",
       "sourceName": "The Marginalian",
       "category": "ideas"
-    },
-    {
-      "id": "CBMihAFBVV95cUxNdlp1dW5nR3lYUGtzdU9QMEJwRVJMaFF6X29pRHlXRE1LWkZxeXlmOWdpQWFLZkRIM05xT0VUUXVEM1F5SW5aeUJ2VkgwZ0Z3Q1VhY0ZYWU5WMWk0eEZ4QlByaVhwd0RySzJDR2ttOU1VcVNUWnY4aGI5MHZ3QlBaTnNmUFo",
-      "title": "CU Buffs close against UCF with Deion Sanders’ future the bigger question - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlp1dW5nR3lYUGtzdU9QMEJwRVJMaFF6X29pRHlXRE1LWkZxeXlmOWdpQWFLZkRIM05xT0VUUXVEM1F5SW5aeUJ2VkgwZ0Z3Q1VhY0ZYWU5WMWk0eEZ4QlByaVhwd0RySzJDR2ttOU1VcVNUWnY4aGI5MHZ3QlBaTnNmUFo?oc=5",
-      "summary": "CU Buffs close against UCF with Deion Sanders’ future the bigger question Daily Camera",
-      "publishedAt": "2026-11-28T01:01:49.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "CBMimAJBVV95cUxQeU0wdVVIOUU2OHMxekFCMkxXR2F2SmNQSWE4LUNLa09RS3JGWmNpNnBJMDJDbGtvZm8xSDc2LTZrdXl2dWZfU2FWcWVBaTNoOWpvOVdqQS00VGNNSXRfTFpMdjV0N1BPQlp3RjNxd19WVXM0R2ROUEMxV0Via0lUNGhfc0VxQWFnVlR0dGVfeURsOGVhenlMX3J6dFFjamNFYlBHWm1ZV2taLXFFaVFjMkdOeWJUWmNYMTk2QzN6TVM2SHl1Y0JVbWRwdGlSRlBTTVRTakNQenZCNnBqcGNDNXpnQ29GZmlEYVZNNWE5aTdzSGZBOENpM2ctZFBzbDktRUZ1Y0phdnBJejVKNUwySGkzLURzdy1t",
@@ -685,23 +685,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50682862",
-      "title": "Leaked Rosstat data reveals 500k Russian war dead",
-      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-      "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 68 # Comments: 40",
-      "publishedAt": "2026-11-28T22:36:06.000Z",
+      "id": "https://news.ycombinator.com/item?id=50685334",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 38 # Comments: 6",
+      "publishedAt": "2026-11-29T05:43:28.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=336742",
-      "title": "Could 4,400 square miles of Sahara solar power entire continents?",
-      "link": "https://interestingengineering.com/culture/could-4400-square-miles-of-sahara-solar-power-entire-continents",
-      "summary": "A terawatt of solar panels in the Sahara could generate more electricity in a year...",
-      "publishedAt": "2026-11-28T18:33:21.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Solar-farm-2.jpg",
+      "id": "https://interestingengineering.com/?p=337179",
+      "title": "Inside physical AI in 2026: How machines learned to reason and act in the real world",
+      "link": "https://interestingengineering.com/ai-robotics/physical-ai-gave-machines-eyes-touch",
+      "summary": "For the past several years, artificial intelligence lived primarily inside chat windows and data centers,...",
+      "publishedAt": "2026-11-29T03:12:15.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-FPhysical-AI.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -729,6 +729,17 @@
       "category": "general"
     },
     {
+      "id": "CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw",
+      "title": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0pydWQycmpiZlFMMG1jbkwySkZrQjFKNUNnaDV6aUp1U2htMkZPNGFfbFZxTjJJUjN4Nl9EWXBzLWhXam9NaXlkcHRqREw3cjB5ODh5SEtYVm9OaHNvczVycFI0VVhXWGVMRUwxMld2V0NRZlF5YnNqSmpqaTVLTnNKblBpX3RnNGJrZ2Jia0ZadUtYMUlHLTRnUWRnYjZ2YV9DR0Y1VGtDX1pDQ2MxTkEtNW1jQ2ZUOExWZ0pRWEtuWmdCbUxxQ2UtSEZ2MlpvMjJPbTh0eVQza0VpUHNYM3c2dWpCdGQ1VjkwcGxia1lxX040NlltUw?oc=5",
+      "summary": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13 The Coloradoan",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287107",
       "title": "Astronomers Have Found a Star System That “Should Not Exist”",
       "link": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/",
@@ -740,6 +751,28 @@
       "category": "science"
     },
     {
+      "id": "6b0462903d08ab0a4b79fbc3",
+      "title": "La Ola Nocturna: Experimental Songs & Deviant Pop From the Spanish ’80s",
+      "link": "https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/",
+      "summary": "The third in a series dedicated to the Spanish pop vanguard of the 1980s captures a moment when Franco’s dictatorship gave way to an explosion of youthful creativity across post-punk, new wave, and more.",
+      "publishedAt": "2026-11-28T05:00:00.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b04602d03ced2e43b60b771/master/pass/La%20Ola%20Nocturna.jpg",
+      "sourceId": "pitchfork",
+      "sourceName": "Pitchfork",
+      "category": "art"
+    },
+    {
+      "id": "CBMihAFBVV95cUxNdlp1dW5nR3lYUGtzdU9QMEJwRVJMaFF6X29pRHlXRE1LWkZxeXlmOWdpQWFLZkRIM05xT0VUUXVEM1F5SW5aeUJ2VkgwZ0Z3Q1VhY0ZYWU5WMWk0eEZ4QlByaVhwd0RySzJDR2ttOU1VcVNUWnY4aGI5MHZ3QlBaTnNmUFo",
+      "title": "CU Buffs close against UCF with Deion Sanders’ future the bigger question - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlp1dW5nR3lYUGtzdU9QMEJwRVJMaFF6X29pRHlXRE1LWkZxeXlmOWdpQWFLZkRIM05xT0VUUXVEM1F5SW5aeUJ2VkgwZ0Z3Q1VhY0ZYWU5WMWk0eEZ4QlByaVhwd0RySzJDR2ttOU1VcVNUWnY4aGI5MHZ3QlBaTnNmUFo?oc=5",
+      "summary": "CU Buffs close against UCF with Deion Sanders’ future the bigger question Boulder Daily Camera",
+      "publishedAt": "2026-11-28T01:01:49.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://www.themarginalian.org/?p=85190",
       "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
       "link": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
@@ -749,39 +782,6 @@
       "sourceId": "the-marginalian",
       "sourceName": "The Marginalian",
       "category": "ideas"
-    },
-    {
-      "id": "CBMinAFBVV95cUxPWU04WUotdFFPMWxUZ2NzS2V2NDE3NXFhVkRTbnFzbnE0Y3B4d05vOHoydzMwYUNncjVBTlJrTUttWWU5UjJFVzlIazl3THVnQkFxdmlvajBsQS1PV2VPdjBmNkdGVXpreUdUajZKeDVRWTNObmVuS3NmWmZSc05fcEFqREZPTGhHUGhEN04tOEZoV09PcEp5czNNSGE",
-      "title": "Tempo's Top Five - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWU04WUotdFFPMWxUZ2NzS2V2NDE3NXFhVkRTbnFzbnE0Y3B4d05vOHoydzMwYUNncjVBTlJrTUttWWU5UjJFVzlIazl3THVnQkFxdmlvajBsQS1PV2VPdjBmNkdGVXpreUdUajZKeDVRWTNObmVuS3NmWmZSc05fcEFqREZPTGhHUGhEN04tOEZoV09PcEp5czNNSGE?oc=5",
-      "summary": "Tempo's Top Five The Taos News",
-      "publishedAt": "2026-11-27T18:26:20.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
-      "id": "CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z",
-      "title": "Longmont’s new technology board draws interest at national summit - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z?oc=5",
-      "summary": "Longmont’s new technology board draws interest at national summit Daily Camera",
-      "publishedAt": "2026-11-27T17:32:30.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
-      "id": "6b09acc3eb7aa855c5578128",
-      "title": "Olivia Rodrigo Delivers Another Christmas Song",
-      "link": "https://pitchfork.com/story/olivia-rodrigo-delivers-another-christmas-song/",
-      "summary": "Listen to “Miss This Christmas”",
-      "publishedAt": "2026-11-27T16:47:24.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b09b2b2114076789c0bb78f/master/pass/Olivia%20Rodrigo%20-%20miss%20this%20christmas%20-%20AMO%20Art.png",
-      "sourceId": "pitchfork",
-      "sourceName": "Pitchfork",
-      "category": "art"
     },
     {
       "id": "https://leibal.com/?p=187124",
@@ -804,17 +804,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMitgFBVV95cUxQMG9pWEJTSHBPOS14NUhSWl9vcnZYOVRIRHlJcTVtakxIbDNHdExJbGNKREtxbC00SnRGb0tmSWctcnViSXRqaFp2YURLWWNPbmFxNlRNOURUUU9jcEhKZXhGOWhIdFBqOU52ei1BMHFQNXJoYnJIODhfSDE1VFRfMEpiUDZ1ZnFzNVlqSEFGRGZ3X1lwR2EyRGd2MmRvRHJRQzNreWhrdWZlRmFlT1llUTlTaGRsdw",
-      "title": "Where should I set my heat during winter in Colorado? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMG9pWEJTSHBPOS14NUhSWl9vcnZYOVRIRHlJcTVtakxIbDNHdExJbGNKREtxbC00SnRGb0tmSWctcnViSXRqaFp2YURLWWNPbmFxNlRNOURUUU9jcEhKZXhGOWhIdFBqOU52ei1BMHFQNXJoYnJIODhfSDE1VFRfMEpiUDZ1ZnFzNVlqSEFGRGZ3X1lwR2EyRGd2MmRvRHJRQzNreWhrdWZlRmFlT1llUTlTaGRsdw?oc=5",
-      "summary": "Where should I set my heat during winter in Colorado? The Coloradoan",
-      "publishedAt": "2026-11-27T12:02:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
     },
     {
       "id": "https://www.mindful.org/?p=669961",
@@ -858,6 +847,17 @@
       "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2024/12/AP24245071581335.jpg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "CBMi4wFBVV95cUxOZl9RRkJrN0hYb0RlazVyVHo5Y2Zwd01yU0hTWElHbFVKM1UycUVjSjV0aVJ5eWpTMUluYVhRQkhHOHpPdENjdFItSm9NYkR6UnhvUWl5VUh6NnhBMk90MzNtZFhDVVdteXk2SjA0LVpWQ2hkY2V5cVZIVi1nU1ZSRExFYllKWlBBdWRMdktnbVpNbUFlUTVBRWZ1dVE1bmxLRVpyREtRMjVXYk43OUNkVy1yM0JXbk4yejhJSVk1M3ZxWUg1RmI4REhjQkJqM3pnc29kZXdtVU1JNmdpOVBzNk8tUQ",
+      "title": "Inside VinFast's Net-Zero Climate Commitment - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZl9RRkJrN0hYb0RlazVyVHo5Y2Zwd01yU0hTWElHbFVKM1UycUVjSjV0aVJ5eWpTMUluYVhRQkhHOHpPdENjdFItSm9NYkR6UnhvUWl5VUh6NnhBMk90MzNtZFhDVVdteXk2SjA0LVpWQ2hkY2V5cVZIVi1nU1ZSRExFYllKWlBBdWRMdktnbVpNbUFlUTVBRWZ1dVE1bmxLRVpyREtRMjVXYk43OUNkVy1yM0JXbk4yejhJSVk1M3ZxWUg1RmI4REhjQkJqM3pnc29kZXdtVU1JNmdpOVBzNk8tUQ?oc=5",
+      "summary": "Inside VinFast's Net-Zero Climate Commitment The Taos News",
+      "publishedAt": "2026-11-27T04:22:00.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
       "category": "local"
     },
     {
@@ -1070,23 +1070,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50682659",
-      "title": "PocketBase has moved off GitHub",
-      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 104 # Comments: 43",
-      "publishedAt": "2026-11-28T22:12:15.000Z",
+      "id": "https://news.ycombinator.com/item?id=50685172",
+      "title": "An Update from Lapham's Quarterly",
+      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 33 # Comments: 0",
+      "publishedAt": "2026-11-29T05:08:56.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337990",
-      "title": "China test-fires world’s first jet afterburner that uses metal powder as fuel",
-      "link": "https://interestingengineering.com/innovation/chinese-engineers-ground-test-metal-powder-fueled-afterburner-jet-engines",
-      "summary": "Researchers at Nanchang Hangkong University in eastern China have completed a ground ignition test of...",
-      "publishedAt": "2026-11-28T17:47:13.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-Metal-powder-jet-fuel-.jpg",
+      "id": "https://interestingengineering.com/?p=338078",
+      "title": "7 medical robots changing modern healthcare from surgery to hospital logistics",
+      "link": "https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare",
+      "summary": "Robotic systems have moved well beyond rigid industrial cages and into operating rooms, bronchoscopy suites,...",
+      "publishedAt": "2026-11-29T02:59:45.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-Medical-Robots.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -1136,26 +1136,37 @@
       "category": "ideas"
     },
     {
-      "id": "CBMi3wFBVV95cUxQWmRmMlZkQk5SSHpQRnN1UWtKeGFZWlJQYW9JTUI3NC1JNWF5ajZvUGRvOVpveFctY2FOUlRQQU44MVhfaUJPSXQ5cTlRUjVTRlREVHMtSmd3Q1QtYXdURWw1TGZEa0FWMzJkX3g4WjhFMElQNjMxR2FPbGN2UmVySmhRaEhIT0p6eXF1OUtfU1J1akc0M2ozbDFTXzJaYnppMTVZSkZncXBTelhuSHVRT3lCMGliLUVpX3M0NWJiUXBDRmRQY2NYbnZKYVAzMXZKZGFwZkxiaGtYeUVLRDNj",
-      "title": "Two distinctly different sounds at Mary’s Place in December - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmRmMlZkQk5SSHpQRnN1UWtKeGFZWlJQYW9JTUI3NC1JNWF5ajZvUGRvOVpveFctY2FOUlRQQU44MVhfaUJPSXQ5cTlRUjVTRlREVHMtSmd3Q1QtYXdURWw1TGZEa0FWMzJkX3g4WjhFMElQNjMxR2FPbGN2UmVySmhRaEhIT0p6eXF1OUtfU1J1akc0M2ozbDFTXzJaYnppMTVZSkZncXBTelhuSHVRT3lCMGliLUVpX3M0NWJiUXBDRmRQY2NYbnZKYVAzMXZKZGFwZkxiaGtYeUVLRDNj?oc=5",
-      "summary": "Two distinctly different sounds at Mary’s Place in December The Taos News",
-      "publishedAt": "2026-11-27T18:26:18.000Z",
+      "id": "CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z",
+      "title": "Longmont’s new technology board draws interest at national summit - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZExYUTNURmUzRGExQzJMTWE2dmFWOEU2N1RCYmNWcFZtbllWNlFaSEs5X3lZdFo0bEp5SWtjamVYM0RfT3FKQmdzdzY2ei0wVE5CVFlJLU8tTFBDQmNldk42MDJVVHIyUEhadmZZNlk0Si1Z?oc=5",
+      "summary": "Longmont’s new technology board draws interest at national summit Boulder Daily Camera",
+      "publishedAt": "2026-11-27T17:32:30.000Z",
       "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
-      "id": "6b09a473c27b6bf7f70b8b9e",
-      "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
-      "link": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
-      "summary": "The group’s co-founding guitarist says doctors gave him a “40% chance of survival”",
-      "publishedAt": "2026-11-27T15:58:32.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b09a81b08af8f45c0997288/master/pass/killers-dave-keunig-stroke.jpg",
+      "id": "6b09acc3eb7aa855c5578128",
+      "title": "Olivia Rodrigo Delivers Another Christmas Song",
+      "link": "https://pitchfork.com/story/olivia-rodrigo-delivers-another-christmas-song/",
+      "summary": "Listen to “Miss This Christmas”",
+      "publishedAt": "2026-11-27T16:47:24.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b09b2b2114076789c0bb78f/master/pass/Olivia%20Rodrigo%20-%20miss%20this%20christmas%20-%20AMO%20Art.png",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
+    },
+    {
+      "id": "CBMitgFBVV95cUxQMG9pWEJTSHBPOS14NUhSWl9vcnZYOVRIRHlJcTVtakxIbDNHdExJbGNKREtxbC00SnRGb0tmSWctcnViSXRqaFp2YURLWWNPbmFxNlRNOURUUU9jcEhKZXhGOWhIdFBqOU52ei1BMHFQNXJoYnJIODhfSDE1VFRfMEpiUDZ1ZnFzNVlqSEFGRGZ3X1lwR2EyRGd2MmRvRHJRQzNreWhrdWZlRmFlT1llUTlTaGRsdw",
+      "title": "Where should I set my heat during winter in Colorado? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMG9pWEJTSHBPOS14NUhSWl9vcnZYOVRIRHlJcTVtakxIbDNHdExJbGNKREtxbC00SnRGb0tmSWctcnViSXRqaFp2YURLWWNPbmFxNlRNOURUUU9jcEhKZXhGOWhIdFBqOU52ei1BMHFQNXJoYnJIODhfSDE1VFRfMEpiUDZ1ZnFzNVlqSEFGRGZ3X1lwR2EyRGd2MmRvRHJRQzNreWhrdWZlRmFlT1llUTlTaGRsdw?oc=5",
+      "summary": "Where should I set my heat during winter in Colorado? The Coloradoan",
+      "publishedAt": "2026-11-27T12:02:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=187395",
@@ -1177,28 +1188,6 @@
       "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/261116-DIANA-DEGETTE-COPOLITICS-UNION-STATION-DOWNTOWN-DENVER-KEVINJBEATY-12.jpg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
-      "category": "local"
-    },
-    {
-      "id": "CBMijAFBVV95cUxQX2tNZkRDamN0UUdJSTRHcXl1bG1Xdi1mWEVfUU5tUVZtaktjRFJtUXJ0c0VwTVJqRlR6WW5sdXpoNXRoaVA3RllfVnBjbVdXMXQtOGRrVEk2V0JyVGpNanJQZTNfS3VPU25zWjVENFluTExsRjlrWlZsMDhUankxTHVIOE1sTUk2WFhiQw",
-      "title": "Hundreds without power in northern Colorado for more than a day on Thanksgiving - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2tNZkRDamN0UUdJSTRHcXl1bG1Xdi1mWEVfUU5tUVZtaktjRFJtUXJ0c0VwTVJqRlR6WW5sdXpoNXRoaVA3RllfVnBjbVdXMXQtOGRrVEk2V0JyVGpNanJQZTNfS3VPU25zWjVENFluTExsRjlrWlZsMDhUankxTHVIOE1sTUk2WFhiQw?oc=5",
-      "summary": "Hundreds without power in northern Colorado for more than a day on Thanksgiving Boulder Daily Camera",
-      "publishedAt": "2026-11-27T01:04:29.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
-      "id": "CBMi8wFBVV95cUxQTFNRRzNGTklDMkwtM3dZcV93RFJtWDZSRjNhNnZwUkJQRG1pYnV2WnFnMk50SjV3eTg1a1Bza3JTcWRlSFhSdEhqUTRsQ2VqTHpRanc5VHRyQmszazVSTkY3SW1ONW91azBFSUJPSnk4Tmk1bTlSeU0tcGIyNlJ3V3pmTktOU3huSFQzcTB5ZHhPSUZFalB4UURlRjZuWGE0NkJqZXJyRlpCcjRTYmVqNHhFTEdobzFldGFob0NBS19xTW9vZFM4OG0wRUJuSnRjODQxR1BweFRrMzdSQXZHbTRWLURlWGNiQkRCOEw5U0gtUXc",
-      "title": "CSU football coach's actions draw ire of ex-AD, other former players - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTFNRRzNGTklDMkwtM3dZcV93RFJtWDZSRjNhNnZwUkJQRG1pYnV2WnFnMk50SjV3eTg1a1Bza3JTcWRlSFhSdEhqUTRsQ2VqTHpRanc5VHRyQmszazVSTkY3SW1ONW91azBFSUJPSnk4Tmk1bTlSeU0tcGIyNlJ3V3pmTktOU3huSFQzcTB5ZHhPSUZFalB4UURlRjZuWGE0NkJqZXJyRlpCcjRTYmVqNHhFTEdobzFldGFob0NBS19xTW9vZFM4OG0wRUJuSnRjODQxR1BweFRrMzdSQXZHbTRWLURlWGNiQkRCOEw5U0gtUXc?oc=5",
-      "summary": "CSU football coach's actions draw ire of ex-AD, other former players The Coloradoan",
-      "publishedAt": "2026-11-26T16:21:40.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -1266,6 +1255,17 @@
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
       "category": "design"
+    },
+    {
+      "id": "CBMi1AFBVV95cUxPMzN0Zk93UndrVzZ3Y2hCSVM2VTR3MXBKQUlNeEVyTmxBeGFUc3Y0MGVpaVI4Rk8wSjRjUG1YOHRuRlRZZDA0OF8zWWlPdmIzQjczT2FUblJiakNob2ZRdEp6clZ5bzhtMHJoQ1RZOG80UXc1YUdUdjRVUHdxMEZxRFNQRU1EX2pELWhyNWhUZHM0Z2RXM3BDN1h2OEVjSUJzeWFWUGpfN3lhaVFJajBJeTdocXlrWmNIMjRCOWpNNFFXeUJpVTBaMEpDblRPX3BrS0ZyYw",
+      "title": "Governor releases universal child care blueprint - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzN0Zk93UndrVzZ3Y2hCSVM2VTR3MXBKQUlNeEVyTmxBeGFUc3Y0MGVpaVI4Rk8wSjRjUG1YOHRuRlRZZDA0OF8zWWlPdmIzQjczT2FUblJiakNob2ZRdEp6clZ5bzhtMHJoQ1RZOG80UXc1YUdUdjRVUHdxMEZxRFNQRU1EX2pELWhyNWhUZHM0Z2RXM3BDN1h2OEVjSUJzeWFWUGpfN3lhaVFJajBJeTdocXlrWmNIMjRCOWpNNFFXeUJpVTBaMEpDblRPX3BrS0ZyYw?oc=5",
+      "summary": "Governor releases universal child care blueprint The Taos News",
+      "publishedAt": "2026-11-25T16:28:26.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://www.surfacemag.com/?p=215458",
@@ -1455,23 +1455,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50682432",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "link": "https://trost.co/venndetta/",
-      "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ …",
-      "publishedAt": "2026-11-28T21:47:13.000Z",
+      "id": "https://news.ycombinator.com/item?id=50685105",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "link": "https://github.com/petabyt/clanker-rkqemu",
+      "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 24 # Comments: 6",
+      "publishedAt": "2026-11-29T04:52:21.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337970",
-      "title": "Chinese automaker GAC shows new EV battery pack that survives hand grenade detonation",
-      "link": "https://interestingengineering.com/energy/gac-unveils-magazine-battery",
-      "summary": "Chinese automaker GAC Group has unveiled its third-generation Magazine Battery 3.0, also marketed domestically as...",
-      "publishedAt": "2026-11-28T16:52:12.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-B-attery-china-GAC.jpg",
+      "id": "https://interestingengineering.com/?p=338082",
+      "title": "China puts stealth fighter, regional airliner on display; showcases effort to build aircraft industry",
+      "link": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
+      "summary": "China is using its 16th China International Aviation and Aerospace Exhibition in Zhuhai to showcase...",
+      "publishedAt": "2026-11-29T02:10:21.000Z",
+      "imageUrl": "https://www.youtube.com/embed/XGC5zh6gMco",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -1510,12 +1510,12 @@
       "category": "science"
     },
     {
-      "id": "6b09969edf8d438a240c6d7b",
-      "title": "Pz’ Recruits Don Toliver for New Song “Subliminals”",
-      "link": "https://pitchfork.com/story/pz-recruits-don-toliver-for-new-song-subliminals/",
-      "summary": "The Georgia model-turned-rapper seals a big year off the back of No Turning Back",
-      "publishedAt": "2026-11-27T15:08:48.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b099bd2c27b6bf7f70b8b94/master/pass/pz-don-toliver.jpg",
+      "id": "6b09a473c27b6bf7f70b8b9e",
+      "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
+      "link": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
+      "summary": "The group’s co-founding guitarist says doctors gave him a “40% chance of survival”",
+      "publishedAt": "2026-11-27T15:58:32.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b09a81b08af8f45c0997288/master/pass/killers-dave-keunig-stroke.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
@@ -1543,17 +1543,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMi4wFBVV95cUxOZl9RRkJrN0hYb0RlazVyVHo5Y2Zwd01yU0hTWElHbFVKM1UycUVjSjV0aVJ5eWpTMUluYVhRQkhHOHpPdENjdFItSm9NYkR6UnhvUWl5VUh6NnhBMk90MzNtZFhDVVdteXk2SjA0LVpWQ2hkY2V5cVZIVi1nU1ZSRExFYllKWlBBdWRMdktnbVpNbUFlUTVBRWZ1dVE1bmxLRVpyREtRMjVXYk43OUNkVy1yM0JXbk4yejhJSVk1M3ZxWUg1RmI4REhjQkJqM3pnc29kZXdtVU1JNmdpOVBzNk8tUQ",
-      "title": "Inside VinFast's Net-Zero Climate Commitment - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZl9RRkJrN0hYb0RlazVyVHo5Y2Zwd01yU0hTWElHbFVKM1UycUVjSjV0aVJ5eWpTMUluYVhRQkhHOHpPdENjdFItSm9NYkR6UnhvUWl5VUh6NnhBMk90MzNtZFhDVVdteXk2SjA0LVpWQ2hkY2V5cVZIVi1nU1ZSRExFYllKWlBBdWRMdktnbVpNbUFlUTVBRWZ1dVE1bmxLRVpyREtRMjVXYk43OUNkVy1yM0JXbk4yejhJSVk1M3ZxWUg1RmI4REhjQkJqM3pnc29kZXdtVU1JNmdpOVBzNk8tUQ?oc=5",
-      "summary": "Inside VinFast's Net-Zero Climate Commitment The Taos News",
-      "publishedAt": "2026-11-27T04:22:00.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
       "id": "CBMikwFBVV95cUxOM3A2b1VzcVpMd1hHamptR0NYbFBxckYtV2xIT3FaSjEwaERmMmZ5SFpUbURBR0c4MkNvdlJwWXl5azJWUU5NMHVIT3VSSXc0cWlhT3NWRHFndWF3WTV2WnlZYTNQdjZqYldod0N3VU1iQVBpc04zd1UwVHFXNGVVa2h0b3dkZDgwMXQ5NnhiMkdJSzA",
       "title": "Turkey Trot and other Boulder events for Thursday - Daily Camera",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM3A2b1VzcVpMd1hHamptR0NYbFBxckYtV2xIT3FaSjEwaERmMmZ5SFpUbURBR0c4MkNvdlJwWXl5azJWUU5NMHVIT3VSSXc0cWlhT3NWRHFndWF3WTV2WnlZYTNQdjZqYldod0N3VU1iQVBpc04zd1UwVHFXNGVVa2h0b3dkZDgwMXQ5NnhiMkdJSzA?oc=5",
@@ -1565,11 +1554,11 @@
       "category": "local"
     },
     {
-      "id": "CBMi9AFBVV95cUxPWUdOTEM5TmwwWFhGTVU0SllnN05UUE1hdFhiRW1iTXdLWXVCQlExaWQzODdvem5kRlMxeUJydFVTM3dTWkttX0UxX2ZGRXJwZVNpMnkxRWEzTFF6aUNCYjVlREZCSmZreXNKQUw0bTB2UVotVlpEb1lPT3dCYllzOVZMZUIxTUxJbU9OY1RRdmU3MzFMVElKZElubW5icDFwdTVMTUw3UTBFUUNaVmliZElWN1RHbG9VMnFjakZiRFhpU3pndEdkTUpfYnFiM1JjUkpsOTg1ZTBKa21rSndzZkFJXzBuT2puUVRtajVjUldMeHJQ",
-      "title": "Colorado State blows 27-point lead, wins with buzzer-beater - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWUdOTEM5TmwwWFhGTVU0SllnN05UUE1hdFhiRW1iTXdLWXVCQlExaWQzODdvem5kRlMxeUJydFVTM3dTWkttX0UxX2ZGRXJwZVNpMnkxRWEzTFF6aUNCYjVlREZCSmZreXNKQUw0bTB2UVotVlpEb1lPT3dCYllzOVZMZUIxTUxJbU9OY1RRdmU3MzFMVElKZElubW5icDFwdTVMTUw3UTBFUUNaVmliZElWN1RHbG9VMnFjakZiRFhpU3pndEdkTUpfYnFiM1JjUkpsOTg1ZTBKa21rSndzZkFJXzBuT2puUVRtajVjUldMeHJQ?oc=5",
-      "summary": "Colorado State blows 27-point lead, wins with buzzer-beater The Coloradoan",
-      "publishedAt": "2026-11-26T15:27:00.000Z",
+      "id": "CBMi8wFBVV95cUxQTFNRRzNGTklDMkwtM3dZcV93RFJtWDZSRjNhNnZwUkJQRG1pYnV2WnFnMk50SjV3eTg1a1Bza3JTcWRlSFhSdEhqUTRsQ2VqTHpRanc5VHRyQmszazVSTkY3SW1ONW91azBFSUJPSnk4Tmk1bTlSeU0tcGIyNlJ3V3pmTktOU3huSFQzcTB5ZHhPSUZFalB4UURlRjZuWGE0NkJqZXJyRlpCcjRTYmVqNHhFTEdobzFldGFob0NBS19xTW9vZFM4OG0wRUJuSnRjODQxR1BweFRrMzdSQXZHbTRWLURlWGNiQkRCOEw5U0gtUXc",
+      "title": "CSU football coach's actions draw ire of ex-AD, other former players - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTFNRRzNGTklDMkwtM3dZcV93RFJtWDZSRjNhNnZwUkJQRG1pYnV2WnFnMk50SjV3eTg1a1Bza3JTcWRlSFhSdEhqUTRsQ2VqTHpRanc5VHRyQmszazVSTkY3SW1ONW91azBFSUJPSnk4Tmk1bTlSeU0tcGIyNlJ3V3pmTktOU3huSFQzcTB5ZHhPSUZFalB4UURlRjZuWGE0NkJqZXJyRlpCcjRTYmVqNHhFTEdobzFldGFob0NBS19xTW9vZFM4OG0wRUJuSnRjODQxR1BweFRrMzdSQXZHbTRWLURlWGNiQkRCOEw5U0gtUXc?oc=5",
+      "summary": "CSU football coach's actions draw ire of ex-AD, other former players The Coloradoan",
+      "publishedAt": "2026-11-26T16:21:40.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -1618,6 +1607,17 @@
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
       "category": "design"
+    },
+    {
+      "id": "CBMiuwFBVV95cUxPRFF0XzJvX3hLY2JpODdWRnhJREJ6cTl3SkVJS2tYcDFmVzRCaEI1cGxZVUFDQ0FnWG1xVmQyM25UaFlldHhWNDRzYXBTLW5LTnExV2lNQXUxLTBFdHdJNmxNaGpYZTJHNThZTGI2V3JkbnY2WDBON1dCQm5FdHNfc2xYSjFMVDVaS3VDSlV6c2FEV08yM0dsNVQ2eXQtZWczam5QUkVJQmZiMFNhdTRocTM1cm1pWTdEWk5j",
+      "title": "The Warmth of Wood - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRFF0XzJvX3hLY2JpODdWRnhJREJ6cTl3SkVJS2tYcDFmVzRCaEI1cGxZVUFDQ0FnWG1xVmQyM25UaFlldHhWNDRzYXBTLW5LTnExV2lNQXUxLTBFdHdJNmxNaGpYZTJHNThZTGI2V3JkbnY2WDBON1dCQm5FdHNfc2xYSjFMVDVaS3VDSlV6c2FEV08yM0dsNVQ2eXQtZWczam5QUkVJQmZiMFNhdTRocTM1cm1pWTdEWk5j?oc=5",
+      "summary": "The Warmth of Wood The Taos News",
+      "publishedAt": "2026-11-25T14:21:15.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://www.mindful.org/?p=669920",
@@ -1840,23 +1840,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50682381",
-      "title": "The importance of understanding what the fuck is going on",
-      "link": "https://blog.jsbarretto.com/post/understanding",
-      "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 9 # Comments: 0",
-      "publishedAt": "2026-11-28T21:41:36.000Z",
+      "id": "https://news.ycombinator.com/item?id=50684792",
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
+      "summary": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 28 # Comments: 3",
+      "publishedAt": "2026-11-29T03:42:13.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337550",
-      "title": "US Navy’s 60-ton hovercraft carries three apparent LAV-25s near USS Boxer",
-      "link": "https://interestingengineering.com/military/lac-32-hovercraft-carries-3-lav-25s",
-      "summary": "A U.S. Navy hovercraft carried three vehicles that appear to be Marine Corps LAV-25 armored...",
-      "publishedAt": "2026-11-28T16:20:00.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/LCAC-32-hovercraft.jpg",
+      "id": "https://interestingengineering.com/?p=337886",
+      "title": "US ally’s 45 drones targeted Russia as NATO ‘flying radar’ orbits nearby",
+      "link": "https://interestingengineering.com/military/nato-e3-sentry-patrols-baltic-airspace",
+      "summary": "A NATO Boeing E-3A Sentry airborne early warning and control (AWACS) aircraft patrolled Baltic airspace...",
+      "publishedAt": "2026-11-28T18:46:21.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-flying-radar.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -1878,7 +1878,7 @@
       "link": "https://www.thebrighterside.news/post/tiny-alabama-fossil-reveals-an-early-relative-of-modern-scorpions/",
       "summary": "A roughly 318-million-year-old Alabama scorpion fossil preserves probable breathing openings and may be a juvenile's shed shell. The post Tiny Alabama fossil reveals an early relative of modern scorpions appeared first on The Brighter Side …",
       "publishedAt": "2026-11-27T21:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/fs-1.jpg?auto=webp",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/scorpion-1.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -1895,6 +1895,17 @@
       "category": "science"
     },
     {
+      "id": "6b09969edf8d438a240c6d7b",
+      "title": "Pz’ Recruits Don Toliver for New Song “Subliminals”",
+      "link": "https://pitchfork.com/story/pz-recruits-don-toliver-for-new-song-subliminals/",
+      "summary": "The Georgia model-turned-rapper seals a big year off the back of No Turning Back",
+      "publishedAt": "2026-11-27T15:08:48.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b099bd2c27b6bf7f70b8b94/master/pass/pz-don-toliver.jpg",
+      "sourceId": "pitchfork",
+      "sourceName": "Pitchfork",
+      "category": "art"
+    },
+    {
       "id": "https://coloradosun.com/?p=511152",
       "title": "“What’d I Miss?”: Flock abuse by law enforcement",
       "link": "https://coloradosun.com/2026/11/27/whatd-i-miss-flock-abuse-by-law-enforcement/",
@@ -1904,17 +1915,6 @@
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
-    },
-    {
-      "id": "6b04ac25a18d23966dba141d",
-      "title": "Music for Two Films About Water",
-      "link": "https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/",
-      "summary": "On her first release under her own name, Liz Harris immerses us in the the ambient side of Grouper with two long-form instrumental compositions.",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b04abcdef0d5f3b21696f7c/master/pass/Liz%20Harris%20-%20Music%20for%20Two%20Films%20About%20Water%20album%20art.jpg",
-      "sourceId": "pitchfork",
-      "sourceName": "Pitchfork",
-      "category": "art"
     },
     {
       "id": "https://www.themarginalian.org/?p=77719",
@@ -1939,11 +1939,11 @@
       "category": "local"
     },
     {
-      "id": "CBMivAFBVV95cUxObzFjZ0VTMnJCMzlrZHUwSmpDU2VCU3JHU0VZcFVOZFo0dzZ2V0FEVGtUYzdYeXFYQVMwbk41eEoyVlRjZFEwXzJBc3JXNkJJRk9qUDRad016ZWlvaDBnX01MNElVMFgzZEthM0dsWnlGZ0xoN0JSLUpEVG9VRF9kVncyRk03VjJ2R3p6al9uV0ZwWTBGT3R1TFQ0NFlEN01qWEJhclVkMGZXRGJpaThZZ3M0WGRWVzZwZWRYSg",
-      "title": "Your map to the best holiday lights around Fort Collins - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObzFjZ0VTMnJCMzlrZHUwSmpDU2VCU3JHU0VZcFVOZFo0dzZ2V0FEVGtUYzdYeXFYQVMwbk41eEoyVlRjZFEwXzJBc3JXNkJJRk9qUDRad016ZWlvaDBnX01MNElVMFgzZEthM0dsWnlGZ0xoN0JSLUpEVG9VRF9kVncyRk03VjJ2R3p6al9uV0ZwWTBGT3R1TFQ0NFlEN01qWEJhclVkMGZXRGJpaThZZ3M0WGRWVzZwZWRYSg?oc=5",
-      "summary": "Your map to the best holiday lights around Fort Collins The Coloradoan",
-      "publishedAt": "2026-11-26T12:01:00.000Z",
+      "id": "CBMi9AFBVV95cUxPWUdOTEM5TmwwWFhGTVU0SllnN05UUE1hdFhiRW1iTXdLWXVCQlExaWQzODdvem5kRlMxeUJydFVTM3dTWkttX0UxX2ZGRXJwZVNpMnkxRWEzTFF6aUNCYjVlREZCSmZreXNKQUw0bTB2UVotVlpEb1lPT3dCYllzOVZMZUIxTUxJbU9OY1RRdmU3MzFMVElKZElubW5icDFwdTVMTUw3UTBFUUNaVmliZElWN1RHbG9VMnFjakZiRFhpU3pndEdkTUpfYnFiM1JjUkpsOTg1ZTBKa21rSndzZkFJXzBuT2puUVRtajVjUldMeHJQ",
+      "title": "Colorado State blows 27-point lead, wins with buzzer-beater - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWUdOTEM5TmwwWFhGTVU0SllnN05UUE1hdFhiRW1iTXdLWXVCQlExaWQzODdvem5kRlMxeUJydFVTM3dTWkttX0UxX2ZGRXJwZVNpMnkxRWEzTFF6aUNCYjVlREZCSmZreXNKQUw0bTB2UVotVlpEb1lPT3dCYllzOVZMZUIxTUxJbU9OY1RRdmU3MzFMVElKZElubW5icDFwdTVMTUw3UTBFUUNaVmliZElWN1RHbG9VMnFjakZiRFhpU3pndEdkTUpfYnFiM1JjUkpsOTg1ZTBKa21rSndzZkFJXzBuT2puUVRtajVjUldMeHJQ?oc=5",
+      "summary": "Colorado State blows 27-point lead, wins with buzzer-beater The Coloradoan",
+      "publishedAt": "2026-11-26T15:27:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -1983,11 +1983,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiywFBVV95cUxQNlN6ckZ0WUlRTDlMNHF6VHRxbU5UbzE4bnZUS1FWMHMyTEczLXg1VFdQbDNCZDdQVHRiazBsY2toMzBNeGpIM3AycmY5WVRMTEtDaERDQTNRZUtZTFItMWNLcDZfaTVGRS1PVGdLZTBOeWZhSWRWam56V21ZdVdUTmxtQXFiMDhKQzlXODRyX1ZtNV9LZTg4R2VqVTNqR1lVUzdDemY2UUdnLWw0ZldpZ1lGR21vaXk2dlpfVTdYZ2k5LVlhSEVMOHRMSQ",
-      "title": "Red Willow Park dog area gets a makeover - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNlN6ckZ0WUlRTDlMNHF6VHRxbU5UbzE4bnZUS1FWMHMyTEczLXg1VFdQbDNCZDdQVHRiazBsY2toMzBNeGpIM3AycmY5WVRMTEtDaERDQTNRZUtZTFItMWNLcDZfaTVGRS1PVGdLZTBOeWZhSWRWam56V21ZdVdUTmxtQXFiMDhKQzlXODRyX1ZtNV9LZTg4R2VqVTNqR1lVUzdDemY2UUdnLWw0ZldpZ1lGR21vaXk2dlpfVTdYZ2k5LVlhSEVMOHRMSQ?oc=5",
-      "summary": "Red Willow Park dog area gets a makeover The Taos News",
-      "publishedAt": "2026-11-25T16:28:26.000Z",
+      "id": "CBMizgFBVV95cUxNVnFCMWFWRHl3YlRKR0JNWWlFYkZzUGV1c2MwYkJsZWEwRWFQNUR4UUtuOHZwWWZnMDA2dVZFRU9pZVhVN2NScFJyTnhrZzd3UWwtazFqY0xmR2dMZ1gtYTVRenNSWFpBUVdPQ2p0ZENZTVhoOTA4cDIwM1kwU0JYZlBjSzV1Qk9jNXNwNmxTbU1wdzlqWlppOXRVNHJqa0NTeERRRktmQllNQ0lnQ0o1a180VFdPNXV4TkpZT2xGcWxjeTVTczlXMGJ6VDlXQQ",
+      "title": "'20th Century Paddy: The Songs of Shane MacGowan' - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVnFCMWFWRHl3YlRKR0JNWWlFYkZzUGV1c2MwYkJsZWEwRWFQNUR4UUtuOHZwWWZnMDA2dVZFRU9pZVhVN2NScFJyTnhrZzd3UWwtazFqY0xmR2dMZ1gtYTVRenNSWFpBUVdPQ2p0ZENZTVhoOTA4cDIwM1kwU0JYZlBjSzV1Qk9jNXNwNmxTbU1wdzlqWlppOXRVNHJqa0NTeERRRktmQllNQ0lnQ0o1a180VFdPNXV4TkpZT2xGcWxjeTVTczlXMGJ6VDlXQQ?oc=5",
+      "summary": "'20th Century Paddy: The Songs of Shane MacGowan' The Taos News",
+      "publishedAt": "2026-11-25T13:34:46.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -2225,23 +2225,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50682132",
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "link": "https://archive95.net/",
-      "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawl…",
-      "publishedAt": "2026-11-28T21:17:51.000Z",
+      "id": "https://news.ycombinator.com/item?id=50684400",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 234 # Comments: 65",
+      "publishedAt": "2026-11-29T02:24:23.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337912",
-      "title": "Dark matter core may span 78,000 light-years in China-led dwarf galaxy study",
-      "link": "https://interestingengineering.com/space/dark-matter-core-may-span-78000-light-years",
-      "summary": "A nearby dwarf galaxy may harbor a dark matter core roughly 78,000 light-years across, according...",
-      "publishedAt": "2026-11-28T16:11:57.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Galaxy.jpg",
+      "id": "https://interestingengineering.com/?p=336742",
+      "title": "Could 4,400 square miles of Sahara solar power entire continents?",
+      "link": "https://interestingengineering.com/culture/could-4400-square-miles-of-sahara-solar-power-entire-continents",
+      "summary": "A terawatt of solar panels in the Sahara could generate more electricity in a year...",
+      "publishedAt": "2026-11-28T18:33:21.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Solar-farm-2.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -2263,7 +2263,7 @@
       "link": "https://www.thebrighterside.news/post/scientists-discover-a-surprising-link-between-breathing-and-reaction-time/",
       "summary": "A study of 35 adults links breathing phase and reaction time, but does not show that changing breaths improves real-world performance. The post Scientists discover a surprising link between breathing and reaction time appeared first on The …",
       "publishedAt": "2026-11-27T19:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/br-1-scaled.jpg?auto=webp",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/breathing-deeply.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -2280,12 +2280,12 @@
       "category": "science"
     },
     {
-      "id": "6b088ce9fc0d6653e49d9433",
-      "title": "Watch Wu-Tang Clan Perform the 2026 NFL Thanksgiving Day Halftime Show",
-      "link": "https://pitchfork.com/story/watch-wu-tang-clan-perform-the-nfl-thanksgiving-day-halftime-show/",
-      "summary": "The New York group took the stage in Detroit for the Bears vs. Lions football game",
-      "publishedAt": "2026-11-26T20:19:29.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b0893231870e4024bc0d352/master/pass/GettyImages-2307026484.jpg",
+      "id": "6b04ac25a18d23966dba141d",
+      "title": "Music for Two Films About Water",
+      "link": "https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/",
+      "summary": "On her first release under her own name, Liz Harris immerses us in the the ambient side of Grouper with two long-form instrumental compositions.",
+      "publishedAt": "2026-11-27T05:00:00.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b04abcdef0d5f3b21696f7c/master/pass/Liz%20Harris%20-%20Music%20for%20Two%20Films%20About%20Water%20album%20art.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
@@ -2357,17 +2357,6 @@
       "category": "design"
     },
     {
-      "id": "CBMi1AFBVV95cUxPMzN0Zk93UndrVzZ3Y2hCSVM2VTR3MXBKQUlNeEVyTmxBeGFUc3Y0MGVpaVI4Rk8wSjRjUG1YOHRuRlRZZDA0OF8zWWlPdmIzQjczT2FUblJiakNob2ZRdEp6clZ5bzhtMHJoQ1RZOG80UXc1YUdUdjRVUHdxMEZxRFNQRU1EX2pELWhyNWhUZHM0Z2RXM3BDN1h2OEVjSUJzeWFWUGpfN3lhaVFJajBJeTdocXlrWmNIMjRCOWpNNFFXeUJpVTBaMEpDblRPX3BrS0ZyYw",
-      "title": "Governor releases universal child care blueprint - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzN0Zk93UndrVzZ3Y2hCSVM2VTR3MXBKQUlNeEVyTmxBeGFUc3Y0MGVpaVI4Rk8wSjRjUG1YOHRuRlRZZDA0OF8zWWlPdmIzQjczT2FUblJiakNob2ZRdEp6clZ5bzhtMHJoQ1RZOG80UXc1YUdUdjRVUHdxMEZxRFNQRU1EX2pELWhyNWhUZHM0Z2RXM3BDN1h2OEVjSUJzeWFWUGpfN3lhaVFJajBJeTdocXlrWmNIMjRCOWpNNFFXeUJpVTBaMEpDblRPX3BrS0ZyYw?oc=5",
-      "summary": "Governor releases universal child care blueprint The Taos News",
-      "publishedAt": "2026-11-25T16:28:26.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
       "id": "https://leibal.com/?p=187076",
       "title": "Clissold Park House",
       "link": "https://leibal.com/interiors/clissold-park-house/",
@@ -2377,6 +2366,17 @@
       "sourceId": "leibal",
       "sourceName": "Leibal",
       "category": "design"
+    },
+    {
+      "id": "CBMiugFBVV95cUxNV0xkOGRKODcxS0hxbXBHM0tHeGxlcDdDTU1JX2hic1BZMlItNjduaURlbzRkRlJIbVZ5V1A5WVI3VEp0ZHpjR0JHeDJBUGpxbFVBdFB6TldodG1Xd1hmOTIzLTZhd2h6eVY1ZW1WZmpQUE94a3pFSkRoRmttZk1mLWxtRTNkcnVyWF9ablQ2NWFMY0tJT0NmN2hiOWJ2dWVqYWI0ajI4enpDTi1hN2taaHJxV1VIWDk1MkE",
+      "title": "STEMarts call for apprentices - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0xkOGRKODcxS0hxbXBHM0tHeGxlcDdDTU1JX2hic1BZMlItNjduaURlbzRkRlJIbVZ5V1A5WVI3VEp0ZHpjR0JHeDJBUGpxbFVBdFB6TldodG1Xd1hmOTIzLTZhd2h6eVY1ZW1WZmpQUE94a3pFSkRoRmttZk1mLWxtRTNkcnVyWF9ablQ2NWFMY0tJT0NmN2hiOWJ2dWVqYWI0ajI4enpDTi1hN2taaHJxV1VIWDk1MkE?oc=5",
+      "summary": "STEMarts call for apprentices The Taos News",
+      "publishedAt": "2026-11-25T13:07:46.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://www.mindful.org/?p=62193",
@@ -2610,23 +2610,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50681878",
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 26 # Comments: 17",
-      "publishedAt": "2026-11-28T20:47:38.000Z",
+      "id": "https://news.ycombinator.com/item?id=50683972",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 85 # Comments: 32",
+      "publishedAt": "2026-11-29T01:14:32.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337484",
-      "title": "Low-cost mineral analysis could help geologists trace how rocks formed and deformed",
-      "link": "https://interestingengineering.com/science/software-microscope-rock-analysis-tool",
-      "summary": "Scientists from Tohoku University in Japan have adapted existing laboratory equipment to analyze the composition...",
-      "publishedAt": "2026-11-28T16:10:00.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/polarized-microscope_251289.jpg",
+      "id": "https://interestingengineering.com/?p=337990",
+      "title": "China test-fires world’s first jet afterburner that uses metal powder as fuel",
+      "link": "https://interestingengineering.com/innovation/chinese-engineers-ground-test-metal-powder-fueled-afterburner-jet-engines",
+      "summary": "Researchers at Nanchang Hangkong University in eastern China have completed a ground ignition test of...",
+      "publishedAt": "2026-11-28T17:47:13.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-Metal-powder-jet-fuel-.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -2665,12 +2665,12 @@
       "category": "science"
     },
     {
-      "id": "6b086afd38d60d16a9a84dc4",
-      "title": "PUP Compose New Music for Sample Pack Benefitting Kids in Toronto",
-      "link": "https://pitchfork.com/story/pup-compose-new-music-for-sample-pack-benefitting-kids-in-toronto/",
-      "summary": "Proceeds from the eight new songs will go to Community Music Schools of Toronto",
-      "publishedAt": "2026-11-26T17:57:07.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b0871b197681df23b6bd690/master/pass/pup-sample-pack.jpg",
+      "id": "6b088ce9fc0d6653e49d9433",
+      "title": "Watch Wu-Tang Clan Perform the 2026 NFL Thanksgiving Day Halftime Show",
+      "link": "https://pitchfork.com/story/watch-wu-tang-clan-perform-the-nfl-thanksgiving-day-halftime-show/",
+      "summary": "The New York group took the stage in Detroit for the Bears vs. Lions football game",
+      "publishedAt": "2026-11-26T20:19:29.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b0893231870e4024bc0d352/master/pass/GettyImages-2307026484.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
@@ -2709,17 +2709,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMi3gFBVV95cUxNVDVKS3djcFJzMmJpRHMydFR1eWpCRUNyWTVoUHppdnRGbkk4R3BnMUJhUzdFaW95NDFjbnVpRDBvaUtueTlaOWRnbUdNVEx5NFJ0NUN1T1ZJNllTb3RGRzhZVEQ5MzFLcGNlSWxoTGEyRV9Td29XOFFpeFZ3RXIxTm9qMlhKWjlFZzNrMlFfT3RreloyekY1OU03Z1FwVWkxbDdZY1FrRTZFbTgtTENWLWlQaDJ4MXNCN1dpcW1lTS1YME9TYl9FTXhEQmVfTTBVQXJJNk5adzV2aXBaMlE",
-      "title": "City walks back plan to fully lift age restrictions at senior center - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVDVKS3djcFJzMmJpRHMydFR1eWpCRUNyWTVoUHppdnRGbkk4R3BnMUJhUzdFaW95NDFjbnVpRDBvaUtueTlaOWRnbUdNVEx5NFJ0NUN1T1ZJNllTb3RGRzhZVEQ5MzFLcGNlSWxoTGEyRV9Td29XOFFpeFZ3RXIxTm9qMlhKWjlFZzNrMlFfT3RreloyekY1OU03Z1FwVWkxbDdZY1FrRTZFbTgtTENWLWlQaDJ4MXNCN1dpcW1lTS1YME9TYl9FTXhEQmVfTTBVQXJJNk5adzV2aXBaMlE?oc=5",
-      "summary": "City walks back plan to fully lift age restrictions at senior center The Coloradoan",
-      "publishedAt": "2026-11-25T18:54:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
       "id": "https://www.dwell.com/article/mall-country-documentary-review-a0f4ce80",
       "title": "\"Mall Country\" Makes Us Reconsider What Made Shopping Centers Exciting in the First Place",
       "link": "https://www.dwell.com/article/mall-country-documentary-review-a0f4ce80",
@@ -2731,14 +2720,14 @@
       "category": "design"
     },
     {
-      "id": "CBMiuwFBVV95cUxPRFF0XzJvX3hLY2JpODdWRnhJREJ6cTl3SkVJS2tYcDFmVzRCaEI1cGxZVUFDQ0FnWG1xVmQyM25UaFlldHhWNDRzYXBTLW5LTnExV2lNQXUxLTBFdHdJNmxNaGpYZTJHNThZTGI2V3JkbnY2WDBON1dCQm5FdHNfc2xYSjFMVDVaS3VDSlV6c2FEV08yM0dsNVQ2eXQtZWczam5QUkVJQmZiMFNhdTRocTM1cm1pWTdEWk5j",
-      "title": "The Warmth of Wood - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRFF0XzJvX3hLY2JpODdWRnhJREJ6cTl3SkVJS2tYcDFmVzRCaEI1cGxZVUFDQ0FnWG1xVmQyM25UaFlldHhWNDRzYXBTLW5LTnExV2lNQXUxLTBFdHdJNmxNaGpYZTJHNThZTGI2V3JkbnY2WDBON1dCQm5FdHNfc2xYSjFMVDVaS3VDSlV6c2FEV08yM0dsNVQ2eXQtZWczam5QUkVJQmZiMFNhdTRocTM1cm1pWTdEWk5j?oc=5",
-      "summary": "The Warmth of Wood The Taos News",
-      "publishedAt": "2026-11-25T14:21:15.000Z",
+      "id": "CBMi3wFBVV95cUxNNzJveG1Tc2NNQWhXaG11UWVJajh5VThIelpXVWRoZG9KUkFuWHNvcmQtaDRwMFhGYjVsRlBJUHd0X3E2N012WHRLbjJsLXlES09MTld1RF81ajUxYUVQUm1XVXIwMnRpT2RDMUtGRWZKTkZlUVVIRk5Tb3dCUWVJUDFNd29qUng0QVRfanIxR0I2UXRyTnFpVXloSWR2bUhzaFBwNExubGE2MzFaWGRDYk9wUDQ2U1psdUFnNEFla3FtLW5IVDh1bWJwZ2RTWkpSWk5zMFJqVjhWMmtRcEhn",
+      "title": "Where's the super El Niño snow in Colorado? Front Range still waiting - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNzJveG1Tc2NNQWhXaG11UWVJajh5VThIelpXVWRoZG9KUkFuWHNvcmQtaDRwMFhGYjVsRlBJUHd0X3E2N012WHRLbjJsLXlES09MTld1RF81ajUxYUVQUm1XVXIwMnRpT2RDMUtGRWZKTkZlUVVIRk5Tb3dCUWVJUDFNd29qUng0QVRfanIxR0I2UXRyTnFpVXloSWR2bUhzaFBwNExubGE2MzFaWGRDYk9wUDQ2U1psdUFnNEFla3FtLW5IVDh1bWJwZ2RTWkpSWk5zMFJqVjhWMmtRcEhn?oc=5",
+      "summary": "Where's the super El Niño snow in Colorado? Front Range still waiting The Coloradoan",
+      "publishedAt": "2026-11-25T16:52:00.000Z",
       "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -2753,10 +2742,21 @@
       "category": "design"
     },
     {
+      "id": "CBMiqwFBVV95cUxNRU1UYUlaY2JPM3haN3F0OHdFU2JlVXRpREllTXVIZzA5bTE5NThqYk81N3R3WDRrSXBTazhSVm0xZjRaWm0xcVdmTUl1cFNmTGxWOFphSDZzYVZEVXdxSGJubGx5d0FialRXSGw2MnBFMndFYU5IcFVEV2JkWHZKSzRpTTc1QXo0T1pfamhCM01PNjAycXdCN3RqWjFnRWVoWEVFMkFoVXJsN2s",
+      "title": "1795550396_HerdThinning-3.jpg - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRU1UYUlaY2JPM3haN3F0OHdFU2JlVXRpREllTXVIZzA5bTE5NThqYk81N3R3WDRrSXBTazhSVm0xZjRaWm0xcVdmTUl1cFNmTGxWOFphSDZzYVZEVXdxSGJubGx5d0FialRXSGw2MnBFMndFYU5IcFVEV2JkWHZKSzRpTTc1QXo0T1pfamhCM01PNjAycXdCN3RqWjFnRWVoWEVFMkFoVXJsN2s?oc=5",
+      "summary": "1795550396_HerdThinning-3.jpg The Taos News",
+      "publishedAt": "2026-11-25T03:25:20.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
       "id": "CBMiogFBVV95cUxPYUJWV2NRcDN4S1R3Rnp2U2VGd3luVWNyT0h4eVVxWGIxSEdfWGxSU0ZkbE1mQWowVHpNWFhmN3hoS1NuX2Yxc3l4OG9JLXVhZDJRNE5LdlJRbFZlSTZVZFl2UGNiX1I2NzVXdmt2QmhBa3dmUmRJWnA5dFl4ZS00WkdXdFBhTzZFTy1MVWN5TjR6cjhBaUpDUVZTcVJ2a1Fjd2c",
-      "title": "Deion Sanders says he’s “winning life” as CU Buffs close vs. UCF - Daily Camera",
+      "title": "Deion Sanders says he’s “winning life” as CU Buffs close vs. UCF - Boulder Daily Camera",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJWV2NRcDN4S1R3Rnp2U2VGd3luVWNyT0h4eVVxWGIxSEdfWGxSU0ZkbE1mQWowVHpNWFhmN3hoS1NuX2Yxc3l4OG9JLXVhZDJRNE5LdlJRbFZlSTZVZFl2UGNiX1I2NzVXdmt2QmhBa3dmUmRJWnA5dFl4ZS00WkdXdFBhTzZFTy1MVWN5TjR6cjhBaUpDUVZTcVJ2a1Fjd2c?oc=5",
-      "summary": "Deion Sanders says he’s “winning life” as CU Buffs close vs. UCF Daily Camera",
+      "summary": "Deion Sanders says he’s “winning life” as CU Buffs close vs. UCF Boulder Daily Camera",
       "publishedAt": "2026-11-25T01:36:17.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
@@ -2995,23 +2995,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50681616",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
-      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of…",
-      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "id": "https://news.ycombinator.com/item?id=50683945",
+      "title": "Cryptography Incident Review Group",
+      "link": "https://cirg.org/",
+      "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 63 # Comments: 28",
+      "publishedAt": "2026-11-29T01:10:45.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337874",
-      "title": "Volvo’s 540-kWh electric haulers make UK debut on Lower Thames Crossing",
-      "link": "https://interestingengineering.com/transportation/volvos-540-kwh-electric-haulers-make-uk-debut",
-      "summary": "Volvo Construction Equipment’s first A40 Electric haul trucks are moving construction material on the Essex...",
-      "publishedAt": "2026-11-28T15:38:16.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Volvo.jpg",
+      "id": "https://interestingengineering.com/?p=337970",
+      "title": "Chinese automaker GAC shows new EV battery pack that survives hand grenade detonation",
+      "link": "https://interestingengineering.com/energy/gac-unveils-magazine-battery",
+      "summary": "Chinese automaker GAC Group has unveiled its third-generation Magazine Battery 3.0, also marketed domestically as...",
+      "publishedAt": "2026-11-28T16:52:12.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-B-attery-china-GAC.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -3050,6 +3050,17 @@
       "category": "science"
     },
     {
+      "id": "6b086afd38d60d16a9a84dc4",
+      "title": "PUP Compose New Music for Sample Pack Benefitting Kids in Toronto",
+      "link": "https://pitchfork.com/story/pup-compose-new-music-for-sample-pack-benefitting-kids-in-toronto/",
+      "summary": "Proceeds from the eight new songs will go to Community Music Schools of Toronto",
+      "publishedAt": "2026-11-26T17:57:07.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b0871b197681df23b6bd690/master/pass/pup-sample-pack.jpg",
+      "sourceId": "pitchfork",
+      "sourceName": "Pitchfork",
+      "category": "art"
+    },
+    {
       "id": "https://coloradosun.com/?p=511255",
       "title": "Looking for a way to give after giving thanks? These Colorado nonprofits need your help.",
       "link": "https://coloradosun.com/2026/11/26/support-colorado-nonprofits-after-thanksgiving/",
@@ -3059,17 +3070,6 @@
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
       "category": "local"
-    },
-    {
-      "id": "6b076c047ac6807126674680",
-      "title": "King Crimson Co-Founder Michael Giles Dies at 84",
-      "link": "https://pitchfork.com/story/king-crimson-co-founder-michael-giles-dies-at-84/",
-      "summary": "The drummer played an essential role in the recording of In the Court of the Crimson King",
-      "publishedAt": "2026-11-25T23:52:08.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b0843a997681df23b6bd68a/master/pass/michael-giles-king-crimson.jpg",
-      "sourceId": "pitchfork",
-      "sourceName": "Pitchfork",
-      "category": "art"
     },
     {
       "id": "https://www.dwell.com/article/benfica-am-and-mr-villa-joao-tiago-aguiar-arquitectos-light-screens-e663590d",
@@ -3083,25 +3083,14 @@
       "category": "design"
     },
     {
-      "id": "CBMi3wFBVV95cUxNNzJveG1Tc2NNQWhXaG11UWVJajh5VThIelpXVWRoZG9KUkFuWHNvcmQtaDRwMFhGYjVsRlBJUHd0X3E2N012WHRLbjJsLXlES09MTld1RF81ajUxYUVQUm1XVXIwMnRpT2RDMUtGRWZKTkZlUVVIRk5Tb3dCUWVJUDFNd29qUng0QVRfanIxR0I2UXRyTnFpVXloSWR2bUhzaFBwNExubGE2MzFaWGRDYk9wUDQ2U1psdUFnNEFla3FtLW5IVDh1bWJwZ2RTWkpSWk5zMFJqVjhWMmtRcEhn",
-      "title": "Where's the super El Niño snow in Colorado? Front Range still waiting - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNzJveG1Tc2NNQWhXaG11UWVJajh5VThIelpXVWRoZG9KUkFuWHNvcmQtaDRwMFhGYjVsRlBJUHd0X3E2N012WHRLbjJsLXlES09MTld1RF81ajUxYUVQUm1XVXIwMnRpT2RDMUtGRWZKTkZlUVVIRk5Tb3dCUWVJUDFNd29qUng0QVRfanIxR0I2UXRyTnFpVXloSWR2bUhzaFBwNExubGE2MzFaWGRDYk9wUDQ2U1psdUFnNEFla3FtLW5IVDh1bWJwZ2RTWkpSWk5zMFJqVjhWMmtRcEhn?oc=5",
-      "summary": "Where's the super El Niño snow in Colorado? Front Range still waiting The Coloradoan",
-      "publishedAt": "2026-11-25T16:52:00.000Z",
+      "id": "CBMi0gFBVV95cUxOblROQkNTbUNWaERDbGtDWEpUc0dRWklzY3p1Y2RiTlNvb2ZKV3pfc2Y3Q2EzUm1QamxSTFY5VEJZSzRhN0VKbFBPR3E1aVZQWUNZVVY4UlZsX3BrVC16Nm9iN3RyWVkyUTFfTnBoOFhLaUZpdkgyVzJZclJsQ2N1aWRXZWwwd1ZtcEd0Z2dlUFRhYXp2SlFuYUJjTDFwRk9rdERkYWRtYUtNOFJEUi1MT0kzbkJjM2pVcklyWUx0X1Jla3dWNzdZRDBNTGtnR2s4Y3c",
+      "title": "Which Fort Collins grocery stores are open on Thanksgiving? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblROQkNTbUNWaERDbGtDWEpUc0dRWklzY3p1Y2RiTlNvb2ZKV3pfc2Y3Q2EzUm1QamxSTFY5VEJZSzRhN0VKbFBPR3E1aVZQWUNZVVY4UlZsX3BrVC16Nm9iN3RyWVkyUTFfTnBoOFhLaUZpdkgyVzJZclJsQ2N1aWRXZWwwd1ZtcEd0Z2dlUFRhYXp2SlFuYUJjTDFwRk9rdERkYWRtYUtNOFJEUi1MT0kzbkJjM2pVcklyWUx0X1Jla3dWNzdZRDBNTGtnR2s4Y3c?oc=5",
+      "summary": "Which Fort Collins grocery stores are open on Thanksgiving? The Coloradoan",
+      "publishedAt": "2026-11-25T16:13:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
-      "id": "CBMiygFBVV95cUxPTW93eEd1dC01SUNZX1JmODQ2OHpkeVR3bE16X3E4Y3c0UXBkbUhPbld4ek02SmZtVXJMTU1wMUtkb2hScmlvcWc1WHhEQlphbmlrc1VNbXZQb1g3SXd0UmdxZm1VVmxkdFptclJoWWZiRFBIeWNEM042TjF2SVFEcmwwbVFlOXB6VV8tR0Q3Vm5MendVc3VXV1pac1F6YW4tN3Q1TVNLWW5UTG5ZMmxKOHdOY2tvYVgxVGpyMnp3YkhvTG9ndUs1M1F3",
-      "title": "'Take it one day at a time' - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTW93eEd1dC01SUNZX1JmODQ2OHpkeVR3bE16X3E4Y3c0UXBkbUhPbld4ek02SmZtVXJMTU1wMUtkb2hScmlvcWc1WHhEQlphbmlrc1VNbXZQb1g3SXd0UmdxZm1VVmxkdFptclJoWWZiRFBIeWNEM042TjF2SVFEcmwwbVFlOXB6VV8tR0Q3Vm5MendVc3VXV1pac1F6YW4tN3Q1TVNLWW5UTG5ZMmxKOHdOY2tvYVgxVGpyMnp3YkhvTG9ndUs1M1F3?oc=5",
-      "summary": "'Take it one day at a time' The Taos News",
-      "publishedAt": "2026-11-25T13:12:55.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
       "category": "local"
     },
     {
@@ -3114,6 +3103,17 @@
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
       "category": "design"
+    },
+    {
+      "id": "CBMiqwFBVV95cUxPT1NOVk5DTU5yeWpTeU1raUVzdC1hMkticUo3eGRiVDdtcE1SQ01XM0RlYVZHTlp4WkVTMGdLRmVua2p0bnZYaDlMMFlhZU54OVBUdTFiS0lQbWlJOFZKdnlBbUZLcjkyMlhmeVdPZ0hFMjZHVmFUQ1NGQkhNWkk1RnFWbzVHbFk3M2RSU1NHdTlYOGNjS1RwclFuMmdQMVktSXg4bGgzcWYxazg",
+      "title": "1795550453_HerdThinning-9.jpg - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1NOVk5DTU5yeWpTeU1raUVzdC1hMkticUo3eGRiVDdtcE1SQ01XM0RlYVZHTlp4WkVTMGdLRmVua2p0bnZYaDlMMFlhZU54OVBUdTFiS0lQbWlJOFZKdnlBbUZLcjkyMlhmeVdPZ0hFMjZHVmFUQ1NGQkhNWkk1RnFWbzVHbFk3M2RSU1NHdTlYOGNjS1RwclFuMmdQMVktSXg4bGgzcWYxazg?oc=5",
+      "summary": "1795550453_HerdThinning-9.jpg The Taos News",
+      "publishedAt": "2026-11-25T03:25:19.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=186918",
@@ -3138,11 +3138,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMijAFBVV95cUxQRDBXWDlsSmJhc0Rtb0FxVVpzWkg3a25KaFFSMEJnSWRMak0xMFR0ak9rejRkcS1Ec1pIU2sxMlpTQ0RuV1FrQko3X29Ua1BZX0VzeHhkZGRlbnd3Z1hROXhuSXprVHdBdXZ2MFozVTBRamIzUUtjcWo0amFRaXFsOVBHTnZQVUVpbklaMA",
-      "title": "Boulder’s Naropa University named official friend of Sundance Film Festival - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDBXWDlsSmJhc0Rtb0FxVVpzWkg3a25KaFFSMEJnSWRMak0xMFR0ak9rejRkcS1Ec1pIU2sxMlpTQ0RuV1FrQko3X29Ua1BZX0VzeHhkZGRlbnd3Z1hROXhuSXprVHdBdXZ2MFozVTBRamIzUUtjcWo0amFRaXFsOVBHTnZQVUVpbklaMA?oc=5",
-      "summary": "Boulder’s Naropa University named official friend of Sundance Film Festival Boulder Daily Camera",
-      "publishedAt": "2026-11-24T17:37:21.000Z",
+      "id": "CBMiqAFBVV95cUxQUWszSEZWMldCNDdHQmR2ckNrS2lLdVhxRERaaTV1T2UtdzBLeEpJWFRsVmI1SGFQbWxFcGpZZ015S3NUQnd5SVZKMi1RQVMtTzhwTDVtTHYweVFKaDFLSkE5WUk3Zlgyc3pNejhQZmFXOWR0RHF6bHBna0ZNcTVqRmxtbG1ocXFIUU1sazY5WldTbFlVSlpkaGVYR1QxU3EyVzdva1ZHTjg",
+      "title": "Well, Colorado, you got what you wanted. Now own the results. (Opinion) - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWszSEZWMldCNDdHQmR2ckNrS2lLdVhxRERaaTV1T2UtdzBLeEpJWFRsVmI1SGFQbWxFcGpZZ015S3NUQnd5SVZKMi1RQVMtTzhwTDVtTHYweVFKaDFLSkE5WUk3Zlgyc3pNejhQZmFXOWR0RHF6bHBna0ZNcTVqRmxtbG1ocXFIUU1sazY5WldTbFlVSlpkaGVYR1QxU3EyVzdva1ZHTjg?oc=5",
+      "summary": "Well, Colorado, you got what you wanted. Now own the results. (Opinion) Boulder Daily Camera",
+      "publishedAt": "2026-11-24T15:35:46.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -3369,23 +3369,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50681509",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 238 # Comments: 160",
-      "publishedAt": "2026-11-28T20:07:37.000Z",
+      "id": "https://news.ycombinator.com/item?id=50683565",
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
+      "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 67 # Comments: 17",
+      "publishedAt": "2026-11-29T00:09:06.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337959",
-      "title": "Antarctica loses 500,000 square miles of sea ice in just four weeks, hitting a record low",
-      "link": "https://interestingengineering.com/science/antarctica-loses-500000-square-miles-ice",
-      "summary": "Antarctica has lost approximately 500,000 square miles of sea ice in October 2026, reaching an...",
-      "publishedAt": "2026-11-28T15:37:03.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/emperor_penguins_mark_baker.1600x900.webp",
+      "id": "https://interestingengineering.com/?p=337550",
+      "title": "US Navy’s 60-ton hovercraft carries three apparent LAV-25s near USS Boxer",
+      "link": "https://interestingengineering.com/military/lac-32-hovercraft-carries-3-lav-25s",
+      "summary": "A U.S. Navy hovercraft carried three vehicles that appear to be Marine Corps LAV-25 armored...",
+      "publishedAt": "2026-11-28T16:20:00.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/LCAC-32-hovercraft.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -3424,26 +3424,15 @@
       "category": "science"
     },
     {
-      "id": "6b075ba078b1273b01619cb7",
-      "title": "Duran Duran’s Andy Taylor Dies at 65",
-      "link": "https://pitchfork.com/story/duran-durans-andy-taylor-dies-at-65/",
-      "summary": "The guitarist was diagnosed with prostate cancer in 2018",
-      "publishedAt": "2026-11-25T22:25:46.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b075e3a6adc3ee0200d3c71/master/pass/GettyImages-621400816.jpg",
+      "id": "6b076c047ac6807126674680",
+      "title": "King Crimson Co-Founder Michael Giles Dies at 84",
+      "link": "https://pitchfork.com/story/king-crimson-co-founder-michael-giles-dies-at-84/",
+      "summary": "The drummer played an essential role in the recording of In the Court of the Crimson King",
+      "publishedAt": "2026-11-25T23:52:08.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b0843a997681df23b6bd68a/master/pass/michael-giles-king-crimson.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "CBMi0gFBVV95cUxOblROQkNTbUNWaERDbGtDWEpUc0dRWklzY3p1Y2RiTlNvb2ZKV3pfc2Y3Q2EzUm1QamxSTFY5VEJZSzRhN0VKbFBPR3E1aVZQWUNZVVY4UlZsX3BrVC16Nm9iN3RyWVkyUTFfTnBoOFhLaUZpdkgyVzJZclJsQ2N1aWRXZWwwd1ZtcEd0Z2dlUFRhYXp2SlFuYUJjTDFwRk9rdERkYWRtYUtNOFJEUi1MT0kzbkJjM2pVcklyWUx0X1Jla3dWNzdZRDBNTGtnR2s4Y3c",
-      "title": "Which Fort Collins grocery stores are open on Thanksgiving? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblROQkNTbUNWaERDbGtDWEpUc0dRWklzY3p1Y2RiTlNvb2ZKV3pfc2Y3Q2EzUm1QamxSTFY5VEJZSzRhN0VKbFBPR3E1aVZQWUNZVVY4UlZsX3BrVC16Nm9iN3RyWVkyUTFfTnBoOFhLaUZpdkgyVzJZclJsQ2N1aWRXZWwwd1ZtcEd0Z2dlUFRhYXp2SlFuYUJjTDFwRk9rdERkYWRtYUtNOFJEUi1MT0kzbkJjM2pVcklyWUx0X1Jla3dWNzdZRDBNTGtnR2s4Y3c?oc=5",
-      "summary": "Which Fort Collins grocery stores are open on Thanksgiving? The Coloradoan",
-      "publishedAt": "2026-11-25T16:13:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
     },
     {
       "id": "https://coloradosun.com/?p=511086",
@@ -3457,14 +3446,14 @@
       "category": "local"
     },
     {
-      "id": "CBMirwFBVV95cUxOQTlnb3hhS2hReUtJN000enJ0MmRtMHBOS3NnSnJrQmxSZzNYaFVsNGZ4NklJbl90eTE5LVBLd2FwTm83NEs4SkQzMTA5aGhSOFREY280Z2x5MTFxZ2VfWTFMZVNhOF9sWkprM3VoNzRzQnRnbFBzQlpVTnpSWm5rdXRnbzNyYkpUQjNvZzNRS252cWhvd3FSeUdMMEtzZFZZSEFlVzBxSmVwYm50ZEFv",
-      "title": "Grupo Mezcal at Daleeee - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQTlnb3hhS2hReUtJN000enJ0MmRtMHBOS3NnSnJrQmxSZzNYaFVsNGZ4NklJbl90eTE5LVBLd2FwTm83NEs4SkQzMTA5aGhSOFREY280Z2x5MTFxZ2VfWTFMZVNhOF9sWkprM3VoNzRzQnRnbFBzQlpVTnpSWm5rdXRnbzNyYkpUQjNvZzNRS252cWhvd3FSeUdMMEtzZFZZSEFlVzBxSmVwYm50ZEFv?oc=5",
-      "summary": "Grupo Mezcal at Daleeee The Taos News",
-      "publishedAt": "2026-11-25T13:07:46.000Z",
+      "id": "CBMisgFBVV95cUxPTXYzeHBjaVB0LXRqTWp3MnBzTHg3OWtHV19EaHBfQVZXcnhUY0lZRHpLWGxtQ3pwRldCQU44dkVIRVN3SERvSjh2RklRajNXdXBPeHV4ZEYyRUFaZjRVREFhWE5KYWtHUDdUX1NLc2lNZktPbmZJejlVZE8wWXZ3OTdDN1NfVHRJNFBzTGVHUHVlZ21TbV80SDdlWUcwcHpULVdPRzMwNXY0Y1dmS0RTenZB",
+      "title": "Is it legal to park in front of a stranger’s house in Colorado? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXYzeHBjaVB0LXRqTWp3MnBzTHg3OWtHV19EaHBfQVZXcnhUY0lZRHpLWGxtQ3pwRldCQU44dkVIRVN3SERvSjh2RklRajNXdXBPeHV4ZEYyRUFaZjRVREFhWE5KYWtHUDdUX1NLc2lNZktPbmZJejlVZE8wWXZ3OTdDN1NfVHRJNFBzTGVHUHVlZ21TbV80SDdlWUcwcHpULVdPRzMwNXY0Y1dmS0RTenZB?oc=5",
+      "summary": "Is it legal to park in front of a stranger’s house in Colorado? The Coloradoan",
+      "publishedAt": "2026-11-25T12:02:00.000Z",
       "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -3477,6 +3466,17 @@
       "sourceId": "the-local-project",
       "sourceName": "The Local Project",
       "category": "design"
+    },
+    {
+      "id": "CBMi8AFBVV95cUxOSkx1ckJnOGRVbjlUdUpfZS1WQlRGOTloRnRaQjE1X3VsaURpakk2a3lvMDZrZlpfWk9SVm9aUHJoY3RyTFpibzNjc1p6NlJOdV9hWndQaDNQdDd4eDl5dDRWSURWVjBWM0M4SnFiRXJxclNYQ01MeEp2VGlWRzdLNVlrWUdCVnJibmdpOE56cEVsUnBTYUpJRVpJYzhZT25TUEVmZmlJMXVCcFFkbWh4VllYX2pWeFBxTTQ5Yzd3ZTlmN0FpNjJ1UHdPalpaSjI0Q0dkRExCZlBJdi1oS0VHTTg0VUtyai1qdUt4cTcyaDU",
+      "title": "Federal permitting bill heads to House amid mounting tribal opposition - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSkx1ckJnOGRVbjlUdUpfZS1WQlRGOTloRnRaQjE1X3VsaURpakk2a3lvMDZrZlpfWk9SVm9aUHJoY3RyTFpibzNjc1p6NlJOdV9hWndQaDNQdDd4eDl5dDRWSURWVjBWM0M4SnFiRXJxclNYQ01MeEp2VGlWRzdLNVlrWUdCVnJibmdpOE56cEVsUnBTYUpJRVpJYzhZT25TUEVmZmlJMXVCcFFkbWh4VllYX2pWeFBxTTQ5Yzd3ZTlmN0FpNjJ1UHdPalpaSjI0Q0dkRExCZlBJdi1oS0VHTTg0VUtyai1qdUt4cTcyaDU?oc=5",
+      "summary": "Federal permitting bill heads to House amid mounting tribal opposition The Taos News",
+      "publishedAt": "2026-11-25T03:01:00.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=88473",
@@ -3501,17 +3501,6 @@
       "category": "design"
     },
     {
-      "id": "CBMiqAFBVV95cUxQUWszSEZWMldCNDdHQmR2ckNrS2lLdVhxRERaaTV1T2UtdzBLeEpJWFRsVmI1SGFQbWxFcGpZZ015S3NUQnd5SVZKMi1RQVMtTzhwTDVtTHYweVFKaDFLSkE5WUk3Zlgyc3pNejhQZmFXOWR0RHF6bHBna0ZNcTVqRmxtbG1ocXFIUU1sazY5WldTbFlVSlpkaGVYR1QxU3EyVzdva1ZHTjg",
-      "title": "Well, Colorado, you got what you wanted. Now own the results. (Opinion) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWszSEZWMldCNDdHQmR2ckNrS2lLdVhxRERaaTV1T2UtdzBLeEpJWFRsVmI1SGFQbWxFcGpZZ015S3NUQnd5SVZKMi1RQVMtTzhwTDVtTHYweVFKaDFLSkE5WUk3Zlgyc3pNejhQZmFXOWR0RHF6bHBna0ZNcTVqRmxtbG1ocXFIUU1sazY5WldTbFlVSlpkaGVYR1QxU3EyVzdva1ZHTjg?oc=5",
-      "summary": "Well, Colorado, you got what you wanted. Now own the results. (Opinion) Daily Camera",
-      "publishedAt": "2026-11-24T15:35:46.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
       "id": "https://leibal.com/?p=186894",
       "title": "Hampstead House",
       "link": "https://leibal.com/interiors/hampstead-house-2/",
@@ -3532,6 +3521,17 @@
       "sourceId": "surface",
       "sourceName": "Surface",
       "category": "design"
+    },
+    {
+      "id": "CBMihgFBVV95cUxNeDNMSlVNN1FNRmpGWmpZOHhVSkJxb0RXVjdVNEdCdmZVdXF6RjRKZEdTSS1pUU5vcE1jZkV1N1V0TGd4a0NZZGFDaTFRQm9OUnN4LW5TUnd6VDNxWWlHVHZHUERmSkZJeGhVbGw0b1ZvSU82RHRKZWthY2pneEZvbDBFTklEdw",
+      "title": "Joseph Williams joins short list of CU Buffs’ 1,000-yard receivers - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDNMSlVNN1FNRmpGWmpZOHhVSkJxb0RXVjdVNEdCdmZVdXF6RjRKZEdTSS1pUU5vcE1jZkV1N1V0TGd4a0NZZGFDaTFRQm9OUnN4LW5TUnd6VDNxWWlHVHZHUERmSkZJeGhVbGw0b1ZvSU82RHRKZWthY2pneEZvbDBFTklEdw?oc=5",
+      "summary": "Joseph Williams joins short list of CU Buffs’ 1,000-yard receivers Daily Camera",
+      "publishedAt": "2026-11-24T02:13:57.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
     },
     {
       "id": "https://boulderreportinglab.org/?p=131596",
@@ -3743,23 +3743,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50681474",
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 61 # Comments: 13",
-      "publishedAt": "2026-11-28T20:03:12.000Z",
+      "id": "https://news.ycombinator.com/item?id=50682897",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "link": "https://github.com/Zabaca/peat",
+      "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 76 # Comments: 13",
+      "publishedAt": "2026-11-28T22:39:20.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=337580",
-      "title": "From living rooms to hospital wards: Sony’s Aibo dogs find new purpose in care",
-      "link": "https://interestingengineering.com/ai-robotics/sony-aibo-robot-dog-comfort-hospitals",
-      "summary": "Sony’s Aibo robot dogs used to be for domestic use, but is now being used...",
-      "publishedAt": "2026-11-28T15:30:00.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/IE-ABxKK-38.jpg",
+      "id": "https://interestingengineering.com/?p=337912",
+      "title": "Dark matter core may span 78,000 light-years in China-led dwarf galaxy study",
+      "link": "https://interestingengineering.com/space/dark-matter-core-may-span-78000-light-years",
+      "summary": "A nearby dwarf galaxy may harbor a dark matter core roughly 78,000 light-years across, according...",
+      "publishedAt": "2026-11-28T16:11:57.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Galaxy.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -3798,33 +3798,22 @@
       "category": "science"
     },
     {
-      "id": "6b071b73c72a3d92d4ca21b6",
-      "title": "Bradford Cox Reveals Autism Diagnosis",
-      "link": "https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
-      "summary": "“I didn’t understand that I was unable to stop talking, that I was in this neurodivergent state”",
-      "publishedAt": "2026-11-25T19:17:29.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b0761cd078c961cfeb35533/master/pass/AS_Faulkner_Visit_CREDDIT_JAVIER_MORALES.JPG",
+      "id": "6b075ba078b1273b01619cb7",
+      "title": "Duran Duran’s Andy Taylor Dies at 65",
+      "link": "https://pitchfork.com/story/duran-durans-andy-taylor-dies-at-65/",
+      "summary": "The guitarist was diagnosed with prostate cancer in 2018",
+      "publishedAt": "2026-11-25T22:25:46.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b075e3a6adc3ee0200d3c71/master/pass/GettyImages-621400816.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
     },
     {
-      "id": "CBMiugFBVV95cUxNV0xkOGRKODcxS0hxbXBHM0tHeGxlcDdDTU1JX2hic1BZMlItNjduaURlbzRkRlJIbVZ5V1A5WVI3VEp0ZHpjR0JHeDJBUGpxbFVBdFB6TldodG1Xd1hmOTIzLTZhd2h6eVY1ZW1WZmpQUE94a3pFSkRoRmttZk1mLWxtRTNkcnVyWF9ablQ2NWFMY0tJT0NmN2hiOWJ2dWVqYWI0ajI4enpDTi1hN2taaHJxV1VIWDk1MkE",
-      "title": "STEMarts call for apprentices - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0xkOGRKODcxS0hxbXBHM0tHeGxlcDdDTU1JX2hic1BZMlItNjduaURlbzRkRlJIbVZ5V1A5WVI3VEp0ZHpjR0JHeDJBUGpxbFVBdFB6TldodG1Xd1hmOTIzLTZhd2h6eVY1ZW1WZmpQUE94a3pFSkRoRmttZk1mLWxtRTNkcnVyWF9ablQ2NWFMY0tJT0NmN2hiOWJ2dWVqYWI0ajI4enpDTi1hN2taaHJxV1VIWDk1MkE?oc=5",
-      "summary": "STEMarts call for apprentices The Taos News",
-      "publishedAt": "2026-11-25T13:07:46.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
-      "id": "CBMisgFBVV95cUxPTXYzeHBjaVB0LXRqTWp3MnBzTHg3OWtHV19EaHBfQVZXcnhUY0lZRHpLWGxtQ3pwRldCQU44dkVIRVN3SERvSjh2RklRajNXdXBPeHV4ZEYyRUFaZjRVREFhWE5KYWtHUDdUX1NLc2lNZktPbmZJejlVZE8wWXZ3OTdDN1NfVHRJNFBzTGVHUHVlZ21TbV80SDdlWUcwcHpULVdPRzMwNXY0Y1dmS0RTenZB",
-      "title": "Is it legal to park in front of a stranger’s house in Colorado? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXYzeHBjaVB0LXRqTWp3MnBzTHg3OWtHV19EaHBfQVZXcnhUY0lZRHpLWGxtQ3pwRldCQU44dkVIRVN3SERvSjh2RklRajNXdXBPeHV4ZEYyRUFaZjRVREFhWE5KYWtHUDdUX1NLc2lNZktPbmZJejlVZE8wWXZ3OTdDN1NfVHRJNFBzTGVHUHVlZ21TbV80SDdlWUcwcHpULVdPRzMwNXY0Y1dmS0RTenZB?oc=5",
-      "summary": "Is it legal to park in front of a stranger’s house in Colorado? The Coloradoan",
-      "publishedAt": "2026-11-25T12:02:00.000Z",
+      "id": "CBMiiwJBVV95cUxPUV9TT0Z0VHRVVmxIVWJDSUU3TVlpbmc5WVhRcnc5WkFwUURTb1FKU2JpWDNEcF8wNXI0WnpxSGdud2NPV1VDRUdiRW9DQnBIY1cwLXkwUDZuX0lnTGQ4ckZFQnRuVXdDS3FrOERJUnJQeFU1XzV6Q25mQkNCTjJ1Tld2SklrUEhJejFMUmVUVm41N0VVZ0pDblFVUExCMEZ6dVUwS0h3TnZuMnk2dFpXQW4xaGVNVG1BNjRZWUpBNy0zZFFOQ3JXdFNmRFcxSHJwQXhpLVlWamlJS2Jrd01VVUY3cVhVS2ZqUk1lcFJIb2JzVklTLUI5eEVCb3RHOTlfUUt4Sl9JZnkyMlU",
+      "title": "Colorado 2A title game matches up two of state's top running backs - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUV9TT0Z0VHRVVmxIVWJDSUU3TVlpbmc5WVhRcnc5WkFwUURTb1FKU2JpWDNEcF8wNXI0WnpxSGdud2NPV1VDRUdiRW9DQnBIY1cwLXkwUDZuX0lnTGQ4ckZFQnRuVXdDS3FrOERJUnJQeFU1XzV6Q25mQkNCTjJ1Tld2SklrUEhJejFMUmVUVm41N0VVZ0pDblFVUExCMEZ6dVUwS0h3TnZuMnk2dFpXQW4xaGVNVG1BNjRZWUpBNy0zZFFOQ3JXdFNmRFcxSHJwQXhpLVlWamlJS2Jrd01VVUY3cVhVS2ZqUk1lcFJIb2JzVklTLUI5eEVCb3RHOTlfUUt4Sl9JZnkyMlU?oc=5",
+      "summary": "Colorado 2A title game matches up two of state's top running backs The Coloradoan",
+      "publishedAt": "2026-11-25T11:31:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -3853,6 +3842,17 @@
       "category": "design"
     },
     {
+      "id": "CBMirwFBVV95cUxOYjhZTlpNeDluUktLblVRUll5cUZwdjJGZ1ZsWHNoYzY1d2drd1JNUlZHNnk1MmZ1c2M4RVdrMV9VV29GZ3kwWVZ3VGpxTjc4anZMd0M4ZldWTld1WGZBOVUyblpSSVVqSzZiUGtsVVZkV3VFNG1Ud1ktWnNqbS1ibHJQam1Ec01GWVBFOXBqSkRKNERqZ0hnTE5pTmw0ZDNDRmxmQU9FWl9mdHlaaWFn",
+      "title": "1795493968_iStock-2234999231.jpg - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjhZTlpNeDluUktLblVRUll5cUZwdjJGZ1ZsWHNoYzY1d2drd1JNUlZHNnk1MmZ1c2M4RVdrMV9VV29GZ3kwWVZ3VGpxTjc4anZMd0M4ZldWTld1WGZBOVUyblpSSVVqSzZiUGtsVVZkV3VFNG1Ud1ktWnNqbS1ibHJQam1Ec01GWVBFOXBqSkRKNERqZ0hnTE5pTmw0ZDNDRmxmQU9FWl9mdHlaaWFn?oc=5",
+      "summary": "1795493968_iStock-2234999231.jpg The Taos News",
+      "publishedAt": "2026-11-25T02:21:56.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
       "id": "https://www.dwell.com/article/tucker-ssdh-renovated-warehouse-industrial-home-d47a316c",
       "title": "An Industrial Garage Door Hides a Luminous, Airy Home in Melbourne",
       "link": "https://www.dwell.com/article/tucker-ssdh-renovated-warehouse-industrial-home-d47a316c",
@@ -3875,11 +3875,11 @@
       "category": "design"
     },
     {
-      "id": "CBMihgFBVV95cUxNeDNMSlVNN1FNRmpGWmpZOHhVSkJxb0RXVjdVNEdCdmZVdXF6RjRKZEdTSS1pUU5vcE1jZkV1N1V0TGd4a0NZZGFDaTFRQm9OUnN4LW5TUnd6VDNxWWlHVHZHUERmSkZJeGhVbGw0b1ZvSU82RHRKZWthY2pneEZvbDBFTklEdw",
-      "title": "Joseph Williams joins short list of CU Buffs’ 1,000-yard receivers - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDNMSlVNN1FNRmpGWmpZOHhVSkJxb0RXVjdVNEdCdmZVdXF6RjRKZEdTSS1pUU5vcE1jZkV1N1V0TGd4a0NZZGFDaTFRQm9OUnN4LW5TUnd6VDNxWWlHVHZHUERmSkZJeGhVbGw0b1ZvSU82RHRKZWthY2pneEZvbDBFTklEdw?oc=5",
-      "summary": "Joseph Williams joins short list of CU Buffs’ 1,000-yard receivers Daily Camera",
-      "publishedAt": "2026-11-24T02:13:57.000Z",
+      "id": "CBMihgFBVV95cUxOMzlWcERBN2FQSExZZHgtbm5NTDdaVk1ydXhfdExEeEZ2QjJkOExLM3EtbVJ1a3d2Y2xKekxHdnZKeXVuRzdfeGdzSWcxd0JQcGVId3B2U0pkOG9rU0RFdFJxZGJ4dnJNUkZkR2l0WEtsSTlXN0hyd3Iwcl9SYU9RMk90NFVTUQ",
+      "title": "Boulder Valley receives $4 million gift to fund after-hours career and tech classes - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzlWcERBN2FQSExZZHgtbm5NTDdaVk1ydXhfdExEeEZ2QjJkOExLM3EtbVJ1a3d2Y2xKekxHdnZKeXVuRzdfeGdzSWcxd0JQcGVId3B2U0pkOG9rU0RFdFJxZGJ4dnJNUkZkR2l0WEtsSTlXN0hyd3Iwcl9SYU9RMk90NFVTUQ?oc=5",
+      "summary": "Boulder Valley receives $4 million gift to fund after-hours career and tech classes Daily Camera",
+      "publishedAt": "2026-11-24T00:52:24.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -4117,11 +4117,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50680411",
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "link": "https://pippin.chat",
-      "summary": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. I…",
-      "publishedAt": "2026-11-28T18:17:58.000Z",
+      "id": "https://news.ycombinator.com/item?id=50682659",
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 299 # Comments: 131",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4139,44 +4139,44 @@
       "category": "science"
     },
     {
-      "id": "6b06d9e878b1273b016190bf",
-      "title": "Erykah Badu Does “Breezy,” Salutes Elton John on Fallon",
-      "link": "https://pitchfork.com/story/erykah-badu-does-breezy-salutes-elton-john-on-fallon/",
-      "summary": "Her rendition of the Alchemist-assisted single interpolated “Bennie and the Jets”",
-      "publishedAt": "2026-11-25T13:15:56.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b06deb5efeade4df721e4b2/master/pass/erykah-badu-fallon.jpg",
+      "id": "6b071b73c72a3d92d4ca21b6",
+      "title": "Bradford Cox Reveals Autism Diagnosis",
+      "link": "https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
+      "summary": "“I didn’t understand that I was unable to stop talking, that I was in this neurodivergent state”",
+      "publishedAt": "2026-11-25T19:17:29.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b0761cd078c961cfeb35533/master/pass/AS_Faulkner_Visit_CREDDIT_JAVIER_MORALES.JPG",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
     },
     {
-      "id": "CBMiiwJBVV95cUxPUV9TT0Z0VHRVVmxIVWJDSUU3TVlpbmc5WVhRcnc5WkFwUURTb1FKU2JpWDNEcF8wNXI0WnpxSGdud2NPV1VDRUdiRW9DQnBIY1cwLXkwUDZuX0lnTGQ4ckZFQnRuVXdDS3FrOERJUnJQeFU1XzV6Q25mQkNCTjJ1Tld2SklrUEhJejFMUmVUVm41N0VVZ0pDblFVUExCMEZ6dVUwS0h3TnZuMnk2dFpXQW4xaGVNVG1BNjRZWUpBNy0zZFFOQ3JXdFNmRFcxSHJwQXhpLVlWamlJS2Jrd01VVUY3cVhVS2ZqUk1lcFJIb2JzVklTLUI5eEVCb3RHOTlfUUt4Sl9JZnkyMlU",
-      "title": "Colorado 2A title game matches up two of state's top running backs - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUV9TT0Z0VHRVVmxIVWJDSUU3TVlpbmc5WVhRcnc5WkFwUURTb1FKU2JpWDNEcF8wNXI0WnpxSGdud2NPV1VDRUdiRW9DQnBIY1cwLXkwUDZuX0lnTGQ4ckZFQnRuVXdDS3FrOERJUnJQeFU1XzV6Q25mQkNCTjJ1Tld2SklrUEhJejFMUmVUVm41N0VVZ0pDblFVUExCMEZ6dVUwS0h3TnZuMnk2dFpXQW4xaGVNVG1BNjRZWUpBNy0zZFFOQ3JXdFNmRFcxSHJwQXhpLVlWamlJS2Jrd01VVUY3cVhVS2ZqUk1lcFJIb2JzVklTLUI5eEVCb3RHOTlfUUt4Sl9JZnkyMlU?oc=5",
-      "summary": "Colorado 2A title game matches up two of state's top running backs The Coloradoan",
-      "publishedAt": "2026-11-25T11:31:00.000Z",
+      "id": "CBMi2gFBVV95cUxOckRCSDJCTTRiSkdpSkk2Wndhazg0ZnZNRzZ1TlNoNzJzQzlWazFOR1dMaGpHV3cyRFhFWHlKNTFvY2xaRHh3NVZ5MDl5TndINjBtcFdnbFNDYXlWT1ozTHhQUnRKNW5iQ2MxOGNVcHhONXpmak9aQkplcTFIOW9LQ2FJbmR2blpJUXdXNWRwSHhJbUxlWUVNMmtDcFNObnl1MHk5YXY1RDVGWWRERVNxVVNwR1lCYW9hRjVVdFloT3U5N0xOVnVnbTNJb3pZSmpoS0YtNm5XcWlaZw",
+      "title": "VCU basketball stuns Colorado State on buzzer-beater - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOckRCSDJCTTRiSkdpSkk2Wndhazg0ZnZNRzZ1TlNoNzJzQzlWazFOR1dMaGpHV3cyRFhFWHlKNTFvY2xaRHh3NVZ5MDl5TndINjBtcFdnbFNDYXlWT1ozTHhQUnRKNW5iQ2MxOGNVcHhONXpmak9aQkplcTFIOW9LQ2FJbmR2blpJUXdXNWRwSHhJbUxlWUVNMmtDcFNObnl1MHk5YXY1RDVGWWRERVNxVVNwR1lCYW9hRjVVdFloT3U5N0xOVnVnbTNJb3pZSmpoS0YtNm5XcWlaZw?oc=5",
+      "summary": "VCU basketball stuns Colorado State on buzzer-beater The Coloradoan",
+      "publishedAt": "2026-11-25T06:10:44.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
-      "id": "CBMi8AFBVV95cUxOSkx1ckJnOGRVbjlUdUpfZS1WQlRGOTloRnRaQjE1X3VsaURpakk2a3lvMDZrZlpfWk9SVm9aUHJoY3RyTFpibzNjc1p6NlJOdV9hWndQaDNQdDd4eDl5dDRWSURWVjBWM0M4SnFiRXJxclNYQ01MeEp2VGlWRzdLNVlrWUdCVnJibmdpOE56cEVsUnBTYUpJRVpJYzhZT25TUEVmZmlJMXVCcFFkbWh4VllYX2pWeFBxTTQ5Yzd3ZTlmN0FpNjJ1UHdPalpaSjI0Q0dkRExCZlBJdi1oS0VHTTg0VUtyai1qdUt4cTcyaDU",
-      "title": "Federal permitting bill heads to House amid mounting tribal opposition - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSkx1ckJnOGRVbjlUdUpfZS1WQlRGOTloRnRaQjE1X3VsaURpakk2a3lvMDZrZlpfWk9SVm9aUHJoY3RyTFpibzNjc1p6NlJOdV9hWndQaDNQdDd4eDl5dDRWSURWVjBWM0M4SnFiRXJxclNYQ01MeEp2VGlWRzdLNVlrWUdCVnJibmdpOE56cEVsUnBTYUpJRVpJYzhZT25TUEVmZmlJMXVCcFFkbWh4VllYX2pWeFBxTTQ5Yzd3ZTlmN0FpNjJ1UHdPalpaSjI0Q0dkRExCZlBJdi1oS0VHTTg0VUtyai1qdUt4cTcyaDU?oc=5",
-      "summary": "Federal permitting bill heads to House amid mounting tribal opposition The Taos News",
-      "publishedAt": "2026-11-25T03:01:00.000Z",
+      "id": "CBMirgFBVV95cUxPZ0NucmtLdzVIUHpVVDJwNWxDOGtqRXAtVVZfZDY4bWZVV1NGNC10XzBjWkItX3kwaFY1TmREOUZXT3ZUWlFfN3RTSGRLdEItZlktNnhidjZWckROMUZiM1JxS3VTYXlVRXRfTVU2ejBaeGRsR1RxUHUtLWZIY0JDOC1XYTUwdS04WkxMbVlNZVk5OEFtcUF3WnhsNDF4Sk9FV1JSZldlMlJlaUxTeVE",
+      "title": "1795471313_SFNM_Snowmaking.webp - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0NucmtLdzVIUHpVVDJwNWxDOGtqRXAtVVZfZDY4bWZVV1NGNC10XzBjWkItX3kwaFY1TmREOUZXT3ZUWlFfN3RTSGRLdEItZlktNnhidjZWckROMUZiM1JxS3VTYXlVRXRfTVU2ejBaeGRsR1RxUHUtLWZIY0JDOC1XYTUwdS04WkxMbVlNZVk5OEFtcUF3WnhsNDF4Sk9FV1JSZldlMlJlaUxTeVE?oc=5",
+      "summary": "1795471313_SFNM_Snowmaking.webp The Taos News",
+      "publishedAt": "2026-11-25T02:21:52.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
       "category": "local"
     },
     {
-      "id": "CBMihgFBVV95cUxOMzlWcERBN2FQSExZZHgtbm5NTDdaVk1ydXhfdExEeEZ2QjJkOExLM3EtbVJ1a3d2Y2xKekxHdnZKeXVuRzdfeGdzSWcxd0JQcGVId3B2U0pkOG9rU0RFdFJxZGJ4dnJNUkZkR2l0WEtsSTlXN0hyd3Iwcl9SYU9RMk90NFVTUQ",
-      "title": "Boulder Valley receives $4 million gift to fund after-hours career and tech classes - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzlWcERBN2FQSExZZHgtbm5NTDdaVk1ydXhfdExEeEZ2QjJkOExLM3EtbVJ1a3d2Y2xKekxHdnZKeXVuRzdfeGdzSWcxd0JQcGVId3B2U0pkOG9rU0RFdFJxZGJ4dnJNUkZkR2l0WEtsSTlXN0hyd3Iwcl9SYU9RMk90NFVTUQ?oc=5",
-      "summary": "Boulder Valley receives $4 million gift to fund after-hours career and tech classes Daily Camera",
-      "publishedAt": "2026-11-24T00:52:24.000Z",
+      "id": "CBMitwFBVV95cUxONUFUZlVYQkpKRzgtbkdTLTRsSDRBUEk3SEdvYVkzLTRzdkJ2aXZoOUVKVE11eDFNXzY4VldYWnpOWThjdnZOd3EzSmpObVlCV0xBUG1uWGswYXJqcmJNZkRZRVprd1c0cnY4clhfb3ZPSjZTeDBjLWtIcGtXTWZENWNPNzB0VnJLZ0xVX3hvWnEwVWlXVTlUczJ4emJoY3dFX3BrcmxkVzZobGx5T1hBbFZ1OGNibDg",
+      "title": "Independent film festival to be held in Boulder at the same time as Sundance - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONUFUZlVYQkpKRzgtbkdTLTRsSDRBUEk3SEdvYVkzLTRzdkJ2aXZoOUVKVE11eDFNXzY4VldYWnpOWThjdnZOd3EzSmpObVlCV0xBUG1uWGswYXJqcmJNZkRZRVprd1c0cnY4clhfb3ZPSjZTeDBjLWtIcGtXTWZENWNPNzB0VnJLZ0xVX3hvWnEwVWlXVTlUczJ4emJoY3dFX3BrcmxkVzZobGx5T1hBbFZ1OGNibDg?oc=5",
+      "summary": "Independent film festival to be held in Boulder at the same time as Sundance Daily Camera",
+      "publishedAt": "2026-11-23T22:48:59.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -4315,11 +4315,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50680175",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 147 # Comments: 87",
-      "publishedAt": "2026-11-28T17:53:53.000Z",
+      "id": "https://news.ycombinator.com/item?id=50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 344 # Comments: 198",
+      "publishedAt": "2026-11-28T21:41:36.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4337,22 +4337,22 @@
       "category": "science"
     },
     {
-      "id": "6b04572aa18d23966dba0f70",
-      "title": "Collected Rips 2004-2024",
-      "link": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/",
-      "summary": "Colombia’s TraTraTrax label gathers unreleased tracks from a shadowy internet collective that’s been making mischief on the fringes of the Brazilian funk scene for more than two decades.",
-      "publishedAt": "2026-11-25T05:00:00.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b04561aa18d23966dba0f50/master/pass/Weird%20Baile%20-%20Collected%20Rips%202004-2024.jpg",
+      "id": "6b06d9e878b1273b016190bf",
+      "title": "Erykah Badu Does “Breezy,” Salutes Elton John on Fallon",
+      "link": "https://pitchfork.com/story/erykah-badu-does-breezy-salutes-elton-john-on-fallon/",
+      "summary": "Her rendition of the Alchemist-assisted single interpolated “Bennie and the Jets”",
+      "publishedAt": "2026-11-25T13:15:56.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b06deb5efeade4df721e4b2/master/pass/erykah-badu-fallon.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
     },
     {
-      "id": "CBMirwFBVV95cUxOYjhZTlpNeDluUktLblVRUll5cUZwdjJGZ1ZsWHNoYzY1d2drd1JNUlZHNnk1MmZ1c2M4RVdrMV9VV29GZ3kwWVZ3VGpxTjc4anZMd0M4ZldWTld1WGZBOVUyblpSSVVqSzZiUGtsVVZkV3VFNG1Ud1ktWnNqbS1ibHJQam1Ec01GWVBFOXBqSkRKNERqZ0hnTE5pTmw0ZDNDRmxmQU9FWl9mdHlaaWFn",
-      "title": "1795493968_iStock-2234999231.jpg - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjhZTlpNeDluUktLblVRUll5cUZwdjJGZ1ZsWHNoYzY1d2drd1JNUlZHNnk1MmZ1c2M4RVdrMV9VV29GZ3kwWVZ3VGpxTjc4anZMd0M4ZldWTld1WGZBOVUyblpSSVVqSzZiUGtsVVZkV3VFNG1Ud1ktWnNqbS1ibHJQam1Ec01GWVBFOXBqSkRKNERqZ0hnTE5pTmw0ZDNDRmxmQU9FWl9mdHlaaWFn?oc=5",
-      "summary": "1795493968_iStock-2234999231.jpg The Taos News",
-      "publishedAt": "2026-11-25T02:21:56.000Z",
+      "id": "CBMixAFBVV95cUxNOUhYVTU3MEZIa2VubmhlY1U2ZDY3M0t1TjRtVUdOUy0wdEtQQXg3YV9SNzRnSnpKbHY4X2hwQTN2d3l4dmJZVFhqLVJScEdELVNlODhRV2pRS2c4WERBU3BGNVZ3R2pXZ0RieHI2Z0RpdGNDV0IySmhsNjF0ZnBFcWhUbTZQbnlGbXVYTDFYQ3Ywc3FQWjZaX3U0MnFlZHVNY3liYmpoNWpoSDlYNzdFZlRrR0dTeUp3YTJhUHB4cVNEdmVS",
+      "title": "Gas prices fall ahead of Thanksgiving - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUhYVTU3MEZIa2VubmhlY1U2ZDY3M0t1TjRtVUdOUy0wdEtQQXg3YV9SNzRnSnpKbHY4X2hwQTN2d3l4dmJZVFhqLVJScEdELVNlODhRV2pRS2c4WERBU3BGNVZ3R2pXZ0RieHI2Z0RpdGNDV0IySmhsNjF0ZnBFcWhUbTZQbnlGbXVYTDFYQ3Ywc3FQWjZaX3U0MnFlZHVNY3liYmpoNWpoSDlYNzdFZlRrR0dTeUp3YTJhUHB4cVNEdmVS?oc=5",
+      "summary": "Gas prices fall ahead of Thanksgiving The Taos News",
+      "publishedAt": "2026-11-25T02:01:00.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -4370,11 +4370,11 @@
       "category": "local"
     },
     {
-      "id": "CBMitwFBVV95cUxONUFUZlVYQkpKRzgtbkdTLTRsSDRBUEk3SEdvYVkzLTRzdkJ2aXZoOUVKVE11eDFNXzY4VldYWnpOWThjdnZOd3EzSmpObVlCV0xBUG1uWGswYXJqcmJNZkRZRVprd1c0cnY4clhfb3ZPSjZTeDBjLWtIcGtXTWZENWNPNzB0VnJLZ0xVX3hvWnEwVWlXVTlUczJ4emJoY3dFX3BrcmxkVzZobGx5T1hBbFZ1OGNibDg",
-      "title": "Independent film festival to be held in Boulder at the same time as Sundance - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONUFUZlVYQkpKRzgtbkdTLTRsSDRBUEk3SEdvYVkzLTRzdkJ2aXZoOUVKVE11eDFNXzY4VldYWnpOWThjdnZOd3EzSmpObVlCV0xBUG1uWGswYXJqcmJNZkRZRVprd1c0cnY4clhfb3ZPSjZTeDBjLWtIcGtXTWZENWNPNzB0VnJLZ0xVX3hvWnEwVWlXVTlUczJ4emJoY3dFX3BrcmxkVzZobGx5T1hBbFZ1OGNibDg?oc=5",
-      "summary": "Independent film festival to be held in Boulder at the same time as Sundance Daily Camera",
-      "publishedAt": "2026-11-23T22:48:59.000Z",
+      "id": "CBMickFVX3lxTE14RjN1Nm9ScnhzcS0wd04tWjd1THZRNEtoQUhCb2Q2MVY5ck5xX0g0U3dOX2NHWWxjd1VxS05ic2FLVXFCR1ZSc2M5QmxuV3I3MHV3RkNLWjc1MUZTY1RqeDNVbkRDR3pEYldlS3hyMl9Odw",
+      "title": "2 injured in SUV crash with Erie bus that closed Colo. 7 east of Boulder - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14RjN1Nm9ScnhzcS0wd04tWjd1THZRNEtoQUhCb2Q2MVY5ck5xX0g0U3dOX2NHWWxjd1VxS05ic2FLVXFCR1ZSc2M5QmxuV3I3MHV3RkNLWjc1MUZTY1RqeDNVbkRDR3pEYldlS3hyMl9Odw?oc=5",
+      "summary": "2 injured in SUV crash with Erie bus that closed Colo. 7 east of Boulder Daily Camera",
+      "publishedAt": "2026-11-23T20:50:06.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -4513,11 +4513,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50679708",
-      "title": "Computer Disease (2020)",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 189 # Comments: 71",
-      "publishedAt": "2026-11-28T17:12:25.000Z",
+      "id": "https://news.ycombinator.com/item?id=50682132",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawl…",
+      "publishedAt": "2026-11-28T21:17:51.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4535,36 +4535,36 @@
       "category": "science"
     },
     {
-      "id": "CBMirgFBVV95cUxPZ0NucmtLdzVIUHpVVDJwNWxDOGtqRXAtVVZfZDY4bWZVV1NGNC10XzBjWkItX3kwaFY1TmREOUZXT3ZUWlFfN3RTSGRLdEItZlktNnhidjZWckROMUZiM1JxS3VTYXlVRXRfTVU2ejBaeGRsR1RxUHUtLWZIY0JDOC1XYTUwdS04WkxMbVlNZVk5OEFtcUF3WnhsNDF4Sk9FV1JSZldlMlJlaUxTeVE",
-      "title": "1795471313_SFNM_Snowmaking.webp - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0NucmtLdzVIUHpVVDJwNWxDOGtqRXAtVVZfZDY4bWZVV1NGNC10XzBjWkItX3kwaFY1TmREOUZXT3ZUWlFfN3RTSGRLdEItZlktNnhidjZWckROMUZiM1JxS3VTYXlVRXRfTVU2ejBaeGRsR1RxUHUtLWZIY0JDOC1XYTUwdS04WkxMbVlNZVk5OEFtcUF3WnhsNDF4Sk9FV1JSZldlMlJlaUxTeVE?oc=5",
-      "summary": "1795471313_SFNM_Snowmaking.webp The Taos News",
-      "publishedAt": "2026-11-25T02:21:52.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
-      "id": "6b05d7efe101ab5f5d5d85eb",
-      "title": "Ninajirachi Drops I Love My Computer Remix Album",
-      "link": "https://pitchfork.com/story/ninajirachi-drops-i-love-my-computer-remix-album/",
-      "summary": "Wet Leg, Mallrat, Genesis Owusu, and more lend their hands to I Love My Computer, All My Friends Are Inside It",
-      "publishedAt": "2026-11-24T23:06:25.000Z",
-      "imageUrl": "https://media.pitchfork.com/photos/6b05db940ac6d3e6209ab0bd/master/pass/Ninajirachi%20by%20Tom%20Vanderzeil%20%5BLead%5D%20(1).jpg",
+      "id": "6b04572aa18d23966dba0f70",
+      "title": "Collected Rips 2004-2024",
+      "link": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/",
+      "summary": "Colombia’s TraTraTrax label gathers unreleased tracks from a shadowy internet collective that’s been making mischief on the fringes of the Brazilian funk scene for more than two decades.",
+      "publishedAt": "2026-11-25T05:00:00.000Z",
+      "imageUrl": "https://media.pitchfork.com/photos/6b04561aa18d23966dba0f50/master/pass/Weird%20Baile%20-%20Collected%20Rips%202004-2024.jpg",
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
     },
     {
-      "id": "CBMi3AFBVV95cUxNRG13ODM3M2xTVmo0MkNkNEVPOF9VaWFqYW5RanNCMElUXzF2ZW0zbTBiOHU3Vko1Njl2OWJSN3l4WmRCMUM0Z1BuUDFfUmV6clpVcWVOeWJoSXJINE53QmprVm9sVTFieWxpdGVBM3FhdkV0dTZNX1hxdlZBRzBNTXpRRnNyT2tkRl9GUGl5SU9ldWJYc21JS1VBLTlvRGJ6YUMwZ3ZUV0x0UmtmU05XR01EYTM5VUtrWUtDcnZJREREckxuczlxMUhJUEFad214eVZwTlhDMzlSMmNo",
-      "title": "4 thoughts as top 10 Arizona basketball holds off Colorado State - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRG13ODM3M2xTVmo0MkNkNEVPOF9VaWFqYW5RanNCMElUXzF2ZW0zbTBiOHU3Vko1Njl2OWJSN3l4WmRCMUM0Z1BuUDFfUmV6clpVcWVOeWJoSXJINE53QmprVm9sVTFieWxpdGVBM3FhdkV0dTZNX1hxdlZBRzBNTXpRRnNyT2tkRl9GUGl5SU9ldWJYc21JS1VBLTlvRGJ6YUMwZ3ZUV0x0UmtmU05XR01EYTM5VUtrWUtDcnZJREREckxuczlxMUhJUEFad214eVZwTlhDMzlSMmNo?oc=5",
-      "summary": "4 thoughts as top 10 Arizona basketball holds off Colorado State The Coloradoan",
-      "publishedAt": "2026-11-24T07:00:18.000Z",
+      "id": "CBMiswFBVV95cUxQT2NYemhEdnhQTHhTUnhMem03cjY5R3pRX193NjlNWGJ5LWxpeGJRUEZHTURhSVJWTXY3VE1CNUN6RFZjR01wbDAxLXlPQnBKRUhraW5PZ3FKWVJqeEk0ZFl1RmZOT3NoT2dUT2xuS3h6bnFUM1hSNUdhOUVuY0ViNGlCZjBZeG1vYzhMS0kxR0ZRV1lMeU9iYXc2aWJZeWMxeTJkUHVpcTQtRDRsZlBzeHZyQQ",
+      "title": "myColorado mobile app offline after data breach - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2NYemhEdnhQTHhTUnhMem03cjY5R3pRX193NjlNWGJ5LWxpeGJRUEZHTURhSVJWTXY3VE1CNUN6RFZjR01wbDAxLXlPQnBKRUhraW5PZ3FKWVJqeEk0ZFl1RmZOT3NoT2dUT2xuS3h6bnFUM1hSNUdhOUVuY0ViNGlCZjBZeG1vYzhMS0kxR0ZRV1lMeU9iYXc2aWJZeWMxeTJkUHVpcTQtRDRsZlBzeHZyQQ?oc=5",
+      "summary": "myColorado mobile app offline after data breach The Coloradoan",
+      "publishedAt": "2026-11-24T20:07:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
+      "id": "CBMi4gFBVV95cUxPamp0VU1BUWlFUmVSQXQzOEhnNjBJREY3UnpCbFlQQ3BWdUowdW1UZ0MzdlJJTVdCMFRENk5GU2M1WmVLZUJyckpQaURLR2dSZEUwWTJXWjlLRHNfcWlNT0lfTkZkLU85bVhvX1hiN2xOd2c1T1E1WTk3T3J5T2RJVkxlM1ltQjV5T3NDdDM4MFFZSXlITWNRdjF3RnI1SURzU0cyVHRxUUtlN0RhMUliUmNWbFlFaTkzNzd5Rm1KOG5KRVZVUEg1bV9nVDVnVnhNNVlJcW04MVZwWi1qV2hoU0R3",
+      "title": "Top Holiday Stress Release Gift Ideas for 2026 - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPamp0VU1BUWlFUmVSQXQzOEhnNjBJREY3UnpCbFlQQ3BWdUowdW1UZ0MzdlJJTVdCMFRENk5GU2M1WmVLZUJyckpQaURLR2dSZEUwWTJXWjlLRHNfcWlNT0lfTkZkLU85bVhvX1hiN2xOd2c1T1E1WTk3T3J5T2RJVkxlM1ltQjV5T3NDdDM4MFFZSXlITWNRdjF3RnI1SURzU0cyVHRxUUtlN0RhMUliUmNWbFlFaTkzNzd5Rm1KOG5KRVZVUEg1bV9nVDVnVnhNNVlJcW04MVZwWi1qV2hoU0R3?oc=5",
+      "summary": "Top Holiday Stress Release Gift Ideas for 2026 The Taos News",
+      "publishedAt": "2026-11-24T06:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
       "category": "local"
     },
     {
@@ -4579,11 +4579,11 @@
       "category": "design"
     },
     {
-      "id": "CBMingFBVV95cUxQcXp3ZFpOWEFtTjk2bnM5YXpzblN3ekgyMG9EVVBXZ3BxOHptV2drQXhUMHE0TG90R21fbVFPUV9iYmtCa05VV1VrZW5pRmF3aHlOcC15ZVA1bUpKU2Y2eXozZmpZWG9HekdLQlV2a2RJS3o4Vmg3bFZKbWxCcDNGSkpMQ0FCYVVmbE11Z19iZTJoMjdraWVMd2s5aEc1dw",
-      "title": "Bill threatens Colorado's priceless heritage; everyone should be treated like a human being (Letters) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXp3ZFpOWEFtTjk2bnM5YXpzblN3ekgyMG9EVVBXZ3BxOHptV2drQXhUMHE0TG90R21fbVFPUV9iYmtCa05VV1VrZW5pRmF3aHlOcC15ZVA1bUpKU2Y2eXozZmpZWG9HekdLQlV2a2RJS3o4Vmg3bFZKbWxCcDNGSkpMQ0FCYVVmbE11Z19iZTJoMjdraWVMd2s5aEc1dw?oc=5",
-      "summary": "Bill threatens Colorado's priceless heritage; everyone should be treated like a human being (Letters) Daily Camera",
-      "publishedAt": "2026-11-22T11:03:17.000Z",
+      "id": "CBMidEFVX3lxTFBTUTFKSV9NRVh0b0xoeDNCbnJoc3Ata2FHNnlwbGxabVBGUWdMT1NxckJZR0NlZ1RKSFp5NWlDVnJoWFFYQXBFLVRhYUVPRFVVa1daRElrYlZMenJWcHdHakZUT0FxRXliZzFJV2xRR3VQZHlo",
+      "title": "Mead football rolls past Evergreen and into 3A semifinals - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTUTFKSV9NRVh0b0xoeDNCbnJoc3Ata2FHNnlwbGxabVBGUWdMT1NxckJZR0NlZ1RKSFp5NWlDVnJoWFFYQXBFLVRhYUVPRFVVa1daRElrYlZMenJWcHdHakZUT0FxRXliZzFJV2xRR3VQZHlo?oc=5",
+      "summary": "Mead football rolls past Evergreen and into 3A semifinals Boulder Daily Camera",
+      "publishedAt": "2026-11-23T01:21:58.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
