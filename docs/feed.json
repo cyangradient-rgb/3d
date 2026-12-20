@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:28:02.512Z",
+  "generatedAt": "2026-12-20T22:41:04.848Z",
   "sources": [
     {
       "id": "read-something-great",
@@ -46,8 +46,8 @@
       "name": "New Norm",
       "siteUrl": "https://www.newnormmag.com",
       "category": "design",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "id": "interesting-engineering",
@@ -126,8 +126,8 @@
       "name": "Daily Stoic",
       "siteUrl": "https://dailystoic.com",
       "category": "ideas",
-      "status": "error",
-      "error": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "the-marginalian",
@@ -214,8 +214,8 @@
       "name": "Fort Collins Coloradoan",
       "siteUrl": "https://www.coloradoan.com",
       "category": "local",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "id": "taos-news",
@@ -230,8 +230,8 @@
       "name": "Arena Magazine",
       "siteUrl": "https://arenamag.com",
       "category": "ideas",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "id": "surface",
@@ -246,8 +246,8 @@
       "name": "Dwell",
       "siteUrl": "https://www.dwell.com",
       "category": "design",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 403"
     },
     {
       "id": "pitchfork",
@@ -294,11 +294,33 @@
       "name": "Headspace",
       "siteUrl": "https://www.headspace.com/articles",
       "category": "ideas",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 429"
     }
   ],
   "articles": [
+    {
+      "id": "88ikS7K4TihmSJdqjvzp4P",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "summary": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
+      "publishedAt": "2026-12-20T21:29:41.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/oJrgyU4S6TNr5g28LD2s7F-1920-80.jpg",
+      "sourceId": "space-com",
+      "sourceName": "Space.com",
+      "category": "science"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50981693",
+      "title": "An Unneccessary Number of Alphas",
+      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 11 # Comments: 0",
+      "publishedAt": "2026-12-20T21:04:16.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
     {
       "id": "https://www.thebrighterside.news/api/preview?id=132770&secret=cM2XMtKpK3Lj&nonce=3239b783e6",
       "title": "Scientists find a surprising connection between panda urine and female reproduction",
@@ -309,17 +331,6 @@
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=50979897",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 78 # Comments: 19",
-      "publishedAt": "2026-12-20T18:22:56.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
     },
     {
       "id": "https://interestingengineering.com/?p=349189",
@@ -364,17 +375,6 @@
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
       "category": "local"
-    },
-    {
-      "id": "BcHDzkaQ7ot73jMrWMPrgV",
-      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
-      "summary": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
-      "publishedAt": "2026-12-20T15:08:16.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/tPaQAT8s4cosyrUAsQsSJn-1920-80.jpg",
-      "sourceId": "space-com",
-      "sourceName": "Space.com",
-      "category": "science"
     },
     {
       "id": "https://nautil.us/?p=1287774",
@@ -685,11 +685,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979750",
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1",
-      "publishedAt": "2026-12-20T18:11:16.000Z",
+      "id": "https://news.ycombinator.com/item?id=50981562",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 25 # Comments: 0",
+      "publishedAt": "2026-12-20T20:53:11.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -718,6 +718,17 @@
       "category": "science"
     },
     {
+      "id": "BcHDzkaQ7ot73jMrWMPrgV",
+      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
+      "summary": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
+      "publishedAt": "2026-12-20T15:08:16.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/tPaQAT8s4cosyrUAsQsSJn-1920-80.jpg",
+      "sourceId": "space-com",
+      "sourceName": "Space.com",
+      "category": "science"
+    },
+    {
       "id": "6b247c2f3bb6d42fba97247c",
       "title": "Watch Charli XCX Play the Last SNL of the Year",
       "link": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
@@ -727,17 +738,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "28o53hiGuTPp8K5S8VwQjW",
-      "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
-      "link": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
-      "summary": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
-      "publishedAt": "2026-12-20T14:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Lxg7sv58nufUeN4Bej4uPc-1920-80.jpg",
-      "sourceId": "space-com",
-      "sourceName": "Space.com",
-      "category": "science"
     },
     {
       "id": "https://nautil.us/?p=1287766",
@@ -762,11 +762,11 @@
       "category": "local"
     },
     {
-      "id": "CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8",
-      "title": "ToT Light Parade 2026.jpg - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8?oc=5",
-      "summary": "ToT Light Parade 2026.jpg The Taos News",
-      "publishedAt": "2026-12-20T02:15:50.000Z",
+      "id": "CBMiwgFBVV95cUxOc1h4MzFqaG1UMjdJOFNzWF9PblgzQ1M5aHZhc2RRQU13d1BTV2htalNEU0ZaalBLRFpzNTJRelRwcHRmN1JXcTZ5WmdtUVM5NC0wT0xzSjltVjlUYzZzOTY5WFlGT01CXzR4S0diYkdOcHU1ZUNucHAxN09OZlM3d2Jmd3JSbmVqbTlGRnRmc2VnX3RDc3Fubzk0dmhtM21FeGZGY011R1JTUWI3LTQ4YUJUcFAtSld2OXVlTmZXalJLUQ",
+      "title": "Twinkle Parade 2026 - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc1h4MzFqaG1UMjdJOFNzWF9PblgzQ1M5aHZhc2RRQU13d1BTV2htalNEU0ZaalBLRFpzNTJRelRwcHRmN1JXcTZ5WmdtUVM5NC0wT0xzSjltVjlUYzZzOTY5WFlGT01CXzR4S0diYkdOcHU1ZUNucHAxN09OZlM3d2Jmd3JSbmVqbTlGRnRmc2VnX3RDc3Fubzk0dmhtM21FeGZGY011R1JTUWI3LTQ4YUJUcFAtSld2OXVlTmZXalJLUQ?oc=5",
+      "summary": "Twinkle Parade 2026 The Taos News",
+      "publishedAt": "2026-12-20T03:27:44.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -1070,11 +1070,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979538",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 16 # Comments: 0",
-      "publishedAt": "2026-12-20T17:54:24.000Z",
+      "id": "https://news.ycombinator.com/item?id=50980867",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 185 # Comments: 51",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -1103,12 +1103,12 @@
       "category": "general"
     },
     {
-      "id": "b5W9h5jEu7ZTEA6AgAcbgb",
-      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-      "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
-      "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
-      "publishedAt": "2026-12-20T11:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg",
+      "id": "28o53hiGuTPp8K5S8VwQjW",
+      "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
+      "link": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
+      "summary": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
+      "publishedAt": "2026-12-20T14:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Lxg7sv58nufUeN4Bej4uPc-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -1136,11 +1136,11 @@
       "category": "art"
     },
     {
-      "id": "CBMivgFBVV95cUxOZXVGWnQxWVFWVjN0SzdJWndyZUdIcHg0UmpHc0pudU1naFZMbTFoVl9rOFR6V21UMzU3aHQ0RmFaQWxzTGp5cTBWeGhLdWMyVW4xbl9SYjN3bjVidlJyZ0JlcndTdU1hTVlzb1IwdV9yV19xbGVmUlp5dktSdGdHLVZzRURzRE5zWk9xazl0RXV3dWhfNVN2Vy02aWR1aGxNRG5VTkx2ODJ5YUVPQ1FQNmFoMEpaZE5xSWpIRzV3",
-      "title": "NM_RíoGrandeDelNorteNationalMonument_20210219.pdf - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXVGWnQxWVFWVjN0SzdJWndyZUdIcHg0UmpHc0pudU1naFZMbTFoVl9rOFR6V21UMzU3aHQ0RmFaQWxzTGp5cTBWeGhLdWMyVW4xbl9SYjN3bjVidlJyZ0JlcndTdU1hTVlzb1IwdV9yV19xbGVmUlp5dktSdGdHLVZzRURzRE5zWk9xazl0RXV3dWhfNVN2Vy02aWR1aGxNRG5VTkx2ODJ5YUVPQ1FQNmFoMEpaZE5xSWpIRzV3?oc=5",
-      "summary": "NM_RíoGrandeDelNorteNationalMonument_20210219.pdf The Taos News",
-      "publishedAt": "2026-12-19T22:22:47.000Z",
+      "id": "CBMiowFBVV95cUxNRmEtSXVNR01WSmFtclZadjdIYjhWdTA1cTRkOWxLd0t2Ml9nVkVoY29VZ19DZkZlSTE3N3VDY1k3VnMxbU5QOEZKcXd6emlpcmdLZTBpOVhhaWY2WUZRM1pORlJMVy1MdWpibmVVLUFYX3RmU085N3FSMWhIQ19RUnNENHl1Z1hwY1VrTW1UV2V6djZic2FUUlh3S1NFS0g2c0Jj",
+      "title": "ToT Light Parade 2026-18.jpg - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmEtSXVNR01WSmFtclZadjdIYjhWdTA1cTRkOWxLd0t2Ml9nVkVoY29VZ19DZkZlSTE3N3VDY1k3VnMxbU5QOEZKcXd6emlpcmdLZTBpOVhhaWY2WUZRM1pORlJMVy1MdWpibmVVLUFYX3RmU085N3FSMWhIQ19RUnNENHl1Z1hwY1VrTW1UV2V6djZic2FUUlh3S1NFS0g2c0Jj?oc=5",
+      "summary": "ToT Light Parade 2026-18.jpg The Taos News",
+      "publishedAt": "2026-12-20T02:15:53.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -1170,9 +1170,9 @@
     },
     {
       "id": "CBMiigFBVV95cUxPZ3Y5TGc5bTBDWFdqLUJvOWZFd0N5X1EtZ196bC02Ukhrak1YWENnNWZEdHMwaVk1TTlLdzAteVdkVHdkWThpS3N5b1h2WDdHWjNSczR6S2p3TF9aQkJYMjNBOENaajVhRFBnWGt3bk9QakNTOHdIbkZDNTB1Tkg3VExMangtSy03RlE",
-      "title": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense - Boulder Daily Camera",
+      "title": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense - Daily Camera",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3Y5TGc5bTBDWFdqLUJvOWZFd0N5X1EtZ196bC02Ukhrak1YWENnNWZEdHMwaVk1TTlLdzAteVdkVHdkWThpS3N5b1h2WDdHWjNSczR6S2p3TF9aQkJYMjNBOENaajVhRFBnWGt3bk9QakNTOHdIbkZDNTB1Tkg3VExMangtSy03RlE?oc=5",
-      "summary": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense Boulder Daily Camera",
+      "summary": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense Daily Camera",
       "publishedAt": "2026-12-19T00:30:57.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
@@ -1455,11 +1455,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979374",
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 9 # Comments: 1",
-      "publishedAt": "2026-12-20T17:41:43.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -1488,6 +1488,17 @@
       "category": "general"
     },
     {
+      "id": "b5W9h5jEu7ZTEA6AgAcbgb",
+      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+      "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+      "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
+      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg",
+      "sourceId": "space-com",
+      "sourceName": "Space.com",
+      "category": "science"
+    },
+    {
       "id": "https://coloradosun.com/?p=512836",
       "title": "Carman: The revenue jackpot promised from the new Broncos stadium is magical thinking",
       "link": "https://coloradosun.com/2026/12/20/denver-broncos-stadium-opinion-carman-2/",
@@ -1499,22 +1510,11 @@
       "category": "local"
     },
     {
-      "id": "5KPuV8nagNzTvje9FNeKwj",
-      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-      "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
-      "publishedAt": "2026-12-20T05:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
-      "sourceId": "space-com",
-      "sourceName": "Space.com",
-      "category": "science"
-    },
-    {
-      "id": "CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ",
-      "title": "Taos Schools unanimously renews superintendent’s contract - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ?oc=5",
-      "summary": "Taos Schools unanimously renews superintendent’s contract The Taos News",
-      "publishedAt": "2026-12-19T22:22:33.000Z",
+      "id": "CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8",
+      "title": "ToT Light Parade 2026.jpg - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8?oc=5",
+      "summary": "ToT Light Parade 2026.jpg The Taos News",
+      "publishedAt": "2026-12-20T02:15:50.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -1840,11 +1840,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979301",
-      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-      "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 66 # Comments: 41",
-      "publishedAt": "2026-12-20T17:35:58.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979750",
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 107 # Comments: 13",
+      "publishedAt": "2026-12-20T18:11:16.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -1873,6 +1873,17 @@
       "category": "local"
     },
     {
+      "id": "5KPuV8nagNzTvje9FNeKwj",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
+      "sourceId": "space-com",
+      "sourceName": "Space.com",
+      "category": "science"
+    },
+    {
       "id": "https://www.thebrighterside.news/api/preview?id=132779&secret=cM2XMtKpK3Lj&nonce=3239b783e6",
       "title": "Fitness trackers can boost motivation and movement but at a surprising cost",
       "link": "https://www.thebrighterside.news/post/fitness-trackers-can-boost-motivation-and-movement-but-at-a-surprising-cost/",
@@ -1884,15 +1895,15 @@
       "category": "general"
     },
     {
-      "id": "XGSa9JJYRBe5rPQTGH4Xsk",
-      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-      "publishedAt": "2026-12-19T17:45:09.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
-      "sourceId": "space-com",
-      "sourceName": "Space.com",
-      "category": "science"
+      "id": "CBMivgFBVV95cUxOZXVGWnQxWVFWVjN0SzdJWndyZUdIcHg0UmpHc0pudU1naFZMbTFoVl9rOFR6V21UMzU3aHQ0RmFaQWxzTGp5cTBWeGhLdWMyVW4xbl9SYjN3bjVidlJyZ0JlcndTdU1hTVlzb1IwdV9yV19xbGVmUlp5dktSdGdHLVZzRURzRE5zWk9xazl0RXV3dWhfNVN2Vy02aWR1aGxNRG5VTkx2ODJ5YUVPQ1FQNmFoMEpaZE5xSWpIRzV3",
+      "title": "NM_RíoGrandeDelNorteNationalMonument_20210219.pdf - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXVGWnQxWVFWVjN0SzdJWndyZUdIcHg0UmpHc0pudU1naFZMbTFoVl9rOFR6V21UMzU3aHQ0RmFaQWxzTGp5cTBWeGhLdWMyVW4xbl9SYjN3bjVidlJyZ0JlcndTdU1hTVlzb1IwdV9yV19xbGVmUlp5dktSdGdHLVZzRURzRE5zWk9xazl0RXV3dWhfNVN2Vy02aWR1aGxNRG5VTkx2ODJ5YUVPQ1FQNmFoMEpaZE5xSWpIRzV3?oc=5",
+      "summary": "NM_RíoGrandeDelNorteNationalMonument_20210219.pdf The Taos News",
+      "publishedAt": "2026-12-19T22:22:47.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://nautil.us/?p=1287746",
@@ -1907,9 +1918,9 @@
     },
     {
       "id": "CBMidkFVX3lxTE5TcC1RRUFWOHplUFg3eFVrYlk1RjZDNFdOTTZETW9PejNVQllLUjJGamdrV2RNMGRKNUdXMVAxdUdqS1hiUXZxVDV1Z19jaEQwLWxBVnM5dU5lcHEyaGJhNm9Sdm9NbG5manhjZDAwdjYwZVczaWc",
-      "title": "CU Boulder scientists discover first new land mammal from US in over 80 years - Boulder Daily Camera",
+      "title": "CU Boulder scientists discover first new land mammal from US in over 80 years - Daily Camera",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TcC1RRUFWOHplUFg3eFVrYlk1RjZDNFdOTTZETW9PejNVQllLUjJGamdrV2RNMGRKNUdXMVAxdUdqS1hiUXZxVDV1Z19jaEQwLWxBVnM5dU5lcHEyaGJhNm9Sdm9NbG5manhjZDAwdjYwZVczaWc?oc=5",
-      "summary": "CU Boulder scientists discover first new land mammal from US in over 80 years Boulder Daily Camera",
+      "summary": "CU Boulder scientists discover first new land mammal from US in over 80 years Daily Camera",
       "publishedAt": "2026-12-18T21:13:49.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
@@ -1959,17 +1970,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMi3wFBVV95cUxOdDZqa1dPMnhfc0FaWk9vOFNEMEluOFVoMm95c0k1eWY0T3UwZVJOdmNtTXIyYVlpT0tsWFljLTdHSWJULWx5VGc3Z0stR1BSWVVSdnRBaTBPa2gyaDVDdUplTXJfcTltdHRoYlp1T1U2LVktOU1jVF9lMHdESlpKdS1IQ05XSk44ME1pOF9fQ3QxemM1TFN2OUVPWWE5X2xqcE9ZTFFNdlBKUG5rUFhXSWlSaGtCdUVsV2gtZEdYODhfTmpON2JVdlVzeUJoUjBUN0Y4MEZ4VGo4X29icm4w",
-      "title": "NEST shelter seeks staff, support amid 'Code Blue' weather - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdDZqa1dPMnhfc0FaWk9vOFNEMEluOFVoMm95c0k1eWY0T3UwZVJOdmNtTXIyYVlpT0tsWFljLTdHSWJULWx5VGc3Z0stR1BSWVVSdnRBaTBPa2gyaDVDdUplTXJfcTltdHRoYlp1T1U2LVktOU1jVF9lMHdESlpKdS1IQ05XSk44ME1pOF9fQ3QxemM1TFN2OUVPWWE5X2xqcE9ZTFFNdlBKUG5rUFhXSWlSaGtCdUVsV2gtZEdYODhfTmpON2JVdlVzeUJoUjBUN0Y4MEZ4VGo4X29icm4w?oc=5",
-      "summary": "NEST shelter seeks staff, support amid 'Code Blue' weather The Taos News",
-      "publishedAt": "2026-12-18T15:28:28.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
     },
     {
       "id": "https://www.mindful.org/?p=670544",
@@ -2225,11 +2225,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50978800",
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 79 # Comments: 36",
-      "publishedAt": "2026-12-20T16:57:50.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979732",
+      "title": "What models do when humanity disappears",
+      "link": "https://octopus-os.si/experiments/silent-earth/",
+      "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 41 # Comments: 15",
+      "publishedAt": "2026-12-20T18:09:31.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -2258,6 +2258,17 @@
       "category": "local"
     },
     {
+      "id": "CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ",
+      "title": "Taos Schools unanimously renews superintendent’s contract - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ?oc=5",
+      "summary": "Taos Schools unanimously renews superintendent’s contract The Taos News",
+      "publishedAt": "2026-12-19T22:22:33.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
       "id": "https://www.thebrighterside.news/api/preview?id=125518&secret=cM2XMtKpK3Lj&nonce=e72fee4c36",
       "title": "Billions of invasive fish fill the Great Lakes, but nearby rivers still have a chance",
       "link": "https://www.thebrighterside.news/post/billions-of-invasive-fish-fill-the-great-lakes-but-nearby-rivers-still-have-a-chance/",
@@ -2269,12 +2280,12 @@
       "category": "general"
     },
     {
-      "id": "RtpEDYu6n5JsNrPMgAziae",
-      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
-      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
-      "publishedAt": "2026-12-19T15:41:30.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
+      "id": "XGSa9JJYRBe5rPQTGH4Xsk",
+      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+      "publishedAt": "2026-12-19T17:45:09.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -2292,9 +2303,9 @@
     },
     {
       "id": "CBMiggFBVV95cUxOLWctWW5GakR6amY0U3NucU5VSWpkNWhpS2ZKOUNTM1cya1VXT2dXM1dTeHMzMEt1M1RFa2VZbjVDTC0xRVdwS3JBUHJmNVRraWUtWjRRU2RiWGNGWVA2NWlGcURNREtVRTN4dlcweDdvRV81cjd0and1ZGJPZ3lfVlp3",
-      "title": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County - Boulder Daily Camera",
+      "title": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County - Daily Camera",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWctWW5GakR6amY0U3NucU5VSWpkNWhpS2ZKOUNTM1cya1VXT2dXM1dTeHMzMEt1M1RFa2VZbjVDTC0xRVdwS3JBUHJmNVRraWUtWjRRU2RiWGNGWVA2NWlGcURNREtVRTN4dlcweDdvRV81cjd0and1ZGJPZ3lfVlp3?oc=5",
-      "summary": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County Boulder Daily Camera",
+      "summary": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County Daily Camera",
       "publishedAt": "2026-12-18T20:38:59.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
@@ -2344,17 +2355,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB",
-      "title": "Taos county enacts data center moratorium - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB?oc=5",
-      "summary": "Taos county enacts data center moratorium The Taos News",
-      "publishedAt": "2026-12-17T17:08:57.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=187874",
@@ -2599,11 +2599,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50978627",
-      "title": "It's already too late",
-      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 526 # Comments: 489",
-      "publishedAt": "2026-12-20T16:41:00.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979538",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 76 # Comments: 13",
+      "publishedAt": "2026-12-20T17:54:24.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -2643,12 +2643,12 @@
       "category": "general"
     },
     {
-      "id": "72e5Pdg9zAziaH9AbRoKDG",
-      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-      "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-      "publishedAt": "2026-12-19T15:07:51.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
+      "id": "RtpEDYu6n5JsNrPMgAziae",
+      "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+      "publishedAt": "2026-12-19T15:41:30.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -2709,6 +2709,17 @@
       "category": "design"
     },
     {
+      "id": "CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB",
+      "title": "Taos county enacts data center moratorium - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB?oc=5",
+      "summary": "Taos county enacts data center moratorium The Taos News",
+      "publishedAt": "2026-12-17T17:08:57.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
       "id": "https://www.surfacemag.com/?p=216521",
       "title": "Pierre Yovanovitch and Vincent Huguet Reunite at Theater Basel, and Other News",
       "link": "https://www.surfacemag.com/articles/pierre-yovanovitch-and-vincent-huguet-reunite-at-theater-basel/",
@@ -2718,17 +2729,6 @@
       "sourceId": "surface",
       "sourceName": "Surface",
       "category": "design"
-    },
-    {
-      "id": "CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg",
-      "title": "Stray Hearts Animal Shelter Report - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg?oc=5",
-      "summary": "Stray Hearts Animal Shelter Report The Taos News",
-      "publishedAt": "2026-12-17T09:33:37.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=88251",
@@ -2973,11 +2973,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50977830",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 56 # Comments: 21",
-      "publishedAt": "2026-12-20T15:23:44.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979374",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
+      "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 46 # Comments: 14",
+      "publishedAt": "2026-12-20T17:41:43.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -2995,6 +2995,17 @@
       "category": "science"
     },
     {
+      "id": "72e5Pdg9zAziaH9AbRoKDG",
+      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+      "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+      "publishedAt": "2026-12-19T15:07:51.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
+      "sourceId": "space-com",
+      "sourceName": "Space.com",
+      "category": "science"
+    },
+    {
       "id": "https://www.thebrighterside.news/api/preview?id=132800&secret=cM2XMtKpK3Lj&nonce=488c033552",
       "title": "Matthew’s Star of Bethlehem may not have been a real celestial object",
       "link": "https://www.thebrighterside.news/post/matthews-star-of-bethlehem-may-not-have-been-a-real-celestial-object/",
@@ -3004,17 +3015,6 @@
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
-    },
-    {
-      "id": "ergzUqGmgsTERCXkaXn2PN",
-      "title": "Will we ever be able to accurately predict the northern lights?",
-      "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-      "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/34DKtUPGsreAGLAgY4upNK-1920-80.jpg",
-      "sourceId": "space-com",
-      "sourceName": "Space.com",
-      "category": "science"
     },
     {
       "id": "https://coloradosun.com/?p=513333",
@@ -3028,6 +3028,17 @@
       "category": "local"
     },
     {
+      "id": "CBMigAFBVV95cUxPcldmYWhwNkN6eUlwZkpmeDFEbU56M0Fac0VmZk1LSnJQNVQ2Y3kta1NvRWFYVHdGUVpBMzlKOW41a0xfeHQ2ZnZrbkp6LXlibzFMSnJMLVJudFhQdHUzUFRWSk91ZmdTZ01JTjU0MERibnVBcmxqSVVfa090REZFZw",
+      "title": "Floating data center will operate off Norway to show how offshore wind could power AI - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcldmYWhwNkN6eUlwZkpmeDFEbU56M0Fac0VmZk1LSnJQNVQ2Y3kta1NvRWFYVHdGUVpBMzlKOW41a0xfeHQ2ZnZrbkp6LXlibzFMSnJMLVJudFhQdHUzUFRWSk91ZmdTZ01JTjU0MERibnVBcmxqSVVfa090REZFZw?oc=5",
+      "summary": "Floating data center will operate off Norway to show how offshore wind could power AI Boulder Daily Camera",
+      "publishedAt": "2026-12-18T17:17:36.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287726",
       "title": "Costa Rica Is Buzzing with 79 New Fly Species",
       "link": "https://nautil.us/costa-rica-is-buzzing-with-79-new-fly-species-1287726/",
@@ -3037,17 +3048,6 @@
       "sourceId": "nautilus",
       "sourceName": "Nautilus",
       "category": "science"
-    },
-    {
-      "id": "CBMinAFBVV95cUxQTEZPV2otM3hvTi1wVkNYRDREcTlfekRUTkxELS1tM1VCNkFUMzJoU0JtS1dRZi01Y1ZiZkJKVjU5Y2pWdnhQam5tajllSGhYdXJPenBGYTVUX0ZlTzNTMC1Sa0pUOTd2cEtIVWhPVEpsVGJKVzRISkE5ajltNnlGa3B4OTNDVjlyUVUyRVcwS1FOYXozenpGTXpEYXc",
-      "title": "CU Buffs soccer twins Faith, Hope Leyba sign with NWSL’s Orlando Pride - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEZPV2otM3hvTi1wVkNYRDREcTlfekRUTkxELS1tM1VCNkFUMzJoU0JtS1dRZi01Y1ZiZkJKVjU5Y2pWdnhQam5tajllSGhYdXJPenBGYTVUX0ZlTzNTMC1Sa0pUOTd2cEtIVWhPVEpsVGJKVzRISkE5ajltNnlGa3B4OTNDVjlyUVUyRVcwS1FOYXozenpGTXpEYXc?oc=5",
-      "summary": "CU Buffs soccer twins Faith, Hope Leyba sign with NWSL’s Orlando Pride Boulder Daily Camera",
-      "publishedAt": "2026-12-18T16:50:42.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "6b252c913bb6d42fba9724b9",
@@ -3083,11 +3083,11 @@
       "category": "local"
     },
     {
-      "id": "CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw",
-      "title": "Abe's Cantina Y Cocina begins new chapter - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw?oc=5",
-      "summary": "Abe's Cantina Y Cocina begins new chapter The Taos News",
-      "publishedAt": "2026-12-17T09:16:58.000Z",
+      "id": "CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg",
+      "title": "Stray Hearts Animal Shelter Report - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg?oc=5",
+      "summary": "Stray Hearts Animal Shelter Report The Taos News",
+      "publishedAt": "2026-12-17T09:33:37.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -3347,11 +3347,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50977627",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 …",
-      "publishedAt": "2026-12-20T15:06:01.000Z",
+      "id": "https://news.ycombinator.com/item?id=50978800",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 168 # Comments: 64",
+      "publishedAt": "2026-12-20T16:57:50.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -3369,12 +3369,12 @@
       "category": "science"
     },
     {
-      "id": "Bqqqa9Et9nYP3NLN2eCBHP",
-      "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-      "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/YttcVYXYfcRTqnR6tXAC2B-1920-80.jpg",
+      "id": "ergzUqGmgsTERCXkaXn2PN",
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+      "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/34DKtUPGsreAGLAgY4upNK-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -3402,11 +3402,11 @@
       "category": "local"
     },
     {
-      "id": "CBMiqgFBVV95cUxPX0cyWV9UN0ZpWHZCX0NPazRvZ0Z6dEV0MWg4V2FZZ2hlQzI1b01yaWR2UTZxbGJGQnkwbGZHSGZDQXJtVnJvWmRyOGxWN1RaZ0JYM19aX21JSFNua1FOcGxGUHVTRlFXTXZXdl83TWgxcDFCQmpibXFmOTh6RUQzWmlwRTFxNXJGZVV0c3Z2RWlKX3EzNzd3WHJaX3oyWWdTdVhaUUVHUF81UQ",
-      "title": "Boulder needs the Greenbriar to Doudy Draw connection; eroding the Second Amendment; restructuring secondary schools (Letters) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0cyWV9UN0ZpWHZCX0NPazRvZ0Z6dEV0MWg4V2FZZ2hlQzI1b01yaWR2UTZxbGJGQnkwbGZHSGZDQXJtVnJvWmRyOGxWN1RaZ0JYM19aX21JSFNua1FOcGxGUHVTRlFXTXZXdl83TWgxcDFCQmpibXFmOTh6RUQzWmlwRTFxNXJGZVV0c3Z2RWlKX3EzNzd3WHJaX3oyWWdTdVhaUUVHUF81UQ?oc=5",
-      "summary": "Boulder needs the Greenbriar to Doudy Draw connection; eroding the Second Amendment; restructuring secondary schools (Letters) Daily Camera",
-      "publishedAt": "2026-12-18T15:50:51.000Z",
+      "id": "CBMinAFBVV95cUxQTEZPV2otM3hvTi1wVkNYRDREcTlfekRUTkxELS1tM1VCNkFUMzJoU0JtS1dRZi01Y1ZiZkJKVjU5Y2pWdnhQam5tajllSGhYdXJPenBGYTVUX0ZlTzNTMC1Sa0pUOTd2cEtIVWhPVEpsVGJKVzRISkE5ajltNnlGa3B4OTNDVjlyUVUyRVcwS1FOYXozenpGTXpEYXc",
+      "title": "CU Buffs soccer twins Faith, Hope Leyba sign with NWSL’s Orlando Pride - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEZPV2otM3hvTi1wVkNYRDREcTlfekRUTkxELS1tM1VCNkFUMzJoU0JtS1dRZi01Y1ZiZkJKVjU5Y2pWdnhQam5tajllSGhYdXJPenBGYTVUX0ZlTzNTMC1Sa0pUOTd2cEtIVWhPVEpsVGJKVzRISkE5ajltNnlGa3B4OTNDVjlyUVUyRVcwS1FOYXozenpGTXpEYXc?oc=5",
+      "summary": "CU Buffs soccer twins Faith, Hope Leyba sign with NWSL’s Orlando Pride Boulder Daily Camera",
+      "publishedAt": "2026-12-18T16:50:42.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -3457,11 +3457,11 @@
       "category": "local"
     },
     {
-      "id": "CBMiqwFBVV95cUxNZ0ZnTTktbkRwYkN1OW5hdTZhX3lUSDVadU5Fd0FEOGtWdTA1MTZQSi0zcFhucTRaNXNjd25XMFd4aUlHLXBYdGpyQ0hJR0E2a3VwbzFtVGpnSmJLbTV4R1hENGN1Qkd3NVJCYXlUQUVEYXpNZlJrSXhYOWlrYzRtWVd5UXpROUJBUlJTbEYzbmxwbUtRdUgxTDE2OVplS2RPZ1M4TU1PcVhteEE",
-      "title": "This week on \"Voices of Taos\" - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0ZnTTktbkRwYkN1OW5hdTZhX3lUSDVadU5Fd0FEOGtWdTA1MTZQSi0zcFhucTRaNXNjd25XMFd4aUlHLXBYdGpyQ0hJR0E2a3VwbzFtVGpnSmJLbTV4R1hENGN1Qkd3NVJCYXlUQUVEYXpNZlJrSXhYOWlrYzRtWVd5UXpROUJBUlJTbEYzbmxwbUtRdUgxTDE2OVplS2RPZ1M4TU1PcVhteEE?oc=5",
-      "summary": "This week on \"Voices of Taos\" The Taos News",
-      "publishedAt": "2026-12-17T09:12:38.000Z",
+      "id": "CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw",
+      "title": "Abe's Cantina Y Cocina begins new chapter - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw?oc=5",
+      "summary": "Abe's Cantina Y Cocina begins new chapter The Taos News",
+      "publishedAt": "2026-12-17T09:16:58.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -3721,11 +3721,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50977377",
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "link": "https://github.com/hitxueliang/cancel-without-pain",
-      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 90 # Comments: 5",
-      "publishedAt": "2026-12-20T14:40:15.000Z",
+      "id": "https://news.ycombinator.com/item?id=50977830",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 73 # Comments: 42",
+      "publishedAt": "2026-12-20T15:23:44.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -3743,12 +3743,12 @@
       "category": "science"
     },
     {
-      "id": "5BysVkCMHWiajZHVLUnmZ7",
-      "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
-      "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
-      "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Z8qk2tVGpj5hVjhxTXN5kR-1920-80.jpg",
+      "id": "Bqqqa9Et9nYP3NLN2eCBHP",
+      "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "summary": "SpaceX now plans to launch the 16th test flight of its Starship megarocket on Monday (Dec. 21) after a Sunday pad abort, and you can watch the action live.",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/YttcVYXYfcRTqnR6tXAC2B-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -3776,6 +3776,17 @@
       "category": "general"
     },
     {
+      "id": "CBMiqgFBVV95cUxPX0cyWV9UN0ZpWHZCX0NPazRvZ0Z6dEV0MWg4V2FZZ2hlQzI1b01yaWR2UTZxbGJGQnkwbGZHSGZDQXJtVnJvWmRyOGxWN1RaZ0JYM19aX21JSFNua1FOcGxGUHVTRlFXTXZXdl83TWgxcDFCQmpibXFmOTh6RUQzWmlwRTFxNXJGZVV0c3Z2RWlKX3EzNzd3WHJaX3oyWWdTdVhaUUVHUF81UQ",
+      "title": "Boulder needs the Greenbriar to Doudy Draw connection; eroding the Second Amendment; restructuring secondary schools (Letters) - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0cyWV9UN0ZpWHZCX0NPazRvZ0Z6dEV0MWg4V2FZZ2hlQzI1b01yaWR2UTZxbGJGQnkwbGZHSGZDQXJtVnJvWmRyOGxWN1RaZ0JYM19aX21JSFNua1FOcGxGUHVTRlFXTXZXdl83TWgxcDFCQmpibXFmOTh6RUQzWmlwRTFxNXJGZVV0c3Z2RWlKX3EzNzd3WHJaX3oyWWdTdVhaUUVHUF81UQ?oc=5",
+      "summary": "Boulder needs the Greenbriar to Doudy Draw connection; eroding the Second Amendment; restructuring secondary schools (Letters) Daily Camera",
+      "publishedAt": "2026-12-18T15:50:51.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287721",
       "title": "Why Baseball Umpires Blow Calls",
       "link": "https://nautil.us/why-baseball-umpires-blow-calls-1287721/",
@@ -3796,17 +3807,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "CBMijAFBVV95cUxOWGhHbXpWLUMwQ2ZQb3doZWdjY1FxWGt1SHhnZWk1SmotQVl5TDFQQUFJMkxMbjVicTI2T2dDc2pzS1Z4WDliQWttWXg1VE9qQWhfTFNucnpMMm01V3JZSXF4Mmhpc0VpLVRUQ1l2X29VR3hpME8xbTNDWjZ4R1JKNVo3a3dOXzZraE12ZQ",
-      "title": "Van Matre, Ochs give Fairview boys basketball plenty of lift in rout of Boulder - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGhHbXpWLUMwQ2ZQb3doZWdjY1FxWGt1SHhnZWk1SmotQVl5TDFQQUFJMkxMbjVicTI2T2dDc2pzS1Z4WDliQWttWXg1VE9qQWhfTFNucnpMMm01V3JZSXF4Mmhpc0VpLVRUQ1l2X29VR3hpME8xbTNDWjZ4R1JKNVo3a3dOXzZraE12ZQ?oc=5",
-      "summary": "Van Matre, Ochs give Fairview boys basketball plenty of lift in rout of Boulder Boulder Daily Camera",
-      "publishedAt": "2026-12-18T04:20:28.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "CBMiogFBVV95cUxNSFJKQzdZX2J1OThQUTBLWjVTdEpOcHNObTEtQ0dqUzVEVE5FY19xRTdUV2M1LTZiMVJVLXkzOXVBMThOZXpISlBVM1N4R0xXd1JpUko3SjQ0NDRNWTJhak41TGhxb0ZHZGdnWnN4RkNTcnJlaTl1ZkJBcG96NmNJMEpfeTVuYll0R3Byck05amgxenZRNGlxSVJ3Z2swdTlGNnc",
@@ -4095,23 +4095,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50977135",
-      "title": "Ask HN: Future of AI?",
-      "link": "https://news.ycombinator.com/item?id=50977135",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamic…",
-      "publishedAt": "2026-12-20T14:12:38.000Z",
+      "id": "https://news.ycombinator.com/item?id=50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 …",
+      "publishedAt": "2026-12-20T15:06:01.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "LiZZjm3ppFNXSquaoRrptQ",
-      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
-      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-      "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
-      "publishedAt": "2026-12-18T22:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/52TQpSLVoNhamVPoepwvJ-1920-80.jpg",
+      "id": "5BysVkCMHWiajZHVLUnmZ7",
+      "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+      "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+      "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Z8qk2tVGpj5hVjhxTXN5kR-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -4128,11 +4128,11 @@
       "category": "art"
     },
     {
-      "id": "CBMirAFBVV95cUxQRjVHWDdiSy0zN2pqTU1JRk1vOUNISktxT05BMG9rLXhXN09QWUpfQ1Z6NXZKOGptTmxyb1NRY0tGNDhpLVFKWTNpYkdiMks2U3M2Y1lET1VrcUNfbjdmX0dkV1VTMkdBSmd5UDlrZXA5UGs0MlkwbFhLXzRSZVJuZm4zREZVSWJsTlljOGd3cmxfSkxUUjZONVJxa09DX3E5NVk3WWtqYzhJNWJz",
-      "title": "CU Buffs RB Richard Young plans to enter transfer portal, report says - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRjVHWDdiSy0zN2pqTU1JRk1vOUNISktxT05BMG9rLXhXN09QWUpfQ1Z6NXZKOGptTmxyb1NRY0tGNDhpLVFKWTNpYkdiMks2U3M2Y1lET1VrcUNfbjdmX0dkV1VTMkdBSmd5UDlrZXA5UGs0MlkwbFhLXzRSZVJuZm4zREZVSWJsTlljOGd3cmxfSkxUUjZONVJxa09DX3E5NVk3WWtqYzhJNWJz?oc=5",
-      "summary": "CU Buffs RB Richard Young plans to enter transfer portal, report says Daily Camera",
-      "publishedAt": "2026-12-17T19:58:18.000Z",
+      "id": "CBMijAFBVV95cUxOWGhHbXpWLUMwQ2ZQb3doZWdjY1FxWGt1SHhnZWk1SmotQVl5TDFQQUFJMkxMbjVicTI2T2dDc2pzS1Z4WDliQWttWXg1VE9qQWhfTFNucnpMMm01V3JZSXF4Mmhpc0VpLVRUQ1l2X29VR3hpME8xbTNDWjZ4R1JKNVo3a3dOXzZraE12ZQ",
+      "title": "Van Matre, Ochs give Fairview boys basketball plenty of lift in rout of Boulder - Boulder Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGhHbXpWLUMwQ2ZQb3doZWdjY1FxWGt1SHhnZWk1SmotQVl5TDFQQUFJMkxMbjVicTI2T2dDc2pzS1Z4WDliQWttWXg1VE9qQWhfTFNucnpMMm01V3JZSXF4Mmhpc0VpLVRUQ1l2X29VR3hpME8xbTNDWjZ4R1JKNVo3a3dOXzZraE12ZQ?oc=5",
+      "summary": "Van Matre, Ochs give Fairview boys basketball plenty of lift in rout of Boulder Boulder Daily Camera",
+      "publishedAt": "2026-12-18T04:20:28.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -4296,7 +4296,7 @@
       "id": "https://news.ycombinator.com/item?id=50976255",
       "title": "Block Anthropic traffic from your websites",
       "link": "https://github.com/LEXUGE/robotic",
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1179 # Comments: 481",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1308 # Comments: 563",
       "publishedAt": "2026-12-20T12:37:23.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
@@ -4304,12 +4304,12 @@
       "category": "tech"
     },
     {
-      "id": "ZCnkB7JkjfEBroVrpGoQun",
-      "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-      "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
-      "publishedAt": "2026-12-18T21:02:34.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
+      "id": "LiZZjm3ppFNXSquaoRrptQ",
+      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+      "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
+      "publishedAt": "2026-12-18T22:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/52TQpSLVoNhamVPoepwvJ-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
@@ -4326,11 +4326,11 @@
       "category": "art"
     },
     {
-      "id": "CBMihgFBVV95cUxPLV82bVQtWldwS0c5X3UwcGNKYmoxejlaSmY3bHhWakJROGNtSDlEdzRKaUkxYjM5aGs5a2hsYmtiVkw0R1hJOU1xdHJhS2xOeG52VzNWMTBVWUR2WEdzVnF4alh5alRKTGlZaVg4R2liV09IVGZTNldyLUJnTjA0aElIbm5wdw",
-      "title": "3 CU Boulder students among 6 killed in eastern Nevada crash - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLV82bVQtWldwS0c5X3UwcGNKYmoxejlaSmY3bHhWakJROGNtSDlEdzRKaUkxYjM5aGs5a2hsYmtiVkw0R1hJOU1xdHJhS2xOeG52VzNWMTBVWUR2WEdzVnF4alh5alRKTGlZaVg4R2liV09IVGZTNldyLUJnTjA0aElIbm5wdw?oc=5",
-      "summary": "3 CU Boulder students among 6 killed in eastern Nevada crash Daily Camera",
-      "publishedAt": "2026-12-17T18:22:22.000Z",
+      "id": "CBMirAFBVV95cUxQRjVHWDdiSy0zN2pqTU1JRk1vOUNISktxT05BMG9rLXhXN09QWUpfQ1Z6NXZKOGptTmxyb1NRY0tGNDhpLVFKWTNpYkdiMks2U3M2Y1lET1VrcUNfbjdmX0dkV1VTMkdBSmd5UDlrZXA5UGs0MlkwbFhLXzRSZVJuZm4zREZVSWJsTlljOGd3cmxfSkxUUjZONVJxa09DX3E5NVk3WWtqYzhJNWJz",
+      "title": "CU Buffs RB Richard Young plans to enter transfer portal, report says - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRjVHWDdiSy0zN2pqTU1JRk1vOUNISktxT05BMG9rLXhXN09QWUpfQ1Z6NXZKOGptTmxyb1NRY0tGNDhpLVFKWTNpYkdiMks2U3M2Y1lET1VrcUNfbjdmX0dkV1VTMkdBSmd5UDlrZXA5UGs0MlkwbFhLXzRSZVJuZm4zREZVSWJsTlljOGd3cmxfSkxUUjZONVJxa09DX3E5NVk3WWtqYzhJNWJz?oc=5",
+      "summary": "CU Buffs RB Richard Young plans to enter transfer portal, report says Daily Camera",
+      "publishedAt": "2026-12-17T19:58:18.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -4494,7 +4494,7 @@
       "id": "https://news.ycombinator.com/item?id=50975635",
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
       "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 481 # Comments: 268",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 612 # Comments: 314",
       "publishedAt": "2026-12-20T11:13:15.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
@@ -4502,15 +4502,26 @@
       "category": "tech"
     },
     {
-      "id": "sCGTYqcijdPMWQJhz3A2J7",
-      "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-      "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
-      "summary": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
-      "publishedAt": "2026-12-18T21:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/cUXWtowHPCZHDZRRtLpJLN-1920-80.jpg",
+      "id": "ZCnkB7JkjfEBroVrpGoQun",
+      "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+      "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+      "publishedAt": "2026-12-18T21:02:34.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
+    },
+    {
+      "id": "CBMiowFBVV95cUxQZ3ZnUkFFQU82QUo5MjZkYVRYTkZrbThaWWxyeWp5V085X1VMc3ZsbVdycEk4ejFVdTFzV0E4cHRFMy1HbkNjRzVxYW94Y2N0Y3hmdWtyekJZMmx0YTRRTDNTQ1VTRnhsRjl3RHJoRHhlc3I5MnBTVEZWbmpsRkg3S09BbE5UWVU0dFZGWnptdnFrNmZ4WHpTNEZiaHgxMHAtUTlz",
+      "title": "Tad Boyle says NABC recommendation might have spared NCAA eligibility headaches - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ3ZnUkFFQU82QUo5MjZkYVRYTkZrbThaWWxyeWp5V085X1VMc3ZsbVdycEk4ejFVdTFzV0E4cHRFMy1HbkNjRzVxYW94Y2N0Y3hmdWtyekJZMmx0YTRRTDNTQ1VTRnhsRjl3RHJoRHhlc3I5MnBTVEZWbmpsRkg3S09BbE5UWVU0dFZGWnptdnFrNmZ4WHpTNEZiaHgxMHAtUTlz?oc=5",
+      "summary": "Tad Boyle says NABC recommendation might have spared NCAA eligibility headaches Daily Camera",
+      "publishedAt": "2026-12-17T19:21:23.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
     },
     {
       "id": "6b23f4f285429d4708d2e887",
@@ -4524,21 +4535,10 @@
       "category": "art"
     },
     {
-      "id": "CBMiggFBVV95cUxNUk54b1NSclo3NHNPcFBwbXU1RkpGajlLVXZnbkJmVDRneWtTaVQ3TC1zSTA4dmsyLUw2Ql96MmxhUkpremZYRDVCWmw2bk5GaF9ncVc3RE5id0Q5MWg2UUpyTjRmdmxKTU5idXJPbHVPaUYxcDJDeHI0NjRub3lzcFVR",
-      "title": "Sundance closes out film debuts in Boulder with buzzy screenwriter’s romantic drama ‘Saturn Return’ - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUk54b1NSclo3NHNPcFBwbXU1RkpGajlLVXZnbkJmVDRneWtTaVQ3TC1zSTA4dmsyLUw2Ql96MmxhUkpremZYRDVCWmw2bk5GaF9ncVc3RE5id0Q5MWg2UUpyTjRmdmxKTU5idXJPbHVPaUYxcDJDeHI0NjRub3lzcFVR?oc=5",
-      "summary": "Sundance closes out film debuts in Boulder with buzzy screenwriter’s romantic drama ‘Saturn Return’ Boulder Daily Camera",
-      "publishedAt": "2026-12-17T16:01:28.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
-      "id": "CBMivwFBVV95cUxQYjlmbnNuM3E2UXhSWEVhM1dKOVh3MTVRa1dCNzFjdERqV3hzYmVyQXl2LTdDaEwxVEZqTDduaDlDMEdHMlVsWDdYUW0wQ1hZS0lzbDhZcGZHbVRGbHlDcHVVM3hkRkZiV3owTGRtQ2NDeW1hSXNLSDlZcjNJNXFyT2Zpc3hRbzZSMzlHckxRYWh2bDV2Q1M4N2FlaVB1M0QxVmNOdkpGd2lJdmtsVmgwMVdmVml5S2hURTZ4dXlsNA",
-      "title": "The family bringing light to Taos - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjlmbnNuM3E2UXhSWEVhM1dKOVh3MTVRa1dCNzFjdERqV3hzYmVyQXl2LTdDaEwxVEZqTDduaDlDMEdHMlVsWDdYUW0wQ1hZS0lzbDhZcGZHbVRGbHlDcHVVM3hkRkZiV3owTGRtQ2NDeW1hSXNLSDlZcjNJNXFyT2Zpc3hRbzZSMzlHckxRYWh2bDV2Q1M4N2FlaVB1M0QxVmNOdkpGd2lJdmtsVmgwMVdmVml5S2hURTZ4dXlsNA?oc=5",
-      "summary": "The family bringing light to Taos The Taos News",
+      "id": "CBMisgFBVV95cUxOMUZxV21PR0Q2YXVJWmRZZ2Ita25rY0gwU2w0Rm1jN0s5QkUxYU9pemx3aTBVSk1aeEhqMHVKRERvU0Z2THd4a196S2ZkbkYzOHdGQncyWDIyT19tWkdjNk9zRTk0RU5kcWZKQndmYVM5RnBQcnhOYmd4d0I4OW9HYlRva2dhUEQ3MXNORm5teEpYVlZKVldlN09Rd1VBX2pZUUVHcWFpMjhvZmlncnZSeFBR",
+      "title": "December 17 – December 23 - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUZxV21PR0Q2YXVJWmRZZ2Ita25rY0gwU2w0Rm1jN0s5QkUxYU9pemx3aTBVSk1aeEhqMHVKRERvU0Z2THd4a196S2ZkbkYzOHdGQncyWDIyT19tWkdjNk9zRTk0RU5kcWZKQndmYVM5RnBQcnhOYmd4d0I4OW9HYlRva2dhUEQ3MXNORm5teEpYVlZKVldlN09Rd1VBX2pZUUVHcWFpMjhvZmlncnZSeFBR?oc=5",
+      "summary": "December 17 – December 23 The Taos News",
       "publishedAt": "2026-12-17T09:04:36.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
@@ -4692,7 +4692,7 @@
       "id": "https://news.ycombinator.com/item?id=50975293",
       "title": "40C3 – Schedule Calendar",
       "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 154 # Comments: 24",
+      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 197 # Comments: 35",
       "publishedAt": "2026-12-20T10:20:00.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
