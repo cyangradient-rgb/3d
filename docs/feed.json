@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:41:04.848Z",
+  "generatedAt": "2026-12-21T01:50:44.513Z",
   "sources": [
     {
       "id": "read-something-great",
@@ -46,8 +46,8 @@
       "name": "New Norm",
       "siteUrl": "https://www.newnormmag.com",
       "category": "design",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "interesting-engineering",
@@ -214,8 +214,8 @@
       "name": "Fort Collins Coloradoan",
       "siteUrl": "https://www.coloradoan.com",
       "category": "local",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "taos-news",
@@ -230,8 +230,8 @@
       "name": "Arena Magazine",
       "siteUrl": "https://arenamag.com",
       "category": "ideas",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "surface",
@@ -294,11 +294,33 @@
       "name": "Headspace",
       "siteUrl": "https://www.headspace.com/articles",
       "category": "ideas",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "error": null
     }
   ],
   "articles": [
+    {
+      "id": "https://news.ycombinator.com/item?id=50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 55 # Comments: 19",
+      "publishedAt": "2026-12-21T00:50:08.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
+      "id": "https://boulderreportinglab.org/?p=133864",
+      "title": "Xcel confirms power shutoffs in Boulder County Monday as wildfire danger rises",
+      "link": "https://boulderreportinglab.org/2026/12/20/xcel-confirms-power-shutoffs-in-boulder-county-monday-as-wildfire-danger-rises/",
+      "summary": "About 11,800 customers could lose power beginning around 7 a.m. It’s the second consecutive December that wildfire danger has prompted shutoffs, with Sundance just a month away. The post Xcel confirms power shutoffs in Boulder County Monday…",
+      "publishedAt": "2026-12-20T23:54:57.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-14.33.14.png?fit=1024%2C867&amp;ssl=1",
+      "sourceId": "boulder-reporting-lab",
+      "sourceName": "Boulder Reporting Lab",
+      "category": "local"
+    },
     {
       "id": "88ikS7K4TihmSJdqjvzp4P",
       "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
@@ -309,17 +331,6 @@
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=50981693",
-      "title": "An Unneccessary Number of Alphas",
-      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-      "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 11 # Comments: 0",
-      "publishedAt": "2026-12-20T21:04:16.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
     },
     {
       "id": "https://www.thebrighterside.news/api/preview?id=132770&secret=cM2XMtKpK3Lj&nonce=3239b783e6",
@@ -509,17 +520,6 @@
       "category": "design"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133682",
-      "title": "Boulder Falls has been closed for two years. A new viewing platform could bring visitors back.",
-      "link": "https://boulderreportinglab.org/2026/12/17/boulder-falls-has-been-closed-for-two-years-a-new-viewing-platform-could-bring-visitors-back/",
-      "summary": "A 100-ton rockslide that city officials say could have caused a “mass casualty accident” cut off access to the waterfall in 2024. Construction could begin in 2028, but a trail to the popular Lower Dream Canyon climbing area could reopen soo…",
-      "publishedAt": "2026-12-18T05:01:45.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_6881-scaled.jpeg?fit=1024%2C683&amp;ssl=1",
-      "sourceId": "boulder-reporting-lab",
-      "sourceName": "Boulder Reporting Lab",
-      "category": "local"
-    },
-    {
       "id": "https://greatergood.berkeley.edu/article/item/the_top_10_insights_from_the_science_of_a_meaningful_life_in_2026#When:15:50:00Z",
       "title": "The Top 10 Insights From the “Science of a Meaningful Life” in 2026",
       "link": "https://greatergood.berkeley.edu/article/item/the_top_10_insights_from_the_science_of_a_meaningful_life_in_2026",
@@ -685,11 +685,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50981562",
-      "title": "Iskierka – programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka",
-      "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 25 # Comments: 0",
-      "publishedAt": "2026-12-20T20:53:11.000Z",
+      "id": "https://news.ycombinator.com/item?id=50983558",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard E…",
+      "publishedAt": "2026-12-21T00:30:04.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -740,6 +740,17 @@
       "category": "art"
     },
     {
+      "id": "CBMigwFBVV95cUxNYU9iMnpfdnJpVmhFSk5ROVRPQndib01DUnBnUzdxQUR2cGxYdFBza2JSTFR0UWhvR2YyNHlsM0VYNWszcHhZaGE0UVJhYXNkRXU2OG1aeW5kcEdySm1jZXEySDNqUTEteXpKSGZ0c2M2cWljc2F4cWR3YllON2doU1R0NA",
+      "title": "Speed cameras removed from Diagonal Highway between Boulder and Longmont - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYU9iMnpfdnJpVmhFSk5ROVRPQndib01DUnBnUzdxQUR2cGxYdFBza2JSTFR0UWhvR2YyNHlsM0VYNWszcHhZaGE0UVJhYXNkRXU2OG1aeW5kcEdySm1jZXEySDNqUTEteXpKSGZ0c2M2cWljc2F4cWR3YllON2doU1R0NA?oc=5",
+      "summary": "Speed cameras removed from Diagonal Highway between Boulder and Longmont Daily Camera",
+      "publishedAt": "2026-12-20T13:46:21.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287766",
       "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
       "link": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
@@ -770,17 +781,6 @@
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
-      "id": "CBMiaEFVX3lxTE95YUxCM25WVEgxcjNJM2I5bVFWN2lVQUdPZURhalJzS2NrZGRZaFp6aWZqTGVKTEVYLXhHZ2FfWVVfYktQM3p2S0x6c3FXR0NqM3dLTHE0NEQ1MjNyang3SDVqcWNHZXAz",
-      "title": "Gov. Jared Polis reflects on Boulder impact as he prepares to leave office - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YUxCM25WVEgxcjNJM2I5bVFWN2lVQUdPZURhalJzS2NrZGRZaFp6aWZqTGVKTEVYLXhHZ2FfWVVfYktQM3p2S0x6c3FXR0NqM3dLTHE0NEQ1MjNyang3SDVqcWNHZXAz?oc=5",
-      "summary": "Gov. Jared Polis reflects on Boulder impact as he prepares to leave office Daily Camera",
-      "publishedAt": "2026-12-19T21:02:45.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -872,12 +872,12 @@
       "category": "design"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133565",
-      "title": "While Sundance takes over Boulder, local artists are taking over its empty spaces",
-      "link": "https://boulderreportinglab.org/2026/12/17/while-sundance-takes-over-boulder-local-artists-are-taking-over-its-empty-spaces/",
-      "summary": "From a phone booth that plays wildlife calls to a make-believe government office where you can abandon a sculpture, 13 free art projects will pop up across downtown Boulder during the film festival. The post While Sundance takes over Boulde…",
-      "publishedAt": "2026-12-17T18:01:10.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/09-Roots-Jamael-__Z72_5144-X3.jpg?fit=1024%2C683&amp;ssl=1",
+      "id": "https://boulderreportinglab.org/?p=133682",
+      "title": "Boulder Falls has been closed for two years. A new viewing platform could bring visitors back.",
+      "link": "https://boulderreportinglab.org/2026/12/17/boulder-falls-has-been-closed-for-two-years-a-new-viewing-platform-could-bring-visitors-back/",
+      "summary": "A 100-ton rockslide that city officials say could have caused a “mass casualty accident” cut off access to the waterfall in 2024. Construction could begin in 2028, but a trail to the popular Lower Dream Canyon climbing area could reopen soo…",
+      "publishedAt": "2026-12-18T05:01:45.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_6881-scaled.jpeg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
       "category": "local"
@@ -1004,11 +1004,11 @@
       "category": "general"
     },
     {
-      "id": "CBMiZ0FVX3lxTE9WbE9NeE1Qb0kxbEd4NWpVTGlZX2luN19TRHdHekEyX2k5eEUxZF96ZlFraElGcnNTOHhiTF9BY05sOFVtZHRFOGpaWXh3ZkRiVFlVRUJ4VjNyeXJOaTE3NUtHbGpYWGc",
-      "title": "Montana Jewel by Homeroom Studio - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbE9NeE1Qb0kxbEd4NWpVTGlZX2luN19TRHdHekEyX2k5eEUxZF96ZlFraElGcnNTOHhiTF9BY05sOFVtZHRFOGpaWXh3ZkRiVFlVRUJ4VjNyeXJOaTE3NUtHbGpYWGc?oc=5",
-      "summary": "Montana Jewel by Homeroom Studio New Norm Magazine",
-      "publishedAt": "2026-07-27T10:10:15.000Z",
+      "id": "CBMihAFBVV95cUxPQVV1c2VSLWllVm00RW1LSWNRNjlmRk9iMUgxenhMS2dVMnhUczBUcFBtX2E0b0FGTjd6c2R3LWJRb1ZtNjFjYm1peXZ4MzlrQWdZaDF0VEMwc21rbVVudFF4Q1ZEVkpiZTlPQzF1M2RWR2dHMUVRa3MwZWNQaVlTemRHX2o",
+      "title": "Naushad Ali Flagship Atelier by The Architecture Story - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVV1c2VSLWllVm00RW1LSWNRNjlmRk9iMUgxenhMS2dVMnhUczBUcFBtX2E0b0FGTjd6c2R3LWJRb1ZtNjFjYm1peXZ4MzlrQWdZaDF0VEMwc21rbVVudFF4Q1ZEVkpiZTlPQzF1M2RWR2dHMUVRa3MwZWNQaVlTemRHX2o?oc=5",
+      "summary": "Naushad Ali Flagship Atelier by The Architecture Story New Norm Magazine",
+      "publishedAt": "2026-07-27T09:57:42.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -1070,11 +1070,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50980867",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 185 # Comments: 51",
-      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "id": "https://news.ycombinator.com/item?id=50983461",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 30 # Comments: 8",
+      "publishedAt": "2026-12-21T00:22:16.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -1136,14 +1136,25 @@
       "category": "art"
     },
     {
-      "id": "CBMiowFBVV95cUxNRmEtSXVNR01WSmFtclZadjdIYjhWdTA1cTRkOWxLd0t2Ml9nVkVoY29VZ19DZkZlSTE3N3VDY1k3VnMxbU5QOEZKcXd6emlpcmdLZTBpOVhhaWY2WUZRM1pORlJMVy1MdWpibmVVLUFYX3RmU085N3FSMWhIQ19RUnNENHl1Z1hwY1VrTW1UV2V6djZic2FUUlh3S1NFS0g2c0Jj",
-      "title": "ToT Light Parade 2026-18.jpg - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmEtSXVNR01WSmFtclZadjdIYjhWdTA1cTRkOWxLd0t2Ml9nVkVoY29VZ19DZkZlSTE3N3VDY1k3VnMxbU5QOEZKcXd6emlpcmdLZTBpOVhhaWY2WUZRM1pORlJMVy1MdWpibmVVLUFYX3RmU085N3FSMWhIQ19RUnNENHl1Z1hwY1VrTW1UV2V6djZic2FUUlh3S1NFS0g2c0Jj?oc=5",
-      "summary": "ToT Light Parade 2026-18.jpg The Taos News",
-      "publishedAt": "2026-12-20T02:15:53.000Z",
+      "id": "CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8",
+      "title": "ToT Light Parade 2026.jpg - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8?oc=5",
+      "summary": "ToT Light Parade 2026.jpg The Taos News",
+      "publishedAt": "2026-12-20T02:15:50.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
+      "id": "CBMiaEFVX3lxTE95YUxCM25WVEgxcjNJM2I5bVFWN2lVQUdPZURhalJzS2NrZGRZaFp6aWZqTGVKTEVYLXhHZ2FfWVVfYktQM3p2S0x6c3FXR0NqM3dLTHE0NEQ1MjNyang3SDVqcWNHZXAz",
+      "title": "Gov. Jared Polis reflects on Boulder impact as he prepares to leave office - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YUxCM25WVEgxcjNJM2I5bVFWN2lVQUdPZURhalJzS2NrZGRZaFp6aWZqTGVKTEVYLXhHZ2FfWVVfYktQM3p2S0x6c3FXR0NqM3dLTHE0NEQ1MjNyang3SDVqcWNHZXAz?oc=5",
+      "summary": "Gov. Jared Polis reflects on Boulder impact as he prepares to leave office Daily Camera",
+      "publishedAt": "2026-12-19T21:02:45.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -1167,17 +1178,6 @@
       "sourceId": "the-marginalian",
       "sourceName": "The Marginalian",
       "category": "ideas"
-    },
-    {
-      "id": "CBMiigFBVV95cUxPZ3Y5TGc5bTBDWFdqLUJvOWZFd0N5X1EtZ196bC02Ukhrak1YWENnNWZEdHMwaVk1TTlLdzAteVdkVHdkWThpS3N5b1h2WDdHWjNSczR6S2p3TF9aQkJYMjNBOENaajVhRFBnWGt3bk9QakNTOHdIbkZDNTB1Tkg3VExMangtSy03RlE",
-      "title": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3Y5TGc5bTBDWFdqLUJvOWZFd0N5X1EtZ196bC02Ukhrak1YWENnNWZEdHMwaVk1TTlLdzAteVdkVHdkWThpS3N5b1h2WDdHWjNSczR6S2p3TF9aQkJYMjNBOENaajVhRFBnWGt3bk9QakNTOHdIbkZDNTB1Tkg3VExMangtSy03RlE?oc=5",
-      "summary": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense Daily Camera",
-      "publishedAt": "2026-12-19T00:30:57.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "CBMi2AFBVV95cUxNYzM5RDVjaWs4LTlWOWxKQ2ZXdEF0Mmc0cjhJM1E0WnJTZ0lYQ3JkMWxQUXJma2R0dmhreUFXQXBoclVsYWZLYktfS2dLMmtMVnBxN3l1dEdSVnZiWGhWSWdnRjdnWUtlc2QwcTQ2RTNUNmxmYkMyQkZRaWFKSjEwSkM2MHN4MUp5VzdnVWN0YUItTWJSal9sZzM3b21HdzR5MGNQaWhIbElrVjNPUHNJbHhrSzFORXpWR1NTbF9tZkRMQmJGZGltQ09pQml2dGZWTEpRTzlNb3I",
@@ -1246,6 +1246,17 @@
       "category": "ideas"
     },
     {
+      "id": "https://boulderreportinglab.org/?p=133565",
+      "title": "While Sundance takes over Boulder, local artists are taking over its empty spaces",
+      "link": "https://boulderreportinglab.org/2026/12/17/while-sundance-takes-over-boulder-local-artists-are-taking-over-its-empty-spaces/",
+      "summary": "From a phone booth that plays wildlife calls to a make-believe government office where you can abandon a sculpture, 13 free art projects will pop up across downtown Boulder during the film festival. The post While Sundance takes over Boulde…",
+      "publishedAt": "2026-12-17T18:01:10.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/09-Roots-Jamael-__Z72_5144-X3.jpg?fit=1024%2C683&amp;ssl=1",
+      "sourceId": "boulder-reporting-lab",
+      "sourceName": "Boulder Reporting Lab",
+      "category": "local"
+    },
+    {
       "id": "urn:id:9262",
       "title": "The afterlife of certainty",
       "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
@@ -1266,17 +1277,6 @@
       "sourceId": "psyche",
       "sourceName": "Psyche",
       "category": "ideas"
-    },
-    {
-      "id": "https://boulderreportinglab.org/?p=133483",
-      "title": "Federal judge blocks Boulder County’s controversial herbicide project, likely for at least another growing season",
-      "link": "https://boulderreportinglab.org/2026/12/15/federal-judge-blocks-boulder-countys-controversial-herbicide-project-likely-for-at-least-another-growing-season/",
-      "summary": "Environmental advocates say spraying more than 650 acres of open space between Boulder and Lyons would harm a threatened mouse. The county says it would help control invasive cheatgrass and reduce wildfire risk. The post Federal judge block…",
-      "publishedAt": "2026-12-16T04:15:52.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/05/CheatgrassTim1.png?fit=1024%2C768&amp;ssl=1",
-      "sourceId": "boulder-reporting-lab",
-      "sourceName": "Boulder Reporting Lab",
-      "category": "local"
     },
     {
       "id": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026#When:13:59:00Z",
@@ -1389,11 +1389,11 @@
       "category": "general"
     },
     {
-      "id": "CBMihAFBVV95cUxPQVV1c2VSLWllVm00RW1LSWNRNjlmRk9iMUgxenhMS2dVMnhUczBUcFBtX2E0b0FGTjd6c2R3LWJRb1ZtNjFjYm1peXZ4MzlrQWdZaDF0VEMwc21rbVVudFF4Q1ZEVkpiZTlPQzF1M2RWR2dHMUVRa3MwZWNQaVlTemRHX2o",
-      "title": "Naushad Ali Flagship Atelier by The Architecture Story - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVV1c2VSLWllVm00RW1LSWNRNjlmRk9iMUgxenhMS2dVMnhUczBUcFBtX2E0b0FGTjd6c2R3LWJRb1ZtNjFjYm1peXZ4MzlrQWdZaDF0VEMwc21rbVVudFF4Q1ZEVkpiZTlPQzF1M2RWR2dHMUVRa3MwZWNQaVlTemRHX2o?oc=5",
-      "summary": "Naushad Ali Flagship Atelier by The Architecture Story New Norm Magazine",
-      "publishedAt": "2026-07-27T09:57:42.000Z",
+      "id": "CBMiiAFBVV95cUxQMjl6UVZRdUtyMzZ1UmUyb084cDJpcFRiWDVWYlBuV0ZNcjdGRmpub3YyS0lKSmlxNHFfV1hnQWMxZlUwVmZmYThDWERMUzBULUNUQ3hzU3pTa1U3a1ZrRnZSWWJleTdRc19DTmZZdFI4MTNnSGVSZXN6a005UzN4YTdIZGYxRElX",
+      "title": "WatchHouse Park Avenue South by Thomas-McBrien Architects - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjl6UVZRdUtyMzZ1UmUyb084cDJpcFRiWDVWYlBuV0ZNcjdGRmpub3YyS0lKSmlxNHFfV1hnQWMxZlUwVmZmYThDWERMUzBULUNUQ3hzU3pTa1U3a1ZrRnZSWWJleTdRc19DTmZZdFI4MTNnSGVSZXN6a005UzN4YTdIZGYxRElX?oc=5",
+      "summary": "WatchHouse Park Avenue South by Thomas-McBrien Architects New Norm Magazine",
+      "publishedAt": "2026-06-16T23:09:18.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -1455,11 +1455,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979897",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
-      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "id": "https://news.ycombinator.com/item?id=50982994",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 115 # Comments: 69",
+      "publishedAt": "2026-12-20T23:18:37.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -1510,11 +1510,11 @@
       "category": "local"
     },
     {
-      "id": "CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8",
-      "title": "ToT Light Parade 2026.jpg - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEhpeTB6TlFRWjZfdDIxc0tUMEFmeHRYcDU4R1FxM0RubDJpclFnemdtcmowWFFFY3JVdExpVXdGbEdtWmd6dVNjRmw4bXExVHVkWFVJVUpqV1RJbU9BZDBhU0F6WmliMG5qSGNwdERneTAxZ2NLSnBFUERNM2pZdTc0Q04wU2k3V21SSklZT25vM0pGTDdvQWZtbWMxVG8?oc=5",
-      "summary": "ToT Light Parade 2026.jpg The Taos News",
-      "publishedAt": "2026-12-20T02:15:50.000Z",
+      "id": "CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ",
+      "title": "Taos Schools unanimously renews superintendent’s contract - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ?oc=5",
+      "summary": "Taos Schools unanimously renews superintendent’s contract The Taos News",
+      "publishedAt": "2026-12-19T22:22:33.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -1554,11 +1554,11 @@
       "category": "art"
     },
     {
-      "id": "CBMiekFVX3lxTE9kNjI0UjItRXA0Uk9kZ1FZb1VBREhOdHRSdG1hYzYwd29vbGNzNHRqZWRiajBXZGpOLXZxS21HVGc4OHRzWFJONmY4TlBwNGJxTTBGTFpXNWhkeVFzOW9TN0VZN3ktdm5OTEpBVC1GbGRmancyTE9ndEZB",
-      "title": "CU Buffs RB Micah Welch entering transfer portal, report says - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNjI0UjItRXA0Uk9kZ1FZb1VBREhOdHRSdG1hYzYwd29vbGNzNHRqZWRiajBXZGpOLXZxS21HVGc4OHRzWFJONmY4TlBwNGJxTTBGTFpXNWhkeVFzOW9TN0VZN3ktdm5OTEpBVC1GbGRmancyTE9ndEZB?oc=5",
-      "summary": "CU Buffs RB Micah Welch entering transfer portal, report says Daily Camera",
-      "publishedAt": "2026-12-18T22:28:34.000Z",
+      "id": "CBMiigFBVV95cUxPZ3Y5TGc5bTBDWFdqLUJvOWZFd0N5X1EtZ196bC02Ukhrak1YWENnNWZEdHMwaVk1TTlLdzAteVdkVHdkWThpS3N5b1h2WDdHWjNSczR6S2p3TF9aQkJYMjNBOENaajVhRFBnWGt3bk9QakNTOHdIbkZDNTB1Tkg3VExMangtSy03RlE",
+      "title": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3Y5TGc5bTBDWFdqLUJvOWZFd0N5X1EtZ196bC02Ukhrak1YWENnNWZEdHMwaVk1TTlLdzAteVdkVHdkWThpS3N5b1h2WDdHWjNSczR6S2p3TF9aQkJYMjNBOENaajVhRFBnWGt3bk9QakNTOHdIbkZDNTB1Tkg3VExMangtSy03RlE?oc=5",
+      "summary": "10 FBS quarterbacks who could fit the CU Buffs’ Go-Go offense Daily Camera",
+      "publishedAt": "2026-12-19T00:30:57.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -1653,12 +1653,12 @@
       "category": "ideas"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133457",
-      "title": "Boulder names its first poet laureate, more than 50 years after the Beat poets arrived",
-      "link": "https://boulderreportinglab.org/2026/12/15/boulder-names-its-first-poet-laureate-more-than-50-years-after-the-beat-poets-arrived/",
-      "summary": "Selected from more than 100 nominees, Mari Brown wants to bring poetry into everyday life in a city where poets have helped shape the cultural landscape for decades. The post Boulder names its first poet laureate, more than 50 years after t…",
-      "publishedAt": "2026-12-16T04:15:18.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_9034-scaled.jpg?fit=1024%2C698&amp;ssl=1",
+      "id": "https://boulderreportinglab.org/?p=133483",
+      "title": "Federal judge blocks Boulder County’s controversial herbicide project, likely for at least another growing season",
+      "link": "https://boulderreportinglab.org/2026/12/15/federal-judge-blocks-boulder-countys-controversial-herbicide-project-likely-for-at-least-another-growing-season/",
+      "summary": "Environmental advocates say spraying more than 650 acres of open space between Boulder and Lyons would harm a threatened mouse. The county says it would help control invasive cheatgrass and reduce wildfire risk. The post Federal judge block…",
+      "publishedAt": "2026-12-16T04:15:52.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/05/CheatgrassTim1.png?fit=1024%2C768&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
       "category": "local"
@@ -1774,11 +1774,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiiAFBVV95cUxQMjl6UVZRdUtyMzZ1UmUyb084cDJpcFRiWDVWYlBuV0ZNcjdGRmpub3YyS0lKSmlxNHFfV1hnQWMxZlUwVmZmYThDWERMUzBULUNUQ3hzU3pTa1U3a1ZrRnZSWWJleTdRc19DTmZZdFI4MTNnSGVSZXN6a005UzN4YTdIZGYxRElX",
-      "title": "WatchHouse Park Avenue South by Thomas-McBrien Architects - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjl6UVZRdUtyMzZ1UmUyb084cDJpcFRiWDVWYlBuV0ZNcjdGRmpub3YyS0lKSmlxNHFfV1hnQWMxZlUwVmZmYThDWERMUzBULUNUQ3hzU3pTa1U3a1ZrRnZSWWJleTdRc19DTmZZdFI4MTNnSGVSZXN6a005UzN4YTdIZGYxRElX?oc=5",
-      "summary": "WatchHouse Park Avenue South by Thomas-McBrien Architects New Norm Magazine",
-      "publishedAt": "2026-06-16T23:09:18.000Z",
+      "id": "CBMiWEFVX3lxTE5QSDNKRnRPWGxLX1JSeHNKbEZiWVBibnNUcXBGMzh0am9YTy0xRHJHdkRiamJBUUJKNUxJOFNGTnlDN3RRSGdTOUE2NDBCNl9YT2lRMW9xNWw",
+      "title": "Oxford House by MO-DO - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QSDNKRnRPWGxLX1JSeHNKbEZiWVBibnNUcXBGMzh0am9YTy0xRHJHdkRiamJBUUJKNUxJOFNGTnlDN3RRSGdTOUE2NDBCNl9YT2lRMW9xNWw?oc=5",
+      "summary": "Oxford House by MO-DO New Norm Magazine",
+      "publishedAt": "2026-06-11T21:05:43.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -1840,11 +1840,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979750",
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 107 # Comments: 13",
-      "publishedAt": "2026-12-20T18:11:16.000Z",
+      "id": "https://news.ycombinator.com/item?id=50982646",
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 33 # Comments: 2",
+      "publishedAt": "2026-12-20T22:37:03.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -1895,17 +1895,6 @@
       "category": "general"
     },
     {
-      "id": "CBMivgFBVV95cUxOZXVGWnQxWVFWVjN0SzdJWndyZUdIcHg0UmpHc0pudU1naFZMbTFoVl9rOFR6V21UMzU3aHQ0RmFaQWxzTGp5cTBWeGhLdWMyVW4xbl9SYjN3bjVidlJyZ0JlcndTdU1hTVlzb1IwdV9yV19xbGVmUlp5dktSdGdHLVZzRURzRE5zWk9xazl0RXV3dWhfNVN2Vy02aWR1aGxNRG5VTkx2ODJ5YUVPQ1FQNmFoMEpaZE5xSWpIRzV3",
-      "title": "NM_RíoGrandeDelNorteNationalMonument_20210219.pdf - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXVGWnQxWVFWVjN0SzdJWndyZUdIcHg0UmpHc0pudU1naFZMbTFoVl9rOFR6V21UMzU3aHQ0RmFaQWxzTGp5cTBWeGhLdWMyVW4xbl9SYjN3bjVidlJyZ0JlcndTdU1hTVlzb1IwdV9yV19xbGVmUlp5dktSdGdHLVZzRURzRE5zWk9xazl0RXV3dWhfNVN2Vy02aWR1aGxNRG5VTkx2ODJ5YUVPQ1FQNmFoMEpaZE5xSWpIRzV3?oc=5",
-      "summary": "NM_RíoGrandeDelNorteNationalMonument_20210219.pdf The Taos News",
-      "publishedAt": "2026-12-19T22:22:47.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
       "id": "https://nautil.us/?p=1287746",
       "title": "This Instinct May Drive Humans’ Love for Trees",
       "link": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
@@ -1917,11 +1906,11 @@
       "category": "science"
     },
     {
-      "id": "CBMidkFVX3lxTE5TcC1RRUFWOHplUFg3eFVrYlk1RjZDNFdOTTZETW9PejNVQllLUjJGamdrV2RNMGRKNUdXMVAxdUdqS1hiUXZxVDV1Z19jaEQwLWxBVnM5dU5lcHEyaGJhNm9Sdm9NbG5manhjZDAwdjYwZVczaWc",
-      "title": "CU Boulder scientists discover first new land mammal from US in over 80 years - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TcC1RRUFWOHplUFg3eFVrYlk1RjZDNFdOTTZETW9PejNVQllLUjJGamdrV2RNMGRKNUdXMVAxdUdqS1hiUXZxVDV1Z19jaEQwLWxBVnM5dU5lcHEyaGJhNm9Sdm9NbG5manhjZDAwdjYwZVczaWc?oc=5",
-      "summary": "CU Boulder scientists discover first new land mammal from US in over 80 years Daily Camera",
-      "publishedAt": "2026-12-18T21:13:49.000Z",
+      "id": "CBMiekFVX3lxTE9kNjI0UjItRXA0Uk9kZ1FZb1VBREhOdHRSdG1hYzYwd29vbGNzNHRqZWRiajBXZGpOLXZxS21HVGc4OHRzWFJONmY4TlBwNGJxTTBGTFpXNWhkeVFzOW9TN0VZN3ktdm5OTEpBVC1GbGRmancyTE9ndEZB",
+      "title": "CU Buffs RB Micah Welch entering transfer portal, report says - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNjI0UjItRXA0Uk9kZ1FZb1VBREhOdHRSdG1hYzYwd29vbGNzNHRqZWRiajBXZGpOLXZxS21HVGc4OHRzWFJONmY4TlBwNGJxTTBGTFpXNWhkeVFzOW9TN0VZN3ktdm5OTEpBVC1GbGRmancyTE9ndEZB?oc=5",
+      "summary": "CU Buffs RB Micah Welch entering transfer portal, report says Daily Camera",
+      "publishedAt": "2026-12-18T22:28:34.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -1983,6 +1972,17 @@
       "category": "ideas"
     },
     {
+      "id": "CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB",
+      "title": "Taos county enacts data center moratorium - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB?oc=5",
+      "summary": "Taos county enacts data center moratorium The Taos News",
+      "publishedAt": "2026-12-17T17:08:57.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
       "id": "https://leibal.com/?p=188056",
       "title": "House with Rope and Ladder",
       "link": "https://leibal.com/interiors/house-with-rope-and-ladder/",
@@ -2016,12 +2016,12 @@
       "category": "ideas"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133488",
-      "title": "Boulder moves ahead on flood projects, but Edgewood Drive plans remain unsettled",
-      "link": "https://boulderreportinglab.org/2026/12/15/boulder-moves-ahead-on-flood-projects-but-edgewood-drive-plans-remain-unsettled/",
-      "summary": "In 2024, the City of Boulder outlined 12 priority flood projects. In the two years since, the city has made progress on several of them, according to city spokesperson Angela Urrego. But the design of a long-debated flood project along Edge…",
-      "publishedAt": "2026-12-16T04:14:48.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2023/05/Reach6-scaled.jpg?fit=1024%2C768&amp;ssl=1",
+      "id": "https://boulderreportinglab.org/?p=133457",
+      "title": "Boulder names its first poet laureate, more than 50 years after the Beat poets arrived",
+      "link": "https://boulderreportinglab.org/2026/12/15/boulder-names-its-first-poet-laureate-more-than-50-years-after-the-beat-poets-arrived/",
+      "summary": "Selected from more than 100 nominees, Mari Brown wants to bring poetry into everyday life in a city where poets have helped shape the cultural landscape for decades. The post Boulder names its first poet laureate, more than 50 years after t…",
+      "publishedAt": "2026-12-16T04:15:18.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_9034-scaled.jpg?fit=1024%2C698&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
       "category": "local"
@@ -2148,11 +2148,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiWEFVX3lxTE5QSDNKRnRPWGxLX1JSeHNKbEZiWVBibnNUcXBGMzh0am9YTy0xRHJHdkRiamJBUUJKNUxJOFNGTnlDN3RRSGdTOUE2NDBCNl9YT2lRMW9xNWw",
-      "title": "Oxford House by MO-DO - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QSDNKRnRPWGxLX1JSeHNKbEZiWVBibnNUcXBGMzh0am9YTy0xRHJHdkRiamJBUUJKNUxJOFNGTnlDN3RRSGdTOUE2NDBCNl9YT2lRMW9xNWw?oc=5",
-      "summary": "Oxford House by MO-DO New Norm Magazine",
-      "publishedAt": "2026-06-11T21:05:43.000Z",
+      "id": "CBMib0FVX3lxTE1yLTNzS0Y1Rkw3QkprRmdpVFlzQm4zejhsbzZMQzVyX1VwQW9JOEVXa2JBRGJSZTl1cDA3VjNZc3JIYWJXUFNMM2VncFdhSGZWZktud21JSXBoSzBQOXJxelRXSHZ3X2s2VjczbWxpTQ",
+      "title": "banda agency office by ater.architects - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yLTNzS0Y1Rkw3QkprRmdpVFlzQm4zejhsbzZMQzVyX1VwQW9JOEVXa2JBRGJSZTl1cDA3VjNZc3JIYWJXUFNMM2VncFdhSGZWZktud21JSXBoSzBQOXJxelRXSHZ3X2s2VjczbWxpTQ?oc=5",
+      "summary": "banda agency office by ater.architects New Norm Magazine",
+      "publishedAt": "2026-01-06T10:54:11.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -2181,11 +2181,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMickFVX3lxTE0xSGQ3a244Zmk2YVo0WWk0VG5RVFd1S3Q1ZzFjdXlGbVVmN2V0bThGNTNaWjU4YnEtM2pEMC0ydVU0RnpfODQxTDNrMU91eHJBQUdXcDUtS28wQXgyQjZCemJWRm5ib240VWpTajd4WDUydw",
-      "title": "The guinea pig diaries: part 3 - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xSGQ3a244Zmk2YVo0WWk0VG5RVFd1S3Q1ZzFjdXlGbVVmN2V0bThGNTNaWjU4YnEtM2pEMC0ydVU0RnpfODQxTDNrMU91eHJBQUdXcDUtS28wQXgyQjZCemJWRm5ib240VWpTajd4WDUydw?oc=5",
-      "summary": "The guinea pig diaries: part 3 Headspace",
-      "publishedAt": "2021-06-17T22:13:35.000Z",
+      "id": "CBMid0FVX3lxTE1Wa01nTXZfaEI5UFVHZnBqSV9BcWdQOWlpQ1VEblVidk5GdFk3NDZaSk1pYkdneFE2WXpVTmI4Y0RsRC1PT2duZUhRTVFzNzRURFNxMUZGT29yOGt4Zm5FRzhIVzdSWE1iTzZfNGV6VzRhSUhhSm5F",
+      "title": "Can you be happy and messy at the same time? - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Wa01nTXZfaEI5UFVHZnBqSV9BcWdQOWlpQ1VEblVidk5GdFk3NDZaSk1pYkdneFE2WXpVTmI4Y0RsRC1PT2duZUhRTVFzNzRURFNxMUZGT29yOGt4Zm5FRzhIVzdSWE1iTzZfNGV6VzRhSUhhSm5F?oc=5",
+      "summary": "Can you be happy and messy at the same time? Headspace",
+      "publishedAt": "2021-06-19T01:23:22.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -2225,11 +2225,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979732",
-      "title": "What models do when humanity disappears",
-      "link": "https://octopus-os.si/experiments/silent-earth/",
-      "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 41 # Comments: 15",
-      "publishedAt": "2026-12-20T18:09:31.000Z",
+      "id": "https://news.ycombinator.com/item?id=50981693",
+      "title": "An Unneccessary Number of Alphas",
+      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 21 # Comments: 2",
+      "publishedAt": "2026-12-20T21:04:16.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -2255,17 +2255,6 @@
       "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/2.png?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
-      "category": "local"
-    },
-    {
-      "id": "CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ",
-      "title": "Taos Schools unanimously renews superintendent’s contract - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOTVaam9hbjB4UG1Nbi1lTnZjSE1PbzNNNGN1dEF4TFpjZ2hPclR3WDV6bkxpdlM3UHVoelg2VkR3NlRaRWk5TE5sUVl1bVRqeXY0TjB0QmliRE9ZQ2FQYkpvdG0zOGJGQU15VXd2WERxbzFQTndhU3ZmVlk1SEpkMUN4MUhad0NqNlA4dVhzNGloa1ZNaFBuUWJoYUZNRGZXejhNQjJoMHQ2Q25OSERpVE1KQnBybDhScjFnd3NZb3EzcVNhVmZYcjBlbmlDX1ZVVUhfQXNfNzJveVBZTVA3ZQ?oc=5",
-      "summary": "Taos Schools unanimously renews superintendent’s contract The Taos News",
-      "publishedAt": "2026-12-19T22:22:33.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
       "category": "local"
     },
     {
@@ -2302,11 +2291,11 @@
       "category": "science"
     },
     {
-      "id": "CBMiggFBVV95cUxOLWctWW5GakR6amY0U3NucU5VSWpkNWhpS2ZKOUNTM1cya1VXT2dXM1dTeHMzMEt1M1RFa2VZbjVDTC0xRVdwS3JBUHJmNVRraWUtWjRRU2RiWGNGWVA2NWlGcURNREtVRTN4dlcweDdvRV81cjd0and1ZGJPZ3lfVlp3",
-      "title": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWctWW5GakR6amY0U3NucU5VSWpkNWhpS2ZKOUNTM1cya1VXT2dXM1dTeHMzMEt1M1RFa2VZbjVDTC0xRVdwS3JBUHJmNVRraWUtWjRRU2RiWGNGWVA2NWlGcURNREtVRTN4dlcweDdvRV81cjd0and1ZGJPZ3lfVlp3?oc=5",
-      "summary": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County Daily Camera",
-      "publishedAt": "2026-12-18T20:38:59.000Z",
+      "id": "CBMidkFVX3lxTE5TcC1RRUFWOHplUFg3eFVrYlk1RjZDNFdOTTZETW9PejNVQllLUjJGamdrV2RNMGRKNUdXMVAxdUdqS1hiUXZxVDV1Z19jaEQwLWxBVnM5dU5lcHEyaGJhNm9Sdm9NbG5manhjZDAwdjYwZVczaWc",
+      "title": "CU Boulder scientists discover first new land mammal from US in over 80 years - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TcC1RRUFWOHplUFg3eFVrYlk1RjZDNFdOTTZETW9PejNVQllLUjJGamdrV2RNMGRKNUdXMVAxdUdqS1hiUXZxVDV1Z19jaEQwLWxBVnM5dU5lcHEyaGJhNm9Sdm9NbG5manhjZDAwdjYwZVczaWc?oc=5",
+      "summary": "CU Boulder scientists discover first new land mammal from US in over 80 years Daily Camera",
+      "publishedAt": "2026-12-18T21:13:49.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -2379,6 +2368,17 @@
       "category": "design"
     },
     {
+      "id": "CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg",
+      "title": "Stray Hearts Animal Shelter Report - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg?oc=5",
+      "summary": "Stray Hearts Animal Shelter Report The Taos News",
+      "publishedAt": "2026-12-17T09:33:37.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
       "id": "https://www.mindful.org/?p=670495",
       "title": "Lauren Bathgate: A Metta Meditation for Stillness and Warmth",
       "link": "https://www.mindful.org/lauren-bathgate-a-metta-meditation-for-stillness-and-warmth/",
@@ -2388,6 +2388,17 @@
       "sourceId": "mindful",
       "sourceName": "Mindful",
       "category": "ideas"
+    },
+    {
+      "id": "https://boulderreportinglab.org/?p=133488",
+      "title": "Boulder moves ahead on flood projects, but Edgewood Drive plans remain unsettled",
+      "link": "https://boulderreportinglab.org/2026/12/15/boulder-moves-ahead-on-flood-projects-but-edgewood-drive-plans-remain-unsettled/",
+      "summary": "In 2024, the City of Boulder outlined 12 priority flood projects. In the two years since, the city has made progress on several of them, according to city spokesperson Angela Urrego. But the design of a long-debated flood project along Edge…",
+      "publishedAt": "2026-12-16T04:14:48.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2023/05/Reach6-scaled.jpg?fit=1024%2C768&amp;ssl=1",
+      "sourceId": "boulder-reporting-lab",
+      "sourceName": "Boulder Reporting Lab",
+      "category": "local"
     },
     {
       "id": "urn:id:9299",
@@ -2421,17 +2432,6 @@
       "sourceId": "tricycle",
       "sourceName": "Tricycle: The Buddhist Review",
       "category": "ideas"
-    },
-    {
-      "id": "https://boulderreportinglab.org/?p=133328",
-      "title": "As Boulder’s NCAR fights for its survival, the ouster of its director draws backlash",
-      "link": "https://boulderreportinglab.org/2026/12/13/as-boulders-ncar-fights-for-its-survival-the-ouster-of-its-director-draws-backlash/",
-      "summary": "The abrupt removal of Everette Joseph, the center’s first Black director, has raised fears about NCAR’s future, shaken trust among university scientists and prompted at least one employee to say she will resign. The post As Boulder’s NCAR f…",
-      "publishedAt": "2026-12-14T04:00:00.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_3879-scaled.jpeg?fit=1024%2C768&amp;ssl=1",
-      "sourceId": "boulder-reporting-lab",
-      "sourceName": "Boulder Reporting Lab",
-      "category": "local"
     },
     {
       "id": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026#When:14:38:00Z",
@@ -2533,11 +2533,11 @@
       "category": "design"
     },
     {
-      "id": "CBMib0FVX3lxTE1yLTNzS0Y1Rkw3QkprRmdpVFlzQm4zejhsbzZMQzVyX1VwQW9JOEVXa2JBRGJSZTl1cDA3VjNZc3JIYWJXUFNMM2VncFdhSGZWZktud21JSXBoSzBQOXJxelRXSHZ3X2s2VjczbWxpTQ",
-      "title": "banda agency office by ater.architects - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yLTNzS0Y1Rkw3QkprRmdpVFlzQm4zejhsbzZMQzVyX1VwQW9JOEVXa2JBRGJSZTl1cDA3VjNZc3JIYWJXUFNMM2VncFdhSGZWZktud21JSXBoSzBQOXJxelRXSHZ3X2s2VjczbWxpTQ?oc=5",
-      "summary": "banda agency office by ater.architects New Norm Magazine",
-      "publishedAt": "2026-01-06T10:54:11.000Z",
+      "id": "CBMiakFVX3lxTE9QSmljcjNtc09rdGZmRWgzZWFTWWE5Y3ZFRVBuQWtoS29NbzZnZDNFSjAwelpRUWd3RGxla1ljQ2ZKM0RlV3VNWEpxUEFNTUxCdmhLWGVXLVNzNTBpYkhfTGk4RUNvY0JtSlE",
+      "title": "Plaza del Sauce by BU arquitectura - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QSmljcjNtc09rdGZmRWgzZWFTWWE5Y3ZFRVBuQWtoS29NbzZnZDNFSjAwelpRUWd3RGxla1ljQ2ZKM0RlV3VNWEpxUEFNTUxCdmhLWGVXLVNzNTBpYkhfTGk4RUNvY0JtSlE?oc=5",
+      "summary": "Plaza del Sauce by BU arquitectura New Norm Magazine",
+      "publishedAt": "2025-12-15T15:15:23.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -2566,11 +2566,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiakFVX3lxTE15UGVkVzJhY0ZaaVRUX3U4b2JINTlWUUw5Mmd6MlpmUHpnTGQ2MDNnSnRjN2NoU2tkUkI5OVExTHYwc0VzNHBvWnhIczZab3VEU2NjSkJFUC1FQkRxR0FlOW9GYXRtTHlSTFE",
-      "title": "How to manage expectations for your to-do list - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UGVkVzJhY0ZaaVRUX3U4b2JINTlWUUw5Mmd6MlpmUHpnTGQ2MDNnSnRjN2NoU2tkUkI5OVExTHYwc0VzNHBvWnhIczZab3VEU2NjSkJFUC1FQkRxR0FlOW9GYXRtTHlSTFE?oc=5",
-      "summary": "How to manage expectations for your to-do list Headspace",
-      "publishedAt": "2021-06-17T21:37:05.000Z",
+      "id": "CBMickFVX3lxTE0xSGQ3a244Zmk2YVo0WWk0VG5RVFd1S3Q1ZzFjdXlGbVVmN2V0bThGNTNaWjU4YnEtM2pEMC0ydVU0RnpfODQxTDNrMU91eHJBQUdXcDUtS28wQXgyQjZCemJWRm5ib240VWpTajd4WDUydw",
+      "title": "The guinea pig diaries: part 3 - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xSGQ3a244Zmk2YVo0WWk0VG5RVFd1S3Q1ZzFjdXlGbVVmN2V0bThGNTNaWjU4YnEtM2pEMC0ydVU0RnpfODQxTDNrMU91eHJBQUdXcDUtS28wQXgyQjZCemJWRm5ib240VWpTajd4WDUydw?oc=5",
+      "summary": "The guinea pig diaries: part 3 Headspace",
+      "publishedAt": "2021-06-17T22:13:35.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -2599,11 +2599,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979538",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 76 # Comments: 13",
-      "publishedAt": "2026-12-20T17:54:24.000Z",
+      "id": "https://news.ycombinator.com/item?id=50981562",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 54 # Comments: 3",
+      "publishedAt": "2026-12-20T20:53:11.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -2654,11 +2654,11 @@
       "category": "science"
     },
     {
-      "id": "CBMilwFBVV95cUxPYTkzMmMyenEweWswZ0F5Y2J0a2pOT090VzRVbTdxNDBNWWtBTC02LTlMU3BJenU3TnFQOUN5X0ZYOVdSamxXSThtLUdoVkRnZXRZaGpLdHhPWllBM29sanozV0U0MzBGOGNLSzVFU0xUcXNJRGlkSGp0SzE5M3BHQzBfd2stZEw4bWV4cWVRVVZOaDZVd2Q4",
-      "title": "Battered CU Buffs frontcourt faces tall road challenge against Purdue - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYTkzMmMyenEweWswZ0F5Y2J0a2pOT090VzRVbTdxNDBNWWtBTC02LTlMU3BJenU3TnFQOUN5X0ZYOVdSamxXSThtLUdoVkRnZXRZaGpLdHhPWllBM29sanozV0U0MzBGOGNLSzVFU0xUcXNJRGlkSGp0SzE5M3BHQzBfd2stZEw4bWV4cWVRVVZOaDZVd2Q4?oc=5",
-      "summary": "Battered CU Buffs frontcourt faces tall road challenge against Purdue Daily Camera",
-      "publishedAt": "2026-12-18T20:04:07.000Z",
+      "id": "CBMiggFBVV95cUxOLWctWW5GakR6amY0U3NucU5VSWpkNWhpS2ZKOUNTM1cya1VXT2dXM1dTeHMzMEt1M1RFa2VZbjVDTC0xRVdwS3JBUHJmNVRraWUtWjRRU2RiWGNGWVA2NWlGcURNREtVRTN4dlcweDdvRV81cjd0and1ZGJPZ3lfVlp3",
+      "title": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWctWW5GakR6amY0U3NucU5VSWpkNWhpS2ZKOUNTM1cya1VXT2dXM1dTeHMzMEt1M1RFa2VZbjVDTC0xRVdwS3JBUHJmNVRraWUtWjRRU2RiWGNGWVA2NWlGcURNREtVRTN4dlcweDdvRV81cjd0and1ZGJPZ3lfVlp3?oc=5",
+      "summary": "3 men arrested in road rage shooting on Flagstaff Road in Boulder County Daily Camera",
+      "publishedAt": "2026-12-18T20:38:59.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -2709,17 +2709,6 @@
       "category": "design"
     },
     {
-      "id": "CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB",
-      "title": "Taos county enacts data center moratorium - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFVFVXJrNi1CZnVLNThUbzd6VHlvUHZ2ZFcwQmQxajlmZU52eFlCa0owNHltVjZJSk9CcXVpQ2NHVTQ0czdiUnJPVXduTjFSbFllNG1Dck1lQkVPR19OX2FvQnRyQTZ5aW5HVWJrb3J0ZUhTbVU3WDZLb0NhSTU3Z19ocVdGTmNpMDR4b0x3M2ZlekRpaGdwWVZXOGMtb3l1b1ZJdzZQd1hLQ0ZWX2JpNjM4QzdsRldaMGk3OVpB?oc=5",
-      "summary": "Taos county enacts data center moratorium The Taos News",
-      "publishedAt": "2026-12-17T17:08:57.000Z",
-      "imageUrl": null,
-      "sourceId": "taos-news",
-      "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
       "id": "https://www.surfacemag.com/?p=216521",
       "title": "Pierre Yovanovitch and Vincent Huguet Reunite at Theater Basel, and Other News",
       "link": "https://www.surfacemag.com/articles/pierre-yovanovitch-and-vincent-huguet-reunite-at-theater-basel/",
@@ -2729,6 +2718,17 @@
       "sourceId": "surface",
       "sourceName": "Surface",
       "category": "design"
+    },
+    {
+      "id": "CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw",
+      "title": "Abe's Cantina Y Cocina begins new chapter - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw?oc=5",
+      "summary": "Abe's Cantina Y Cocina begins new chapter The Taos News",
+      "publishedAt": "2026-12-17T09:16:58.000Z",
+      "imageUrl": null,
+      "sourceId": "taos-news",
+      "sourceName": "Taos News",
+      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=88251",
@@ -2786,12 +2786,12 @@
       "category": "ideas"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133296",
-      "title": "Before Boulder’s historic Bandshell gets a redesign, a look back at its heyday",
-      "link": "https://boulderreportinglab.org/2026/12/13/before-boulders-historic-bandshell-gets-a-redesign-a-look-back-at-its-heyday/",
-      "summary": "With Boulder poised to replace the historic Bandshell’s wooden benches, archival photos and newspaper accounts reveal a rich history of summer concerts, cowboy contests, holiday celebrations and even a steam locomotive. The post Before Boul…",
-      "publishedAt": "2026-12-14T03:59:00.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/Photo1.-750-9-105Carnegie.jpg?fit=1024%2C697&amp;ssl=1",
+      "id": "https://boulderreportinglab.org/?p=133328",
+      "title": "As Boulder’s NCAR fights for its survival, the ouster of its director draws backlash",
+      "link": "https://boulderreportinglab.org/2026/12/13/as-boulders-ncar-fights-for-its-survival-the-ouster-of-its-director-draws-backlash/",
+      "summary": "The abrupt removal of Everette Joseph, the center’s first Black director, has raised fears about NCAR’s future, shaken trust among university scientists and prompted at least one employee to say she will resign. The post As Boulder’s NCAR f…",
+      "publishedAt": "2026-12-14T04:00:00.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_3879-scaled.jpeg?fit=1024%2C768&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
       "category": "local"
@@ -2907,11 +2907,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiakFVX3lxTE9QSmljcjNtc09rdGZmRWgzZWFTWWE5Y3ZFRVBuQWtoS29NbzZnZDNFSjAwelpRUWd3RGxla1ljQ2ZKM0RlV3VNWEpxUEFNTUxCdmhLWGVXLVNzNTBpYkhfTGk4RUNvY0JtSlE",
-      "title": "Plaza del Sauce by BU arquitectura - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QSmljcjNtc09rdGZmRWgzZWFTWWE5Y3ZFRVBuQWtoS29NbzZnZDNFSjAwelpRUWd3RGxla1ljQ2ZKM0RlV3VNWEpxUEFNTUxCdmhLWGVXLVNzNTBpYkhfTGk4RUNvY0JtSlE?oc=5",
-      "summary": "Plaza del Sauce by BU arquitectura New Norm Magazine",
-      "publishedAt": "2025-12-15T15:15:23.000Z",
+      "id": "CBMidEFVX3lxTE9jM180YzZSSEdQelBBQXhHY21yQTRJZ3l2ZUVaY0UyZmRrZHI2UEU0U281MTNGeGNuZDVNNkRxQ25DSnpMeTdUY3RCWHk1V19OM19nTkJKMm9Za1ZsTVhSZWd6RGdSMG11WXp2VlJfcnp6ejVF",
+      "title": "A Home Between Journeys by Intheory Design - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jM180YzZSSEdQelBBQXhHY21yQTRJZ3l2ZUVaY0UyZmRrZHI2UEU0U281MTNGeGNuZDVNNkRxQ25DSnpMeTdUY3RCWHk1V19OM19nTkJKMm9Za1ZsTVhSZWd6RGdSMG11WXp2VlJfcnp6ejVF?oc=5",
+      "summary": "A Home Between Journeys by Intheory Design New Norm Magazine",
+      "publishedAt": "2025-12-02T06:31:45.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -2940,11 +2940,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk",
-      "title": "Can we unlearn jealousy? - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk?oc=5",
-      "summary": "Can we unlearn jealousy? Headspace",
-      "publishedAt": "2021-06-15T22:55:46.000Z",
+      "id": "CBMiakFVX3lxTE15UGVkVzJhY0ZaaVRUX3U4b2JINTlWUUw5Mmd6MlpmUHpnTGQ2MDNnSnRjN2NoU2tkUkI5OVExTHYwc0VzNHBvWnhIczZab3VEU2NjSkJFUC1FQkRxR0FlOW9GYXRtTHlSTFE",
+      "title": "How to manage expectations for your to-do list - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UGVkVzJhY0ZaaVRUX3U4b2JINTlWUUw5Mmd6MlpmUHpnTGQ2MDNnSnRjN2NoU2tkUkI5OVExTHYwc0VzNHBvWnhIczZab3VEU2NjSkJFUC1FQkRxR0FlOW9GYXRtTHlSTFE?oc=5",
+      "summary": "How to manage expectations for your to-do list Headspace",
+      "publishedAt": "2021-06-17T21:37:05.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -2973,11 +2973,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50979374",
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 46 # Comments: 14",
-      "publishedAt": "2026-12-20T17:41:43.000Z",
+      "id": "https://news.ycombinator.com/item?id=50980867",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 462 # Comments: 144",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -3028,11 +3028,11 @@
       "category": "local"
     },
     {
-      "id": "CBMigAFBVV95cUxPcldmYWhwNkN6eUlwZkpmeDFEbU56M0Fac0VmZk1LSnJQNVQ2Y3kta1NvRWFYVHdGUVpBMzlKOW41a0xfeHQ2ZnZrbkp6LXlibzFMSnJMLVJudFhQdHUzUFRWSk91ZmdTZ01JTjU0MERibnVBcmxqSVVfa090REZFZw",
-      "title": "Floating data center will operate off Norway to show how offshore wind could power AI - Boulder Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcldmYWhwNkN6eUlwZkpmeDFEbU56M0Fac0VmZk1LSnJQNVQ2Y3kta1NvRWFYVHdGUVpBMzlKOW41a0xfeHQ2ZnZrbkp6LXlibzFMSnJMLVJudFhQdHUzUFRWSk91ZmdTZ01JTjU0MERibnVBcmxqSVVfa090REZFZw?oc=5",
-      "summary": "Floating data center will operate off Norway to show how offshore wind could power AI Boulder Daily Camera",
-      "publishedAt": "2026-12-18T17:17:36.000Z",
+      "id": "CBMilwFBVV95cUxPYTkzMmMyenEweWswZ0F5Y2J0a2pOT090VzRVbTdxNDBNWWtBTC02LTlMU3BJenU3TnFQOUN5X0ZYOVdSamxXSThtLUdoVkRnZXRZaGpLdHhPWllBM29sanozV0U0MzBGOGNLSzVFU0xUcXNJRGlkSGp0SzE5M3BHQzBfd2stZEw4bWV4cWVRVVZOaDZVd2Q4",
+      "title": "Battered CU Buffs frontcourt faces tall road challenge against Purdue - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYTkzMmMyenEweWswZ0F5Y2J0a2pOT090VzRVbTdxNDBNWWtBTC02LTlMU3BJenU3TnFQOUN5X0ZYOVdSamxXSThtLUdoVkRnZXRZaGpLdHhPWllBM29sanozV0U0MzBGOGNLSzVFU0xUcXNJRGlkSGp0SzE5M3BHQzBfd2stZEw4bWV4cWVRVVZOaDZVd2Q4?oc=5",
+      "summary": "Battered CU Buffs frontcourt faces tall road challenge against Purdue Daily Camera",
+      "publishedAt": "2026-12-18T20:04:07.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -3083,11 +3083,11 @@
       "category": "local"
     },
     {
-      "id": "CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg",
-      "title": "Stray Hearts Animal Shelter Report - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVRJbGl3ZC1hRlA0VVdhelRSQWc4ZEFJbEZ6bXd6aGlPTWtLbzlTMGRBUVhwVUxWZEJOUWhic1R4X0t0TWZGRjdWa011eVFXdWcyWGpBamd3NWx2bnJ3RXE1VzRLNWRjWUxKaXZBRXJhWlBsZzQ2YWIxX3VxZ3FRamFpRUhEYjUxM1ZaTUZPQjNTemVuQ0diNnkwdXlueXNFQ0NTMDVvdTZRUTAtQlNmVDNwSVg?oc=5",
-      "summary": "Stray Hearts Animal Shelter Report The Taos News",
-      "publishedAt": "2026-12-17T09:33:37.000Z",
+      "id": "CBMiyAFBVV95cUxPRVFhdWczX0N3aFJDaDFuQUdaUWJiVXhXenlTNjhiX0lLdUY5eS12TTVkSTJJY3NPVlRHcHJhSXJnWXhkRmdBMFFzOEdhQ2YwNmpMek85bklIQzFiLThzWFZqV2pGTHpNN0xjT2FuZmhlanF0S3dZWWxaZXR4N0NZbGYyUHk3VHk0YVJMTGZ4MWJDQmV3Z0FXY011NzgtZzJ6anJXZGY1MmhNWVQxNlduc0E3aVNIa0pueDJIT3RrN0Fia1N3bmhmOQ",
+      "title": "Public school history standards matter - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVFhdWczX0N3aFJDaDFuQUdaUWJiVXhXenlTNjhiX0lLdUY5eS12TTVkSTJJY3NPVlRHcHJhSXJnWXhkRmdBMFFzOEdhQ2YwNmpMek85bklIQzFiLThzWFZqV2pGTHpNN0xjT2FuZmhlanF0S3dZWWxaZXR4N0NZbGYyUHk3VHk0YVJMTGZ4MWJDQmV3Z0FXY011NzgtZzJ6anJXZGY1MmhNWVQxNlduc0E3aVNIa0pueDJIT3RrN0Fia1N3bmhmOQ?oc=5",
+      "summary": "Public school history standards matter The Taos News",
+      "publishedAt": "2026-12-17T09:16:53.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -3149,6 +3149,17 @@
       "category": "ideas"
     },
     {
+      "id": "https://boulderreportinglab.org/?p=133296",
+      "title": "Before Boulder’s historic Bandshell gets a redesign, a look back at its heyday",
+      "link": "https://boulderreportinglab.org/2026/12/13/before-boulders-historic-bandshell-gets-a-redesign-a-look-back-at-its-heyday/",
+      "summary": "With Boulder poised to replace the historic Bandshell’s wooden benches, archival photos and newspaper accounts reveal a rich history of summer concerts, cowboy contests, holiday celebrations and even a steam locomotive. The post Before Boul…",
+      "publishedAt": "2026-12-14T03:59:00.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/Photo1.-750-9-105Carnegie.jpg?fit=1024%2C697&amp;ssl=1",
+      "sourceId": "boulder-reporting-lab",
+      "sourceName": "Boulder Reporting Lab",
+      "category": "local"
+    },
+    {
       "id": "https://tricycle.org/?p=86541",
       "title": "Tricycle’s Favorite Articles of 2026",
       "link": "https://tricycle.org/article/tricycles-favorite-articles-of-2026/",
@@ -3169,17 +3180,6 @@
       "sourceId": "aeon",
       "sourceName": "Aeon",
       "category": "ideas"
-    },
-    {
-      "id": "https://boulderreportinglab.org/?p=133225",
-      "title": "Boulder judge temporarily blocks trans athlete measure after Boulder-based LGBTQ group sues",
-      "link": "https://boulderreportinglab.org/2026/12/10/boulder-judge-temporarily-blocks-trans-athlete-measure-after-boulder-based-lgbtq-group-sues/",
-      "summary": "A Boulder District Court judge on Thursday temporarily barred the state from implementing or enforcing a voter-approved measure that would generally bar transgender athletes from competing on school sports teams that match their gender iden…",
-      "publishedAt": "2026-12-11T06:27:20.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/06/LS8I4370.jpeg?fit=1024%2C683&amp;ssl=1",
-      "sourceId": "boulder-reporting-lab",
-      "sourceName": "Boulder Reporting Lab",
-      "category": "local"
     },
     {
       "id": "https://thelocalproject.com.au/?p=474583",
@@ -3281,11 +3281,11 @@
       "category": "design"
     },
     {
-      "id": "CBMidEFVX3lxTE9jM180YzZSSEdQelBBQXhHY21yQTRJZ3l2ZUVaY0UyZmRrZHI2UEU0U281MTNGeGNuZDVNNkRxQ25DSnpMeTdUY3RCWHk1V19OM19nTkJKMm9Za1ZsTVhSZWd6RGdSMG11WXp2VlJfcnp6ejVF",
-      "title": "A Home Between Journeys by Intheory Design - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jM180YzZSSEdQelBBQXhHY21yQTRJZ3l2ZUVaY0UyZmRrZHI2UEU0U281MTNGeGNuZDVNNkRxQ25DSnpMeTdUY3RCWHk1V19OM19nTkJKMm9Za1ZsTVhSZWd6RGdSMG11WXp2VlJfcnp6ejVF?oc=5",
-      "summary": "A Home Between Journeys by Intheory Design New Norm Magazine",
-      "publishedAt": "2025-12-02T06:31:45.000Z",
+      "id": "CBMid0FVX3lxTFBjUTdtcXVjVzNHOXF0RXdtRk9HLVptX2FVQ0JZUkxoc2NJREFpU1Npc2xPbmtHOENNRVlSVktJMW1aX29icXZ4Y2dYeU15WGYxOTFZVXV0anJGVVk5YmhRNDVXRkJDc0xyb05BdWlwdjZfM3Z4M29r",
+      "title": "Sensual Minimalist Apartment by Bordo Design - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjUTdtcXVjVzNHOXF0RXdtRk9HLVptX2FVQ0JZUkxoc2NJREFpU1Npc2xPbmtHOENNRVlSVktJMW1aX29icXZ4Y2dYeU15WGYxOTFZVXV0anJGVVk5YmhRNDVXRkJDc0xyb05BdWlwdjZfM3Z4M29r?oc=5",
+      "summary": "Sensual Minimalist Apartment by Bordo Design New Norm Magazine",
+      "publishedAt": "2025-10-17T11:08:49.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -3314,11 +3314,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx",
-      "title": "A Day With: Premenstrual Dysphoric Disorder - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx?oc=5",
-      "summary": "A Day With: Premenstrual Dysphoric Disorder Headspace",
-      "publishedAt": "2021-06-14T15:49:13.000Z",
+      "id": "CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk",
+      "title": "Can we unlearn jealousy? - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk?oc=5",
+      "summary": "Can we unlearn jealousy? Headspace",
+      "publishedAt": "2021-06-15T22:55:46.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -3347,11 +3347,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50978800",
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 168 # Comments: 64",
-      "publishedAt": "2026-12-20T16:57:50.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 253 # Comments: 54",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -3457,11 +3457,11 @@
       "category": "local"
     },
     {
-      "id": "CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw",
-      "title": "Abe's Cantina Y Cocina begins new chapter - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHEzTUNURnp2dkNaZWFCcTNpRTlzT1NyWEZ4SG1nMFlIeFM4SnNWanc5MHBzaThWQmtDMHVTYVVZZ3UweERiMmh1U2Z5VFRDaGh4cHJGYk1nd2pyd3F1bmM2dUxxSTU3X21KbllBNy1tZ01ZQTJSVUh0bFdWTVVvaG12WVh6LURsMXd3NDJKUnpZTnREVnFvQkFNZThiMXVrbkJnMWVBVVFKdEg4OHN1WHhaV0FGcG0wZzNUUGZTbmgxODFlcU1UZw?oc=5",
-      "summary": "Abe's Cantina Y Cocina begins new chapter The Taos News",
-      "publishedAt": "2026-12-17T09:16:58.000Z",
+      "id": "CBMikwFBVV95cUxNQl83TXI2anpYcFZZdWYyU05mSUFhRUdOOXhyS0NOWVRXY0ZycFhnRTE1VVVkcWxfTUlQbGFEUWt2aHhIWjBrREI0QjN2ME9xQkNTejZaWFJQU2lmVU5vQkxaTWZVbi02XzlsclRJa093VVlEREpBQlVXZ3BLOXpjbGpUZmtlaEtpWl9Icm9sbTJoeGM",
+      "title": "‘El Molina’ - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQl83TXI2anpYcFZZdWYyU05mSUFhRUdOOXhyS0NOWVRXY0ZycFhnRTE1VVVkcWxfTUlQbGFEUWt2aHhIWjBrREI0QjN2ME9xQkNTejZaWFJQU2lmVU5vQkxaTWZVbi02XzlsclRJa093VVlEREpBQlVXZ3BLOXpjbGpUZmtlaEtpWl9Icm9sbTJoeGM?oc=5",
+      "summary": "‘El Molina’ The Taos News",
+      "publishedAt": "2026-12-17T09:12:37.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -3534,12 +3534,12 @@
       "category": "ideas"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133232",
-      "title": "Boulder is one step closer to a new historic district. It all started with a 13-bedroom duplex.",
-      "link": "https://boulderreportinglab.org/2026/12/10/boulder-is-one-step-closer-to-a-new-historic-district-it-all-started-with-a-13-bedroom-duplex/",
-      "summary": "Boulder’s Landmarks Board unanimously backed the proposed Grant Place Historic District near Chautauqua. The designation would not stop the planned duplex but could make similar developments more difficult. The post Boulder is one step clos…",
-      "publishedAt": "2026-12-11T06:20:09.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_6837-scaled.jpeg?fit=1024%2C683&amp;ssl=1",
+      "id": "https://boulderreportinglab.org/?p=133225",
+      "title": "Boulder judge temporarily blocks trans athlete measure after Boulder-based LGBTQ group sues",
+      "link": "https://boulderreportinglab.org/2026/12/10/boulder-judge-temporarily-blocks-trans-athlete-measure-after-boulder-based-lgbtq-group-sues/",
+      "summary": "A Boulder District Court judge on Thursday temporarily barred the state from implementing or enforcing a voter-approved measure that would generally bar transgender athletes from competing on school sports teams that match their gender iden…",
+      "publishedAt": "2026-12-11T06:27:20.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/06/LS8I4370.jpeg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
       "category": "local"
@@ -3644,22 +3644,22 @@
       "category": "design"
     },
     {
-      "id": "CBMiYEFVX3lxTE1GZFZZVHZjcHY2NjF2TTNVcjVfNjhhbTZnX252aHJIaDhzQnlRSkR3X19IQXpLd2lfc0pEazJmSnRuLWxXeXExMVVXWjdUajNYUTdvWHFVMk5pNGphYWZlVg",
-      "title": "Selected works by Christopher Postlewaite - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GZFZZVHZjcHY2NjF2TTNVcjVfNjhhbTZnX252aHJIaDhzQnlRSkR3X19IQXpLd2lfc0pEazJmSnRuLWxXeXExMVVXWjdUajNYUTdvWHFVMk5pNGphYWZlVg?oc=5",
-      "summary": "Selected works by Christopher Postlewaite Thisispaper",
-      "publishedAt": "2026-06-24T07:00:00.000Z",
+      "id": "CBMibEFVX3lxTFBmRGppMzNCejVkeWVHaF84MHY5cW5YdllLd1ZNaEhsR00tbEEtLVMzamp0a0hnMmZ6X3ZBNGxENURpMU5Tci1pSzBDdjduNmRPaVNuSGdyMVp5TlZrOXRBTE5VOWUxWm9nS1dhdA",
+      "title": "Ford World Headquarters by Snøhetta - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRGppMzNCejVkeWVHaF84MHY5cW5YdllLd1ZNaEhsR00tbEEtLVMzamp0a0hnMmZ6X3ZBNGxENURpMU5Tci1pSzBDdjduNmRPaVNuSGdyMVp5TlZrOXRBTE5VOWUxWm9nS1dhdA?oc=5",
+      "summary": "Ford World Headquarters by Snøhetta Thisispaper",
+      "publishedAt": "2026-07-27T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "thisispaper",
       "sourceName": "This is Paper",
       "category": "design"
     },
     {
-      "id": "CBMid0FVX3lxTFBjUTdtcXVjVzNHOXF0RXdtRk9HLVptX2FVQ0JZUkxoc2NJREFpU1Npc2xPbmtHOENNRVlSVktJMW1aX29icXZ4Y2dYeU15WGYxOTFZVXV0anJGVVk5YmhRNDVXRkJDc0xyb05BdWlwdjZfM3Z4M29r",
-      "title": "Sensual Minimalist Apartment by Bordo Design - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjUTdtcXVjVzNHOXF0RXdtRk9HLVptX2FVQ0JZUkxoc2NJREFpU1Npc2xPbmtHOENNRVlSVktJMW1aX29icXZ4Y2dYeU15WGYxOTFZVXV0anJGVVk5YmhRNDVXRkJDc0xyb05BdWlwdjZfM3Z4M29r?oc=5",
-      "summary": "Sensual Minimalist Apartment by Bordo Design New Norm Magazine",
-      "publishedAt": "2025-10-17T11:08:49.000Z",
+      "id": "CBMiYkFVX3lxTFBVcmdYcVJ3cmtuN2JoX0FPV3FGcHlrR1BEOW45YnE4UWpBWE5INW0wbU40Z3M0R1pRczNqbzR1MWhPa3FVdlFiQ0NrdFFIWlF4Tm1RSDBIbFZPUWZCd0U3Tzh3",
+      "title": "The Curlicue House by S+Arch - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVcmdYcVJ3cmtuN2JoX0FPV3FGcHlrR1BEOW45YnE4UWpBWE5INW0wbU40Z3M0R1pRczNqbzR1MWhPa3FVdlFiQ0NrdFFIWlF4Tm1RSDBIbFZPUWZCd0U3Tzh3?oc=5",
+      "summary": "The Curlicue House by S+Arch New Norm Magazine",
+      "publishedAt": "2025-09-05T14:46:10.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -3688,11 +3688,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE",
-      "title": "How to hate the treadmill less - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE?oc=5",
-      "summary": "How to hate the treadmill less Headspace",
-      "publishedAt": "2021-06-14T15:49:00.000Z",
+      "id": "CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx",
+      "title": "A Day With: Premenstrual Dysphoric Disorder - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx?oc=5",
+      "summary": "A Day With: Premenstrual Dysphoric Disorder Headspace",
+      "publishedAt": "2021-06-14T15:49:13.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -3721,11 +3721,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50977830",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 73 # Comments: 42",
-      "publishedAt": "2026-12-20T15:23:44.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979750",
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 151 # Comments: 19",
+      "publishedAt": "2026-12-20T18:11:16.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -3809,22 +3809,22 @@
       "category": "art"
     },
     {
-      "id": "CBMiogFBVV95cUxNSFJKQzdZX2J1OThQUTBLWjVTdEpOcHNObTEtQ0dqUzVEVE5FY19xRTdUV2M1LTZiMVJVLXkzOXVBMThOZXpISlBVM1N4R0xXd1JpUko3SjQ0NDRNWTJhak41TGhxb0ZHZGdnWnN4RkNTcnJlaTl1ZkJBcG96NmNJMEpfeTVuYll0R3Byck05amgxenZRNGlxSVJ3Z2swdTlGNnc",
-      "title": "How old is too old to shovel snow? Health, Colorado cold shape answer - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFJKQzdZX2J1OThQUTBLWjVTdEpOcHNObTEtQ0dqUzVEVE5FY19xRTdUV2M1LTZiMVJVLXkzOXVBMThOZXpISlBVM1N4R0xXd1JpUko3SjQ0NDRNWTJhak41TGhxb0ZHZGdnWnN4RkNTcnJlaTl1ZkJBcG96NmNJMEpfeTVuYll0R3Byck05amgxenZRNGlxSVJ3Z2swdTlGNnc?oc=5",
-      "summary": "How old is too old to shovel snow? Health, Colorado cold shape answer The Coloradoan",
-      "publishedAt": "2026-12-17T12:01:00.000Z",
+      "id": "CBMiwAFBVV95cUxQdkMzOGFrblRDMUVfZkl1bWg0ZHVfcDBicXZOZ1pTUjV6Y3ZvSWlVUk5CSm05c2cteWpwYTczaFM5cHE2dGJNZXRkRUh2TXV1eTZvdVZPSV9mMVZJMGJIc2M2ODFhSnFsOEZRVE5leVk1bEhjNDAwbzdJUU5BVUhuMFRKS1p0T1N6VXMwVlByZm50OFZOYW1nM3hOaGdBZnktUmJxZDF4Xzg4YkZDN1pGanZjYllMelNNcDdjdklkQWI",
+      "title": "This is HGTV’s pick for Colorado’s best Christmas town - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdkMzOGFrblRDMUVfZkl1bWg0ZHVfcDBicXZOZ1pTUjV6Y3ZvSWlVUk5CSm05c2cteWpwYTczaFM5cHE2dGJNZXRkRUh2TXV1eTZvdVZPSV9mMVZJMGJIc2M2ODFhSnFsOEZRVE5leVk1bEhjNDAwbzdJUU5BVUhuMFRKS1p0T1N6VXMwVlByZm50OFZOYW1nM3hOaGdBZnktUmJxZDF4Xzg4YkZDN1pGanZjYllMelNNcDdjdklkQWI?oc=5",
+      "summary": "This is HGTV’s pick for Colorado’s best Christmas town The Coloradoan",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
-      "id": "CBMikwFBVV95cUxNQl83TXI2anpYcFZZdWYyU05mSUFhRUdOOXhyS0NOWVRXY0ZycFhnRTE1VVVkcWxfTUlQbGFEUWt2aHhIWjBrREI0QjN2ME9xQkNTejZaWFJQU2lmVU5vQkxaTWZVbi02XzlsclRJa093VVlEREpBQlVXZ3BLOXpjbGpUZmtlaEtpWl9Icm9sbTJoeGM",
-      "title": "‘El Molina’ - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQl83TXI2anpYcFZZdWYyU05mSUFhRUdOOXhyS0NOWVRXY0ZycFhnRTE1VVVkcWxfTUlQbGFEUWt2aHhIWjBrREI0QjN2ME9xQkNTejZaWFJQU2lmVU5vQkxaTWZVbi02XzlsclRJa093VVlEREpBQlVXZ3BLOXpjbGpUZmtlaEtpWl9Icm9sbTJoeGM?oc=5",
-      "summary": "‘El Molina’ The Taos News",
-      "publishedAt": "2026-12-17T09:12:37.000Z",
+      "id": "CBMiuwFBVV95cUxPc2J5aWVEaHhXbVlaVllvUjJBcUE0SHBlQ0dWbUdQUnhqeUV3MkFGa0FQVnNiSjY4VldBai1yWnV1TzEyV3gzaEpHRy1sbzFCMHhTd0lraG9MbEJZYnJqYjVwWE5qcVZYc1FaY3R0SjhpY0s2eFVOamVBcDRJaWVZY2V4aC1vZlNlWmFsNVk0ZldOcHdTZmRxaDFTLVZ4VXF2Wk1IeTB1WnBaOFZLWTVTd3Fyak53c1NURzdv",
+      "title": "The gifts in our own backyard - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2J5aWVEaHhXbVlaVllvUjJBcUE0SHBlQ0dWbUdQUnhqeUV3MkFGa0FQVnNiSjY4VldBai1yWnV1TzEyV3gzaEpHRy1sbzFCMHhTd0lraG9MbEJZYnJqYjVwWE5qcVZYc1FaY3R0SjhpY0s2eFVOamVBcDRJaWVZY2V4aC1vZlNlWmFsNVk0ZldOcHdTZmRxaDFTLVZ4VXF2Wk1IeTB1WnBaOFZLWTVTd3Fyak53c1NURzdv?oc=5",
+      "summary": "The gifts in our own backyard The Taos News",
+      "publishedAt": "2026-12-17T09:04:36.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -3886,12 +3886,12 @@
       "category": "ideas"
     },
     {
-      "id": "https://boulderreportinglab.org/?p=133171",
-      "title": "A $57 million bet on reinventing a corner of Boulder’s Pearl Street, day and night",
-      "link": "https://boulderreportinglab.org/2026/12/10/a-57-million-bet-on-reinventing-a-corner-of-boulders-pearl-street-day-and-night/",
-      "summary": "With Sundance on the horizon, tech entrepreneur Dan Caruso is transforming a largely vacant downtown complex into a hub for startups, live music and entertainment. A longtime coffee shop has been told to leave. The post A $57 million bet on…",
-      "publishedAt": "2026-12-10T22:29:49.000Z",
-      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/19ACA2D2-37B5-4DA1-A5F2-C2471A2B7FE9_1_201_a-scaled.jpeg?fit=1024%2C757&amp;ssl=1",
+      "id": "https://boulderreportinglab.org/?p=133232",
+      "title": "Boulder is one step closer to a new historic district. It all started with a 13-bedroom duplex.",
+      "link": "https://boulderreportinglab.org/2026/12/10/boulder-is-one-step-closer-to-a-new-historic-district-it-all-started-with-a-13-bedroom-duplex/",
+      "summary": "Boulder’s Landmarks Board unanimously backed the proposed Grant Place Historic District near Chautauqua. The designation would not stop the planned duplex but could make similar developments more difficult. The post Boulder is one step clos…",
+      "publishedAt": "2026-12-11T06:20:09.000Z",
+      "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/IMG_6837-scaled.jpeg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
       "category": "local"
@@ -4018,11 +4018,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiYEFVX3lxTE9DWHZoUWFha2dLRzVUN0Q3RGRMUUdFTktWeHR4X3FTUzk0VElILWM3dnVtRno5Q1dPXzVZX3pNTkh0MllDNURNNjBNS2NrYW1NWS1GTjBJTzh4b3o0QmxRdA",
-      "title": "Casas da Quinta de Cima - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DWHZoUWFha2dLRzVUN0Q3RGRMUUdFTktWeHR4X3FTUzk0VElILWM3dnVtRno5Q1dPXzVZX3pNTkh0MllDNURNNjBNS2NrYW1NWS1GTjBJTzh4b3o0QmxRdA?oc=5",
-      "summary": "Casas da Quinta de Cima Thisispaper",
-      "publishedAt": "2026-05-28T07:00:00.000Z",
+      "id": "CBMiYEFVX3lxTE1GZFZZVHZjcHY2NjF2TTNVcjVfNjhhbTZnX252aHJIaDhzQnlRSkR3X19IQXpLd2lfc0pEazJmSnRuLWxXeXExMVVXWjdUajNYUTdvWHFVMk5pNGphYWZlVg",
+      "title": "Selected works by Christopher Postlewaite - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GZFZZVHZjcHY2NjF2TTNVcjVfNjhhbTZnX252aHJIaDhzQnlRSkR3X19IQXpLd2lfc0pEazJmSnRuLWxXeXExMVVXWjdUajNYUTdvWHFVMk5pNGphYWZlVg?oc=5",
+      "summary": "Selected works by Christopher Postlewaite Thisispaper",
+      "publishedAt": "2026-06-24T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "thisispaper",
       "sourceName": "This is Paper",
@@ -4062,11 +4062,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ",
-      "title": "Meditation: Sticking With It - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ?oc=5",
-      "summary": "Meditation: Sticking With It Headspace",
-      "publishedAt": "2021-06-14T15:48:17.000Z",
+      "id": "CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE",
+      "title": "How to hate the treadmill less - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE?oc=5",
+      "summary": "How to hate the treadmill less Headspace",
+      "publishedAt": "2021-06-14T15:49:00.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -4095,11 +4095,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50977627",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 …",
-      "publishedAt": "2026-12-20T15:06:01.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979538",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 111 # Comments: 19",
+      "publishedAt": "2026-12-20T17:54:24.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4139,21 +4139,10 @@
       "category": "local"
     },
     {
-      "id": "CBMiwAFBVV95cUxQdkMzOGFrblRDMUVfZkl1bWg0ZHVfcDBicXZOZ1pTUjV6Y3ZvSWlVUk5CSm05c2cteWpwYTczaFM5cHE2dGJNZXRkRUh2TXV1eTZvdVZPSV9mMVZJMGJIc2M2ODFhSnFsOEZRVE5leVk1bEhjNDAwbzdJUU5BVUhuMFRKS1p0T1N6VXMwVlByZm50OFZOYW1nM3hOaGdBZnktUmJxZDF4Xzg4YkZDN1pGanZjYllMelNNcDdjdklkQWI",
-      "title": "This is HGTV’s pick for Colorado’s best Christmas town - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdkMzOGFrblRDMUVfZkl1bWg0ZHVfcDBicXZOZ1pTUjV6Y3ZvSWlVUk5CSm05c2cteWpwYTczaFM5cHE2dGJNZXRkRUh2TXV1eTZvdVZPSV9mMVZJMGJIc2M2ODFhSnFsOEZRVE5leVk1bEhjNDAwbzdJUU5BVUhuMFRKS1p0T1N6VXMwVlByZm50OFZOYW1nM3hOaGdBZnktUmJxZDF4Xzg4YkZDN1pGanZjYllMelNNcDdjdklkQWI?oc=5",
-      "summary": "This is HGTV’s pick for Colorado’s best Christmas town The Coloradoan",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
-      "id": "CBMiuwFBVV95cUxPc2J5aWVEaHhXbVlaVllvUjJBcUE0SHBlQ0dWbUdQUnhqeUV3MkFGa0FQVnNiSjY4VldBai1yWnV1TzEyV3gzaEpHRy1sbzFCMHhTd0lraG9MbEJZYnJqYjVwWE5qcVZYc1FaY3R0SjhpY0s2eFVOamVBcDRJaWVZY2V4aC1vZlNlWmFsNVk0ZldOcHdTZmRxaDFTLVZ4VXF2Wk1IeTB1WnBaOFZLWTVTd3Fyak53c1NURzdv",
-      "title": "The gifts in our own backyard - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2J5aWVEaHhXbVlaVllvUjJBcUE0SHBlQ0dWbUdQUnhqeUV3MkFGa0FQVnNiSjY4VldBai1yWnV1TzEyV3gzaEpHRy1sbzFCMHhTd0lraG9MbEJZYnJqYjVwWE5qcVZYc1FaY3R0SjhpY0s2eFVOamVBcDRJaWVZY2V4aC1vZlNlWmFsNVk0ZldOcHdTZmRxaDFTLVZ4VXF2Wk1IeTB1WnBaOFZLWTVTd3Fyak53c1NURzdv?oc=5",
-      "summary": "The gifts in our own backyard The Taos News",
+      "id": "CBMiyAFBVV95cUxOWEVLYTk1VzQ2c19KWFNmMjdCZWV5TXRFY0VGZHBSRW9yUVJtZ0pTU3dGRGVOU3NidHhac2dhWnpEZVZPQ2VyRGNITjlESEx3Y2FRYUVEcGZzVHBjZVJaYmpGd1JHOWZpdW80NjcwdU5WNVg1Q09wblI0S2dtajJ0NUJWM3p0UFh1NzRJZHYzUE1EWlY1TTJGem1qeFNWTEhjdTBScHBySGs1NjFxRXdjM0ZtVEthbWVMbVQwNU0wQ3RJWTZxZUZsOQ",
+      "title": "Give a taste of Christmas: Top five bites - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWEVLYTk1VzQ2c19KWFNmMjdCZWV5TXRFY0VGZHBSRW9yUVJtZ0pTU3dGRGVOU3NidHhac2dhWnpEZVZPQ2VyRGNITjlESEx3Y2FRYUVEcGZzVHBjZVJaYmpGd1JHOWZpdW80NjcwdU5WNVg1Q09wblI0S2dtajJ0NUJWM3p0UFh1NzRJZHYzUE1EWlY1TTJGem1qeFNWTEhjdTBScHBySGs1NjFxRXdjM0ZtVEthbWVMbVQwNU0wQ3RJWTZxZUZsOQ?oc=5",
+      "summary": "Give a taste of Christmas: Top five bites The Taos News",
       "publishedAt": "2026-12-17T09:04:36.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
@@ -4170,6 +4159,17 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
+    },
+    {
+      "id": "CBMi6AFBVV95cUxNeWJ5dHdYbEowS3A4Y0RqZXZVUXJqOUdGcHlRYjZPUnJXZ2p3aTI5bF9vWWZ5ZnlXNnpzcnRlNU5IUGpPTTh2SWVHcFVaUjNJVXJHeDJHOHo3VU93Nnd4dlVJdkdIMDNRNlhEQllrZzRDbE1kY0hlZkoxQ2dXa2xYQ0Y2ek5QTU53RGVBREY1NHZ2THprbFgxcF9PeHhsYm1IN2F4cklHNUcwV29xc2hYLWJHcFNQajdHeUNOM1N1cGo5NmsxNWNXWWR0b2RydWhpd1ozZnNrN1N0OENwSzhKNGFEcHN2MHYy",
+      "title": "50 Fort Collins-area athletes earn all-state honors for fall sports - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeWJ5dHdYbEowS3A4Y0RqZXZVUXJqOUdGcHlRYjZPUnJXZ2p3aTI5bF9vWWZ5ZnlXNnpzcnRlNU5IUGpPTTh2SWVHcFVaUjNJVXJHeDJHOHo3VU93Nnd4dlVJdkdIMDNRNlhEQllrZzRDbE1kY0hlZkoxQ2dXa2xYQ0Y2ek5QTU53RGVBREY1NHZ2THprbFgxcF9PeHhsYm1IN2F4cklHNUcwV29xc2hYLWJHcFNQajdHeUNOM1N1cGo5NmsxNWNXWWR0b2RydWhpd1ozZnNrN1N0OENwSzhKNGFEcHN2MHYy?oc=5",
+      "summary": "50 Fort Collins-area athletes earn all-state honors for fall sports The Coloradoan",
+      "publishedAt": "2026-12-16T18:34:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=86557",
@@ -4260,44 +4260,44 @@
       "category": "ideas"
     },
     {
-      "id": "CBMifkFVX3lxTE5RUWo3Y0tRVk5WYklsVXhQRW9TdHZQZ18wMmFpTkRCY2Q4Z0pBOEZjNHZHZGtKOUwyanRNTWZVQWNFWUQta19uMi1pZFFMT0dneEtYYmo2dGQtTTBOS1JTT19RVnpYT29OeDhCekdEellEMnJiZkpvQU1RSTdBZw",
-      "title": "A Japanese Manga Artist's House by Tan Yamanouchi - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RUWo3Y0tRVk5WYklsVXhQRW9TdHZQZ18wMmFpTkRCY2Q4Z0pBOEZjNHZHZGtKOUwyanRNTWZVQWNFWUQta19uMi1pZFFMT0dneEtYYmo2dGQtTTBOS1JTT19RVnpYT29OeDhCekdEellEMnJiZkpvQU1RSTdBZw?oc=5",
-      "summary": "A Japanese Manga Artist's House by Tan Yamanouchi Thisispaper",
-      "publishedAt": "2026-04-17T07:00:00.000Z",
+      "id": "CBMiYEFVX3lxTE9DWHZoUWFha2dLRzVUN0Q3RGRMUUdFTktWeHR4X3FTUzk0VElILWM3dnVtRno5Q1dPXzVZX3pNTkh0MllDNURNNjBNS2NrYW1NWS1GTjBJTzh4b3o0QmxRdA",
+      "title": "Casas da Quinta de Cima - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DWHZoUWFha2dLRzVUN0Q3RGRMUUdFTktWeHR4X3FTUzk0VElILWM3dnVtRno5Q1dPXzVZX3pNTkh0MllDNURNNjBNS2NrYW1NWS1GTjBJTzh4b3o0QmxRdA?oc=5",
+      "summary": "Casas da Quinta de Cima Thisispaper",
+      "publishedAt": "2026-05-28T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "thisispaper",
       "sourceName": "This is Paper",
       "category": "design"
     },
     {
-      "id": "CBMiW0FVX3lxTFBNMWhkVTRPaU5pYXJfdnNTOTRfRjdaYWpWLXV6V2JiaDRFdHFsSnJmSWpvR2Vlcl9vcklqWXZvX2FlMFA0cmZzOWE4OU9mdV9OZXVEUjdPaDM4OFE",
-      "title": "FOX Home by Yara Lysiuk - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMWhkVTRPaU5pYXJfdnNTOTRfRjdaYWpWLXV6V2JiaDRFdHFsSnJmSWpvR2Vlcl9vcklqWXZvX2FlMFA0cmZzOWE4OU9mdV9OZXVEUjdPaDM4OFE?oc=5",
-      "summary": "FOX Home by Yara Lysiuk New Norm Magazine",
-      "publishedAt": "2025-05-27T02:21:54.000Z",
+      "id": "CBMiXEFVX3lxTFBXQ2tFRzEzWHo3YS12RWVpa3pvcWlvdWtGcy01OGREV2dYRjJNVVB1T1BoZm9FWVRLRDRUM0FaMmZVRXFWU3ozM0pIRk5zeHZuVVRWRnZHR3BMbW91",
+      "title": "G Residence by Atelier01 (A01) - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXQ2tFRzEzWHo3YS12RWVpa3pvcWlvdWtGcy01OGREV2dYRjJNVVB1T1BoZm9FWVRLRDRUM0FaMmZVRXFWU3ozM0pIRk5zeHZuVVRWRnZHR3BMbW91?oc=5",
+      "summary": "G Residence by Atelier01 (A01) New Norm Magazine",
+      "publishedAt": "2025-07-29T21:18:52.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
       "category": "design"
     },
     {
-      "id": "CBMibEFVX3lxTFB0SlBDMnJmZnpueHM0T0lPWFdBaUdmZjVDYndlekJBelJCVWZidUprbi14LThzTFNiYUx3cWU5TWlWTlpDQWFlMWdxNTU4SEE3TkpSNjczN21fbXdmb1g3ZEVpalVFajRxSFRfUg",
-      "title": "Mastering the art of mindful cooking - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0SlBDMnJmZnpueHM0T0lPWFdBaUdmZjVDYndlekJBelJCVWZidUprbi14LThzTFNiYUx3cWU5TWlWTlpDQWFlMWdxNTU4SEE3TkpSNjczN21fbXdmb1g3ZEVpalVFajRxSFRfUg?oc=5",
-      "summary": "Mastering the art of mindful cooking Headspace",
-      "publishedAt": "2021-06-14T15:47:34.000Z",
+      "id": "CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ",
+      "title": "Meditation: Sticking With It - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ?oc=5",
+      "summary": "Meditation: Sticking With It Headspace",
+      "publishedAt": "2021-06-14T15:48:17.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50976255",
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1308 # Comments: 563",
-      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "id": "https://news.ycombinator.com/item?id=50979374",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
+      "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 72 # Comments: 26",
+      "publishedAt": "2026-12-20T17:41:43.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4337,10 +4337,10 @@
       "category": "local"
     },
     {
-      "id": "CBMiyAFBVV95cUxOWEVLYTk1VzQ2c19KWFNmMjdCZWV5TXRFY0VGZHBSRW9yUVJtZ0pTU3dGRGVOU3NidHhac2dhWnpEZVZPQ2VyRGNITjlESEx3Y2FRYUVEcGZzVHBjZVJaYmpGd1JHOWZpdW80NjcwdU5WNVg1Q09wblI0S2dtajJ0NUJWM3p0UFh1NzRJZHYzUE1EWlY1TTJGem1qeFNWTEhjdTBScHBySGs1NjFxRXdjM0ZtVEthbWVMbVQwNU0wQ3RJWTZxZUZsOQ",
-      "title": "Give a taste of Christmas: Top five bites - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWEVLYTk1VzQ2c19KWFNmMjdCZWV5TXRFY0VGZHBSRW9yUVJtZ0pTU3dGRGVOU3NidHhac2dhWnpEZVZPQ2VyRGNITjlESEx3Y2FRYUVEcGZzVHBjZVJaYmpGd1JHOWZpdW80NjcwdU5WNVg1Q09wblI0S2dtajJ0NUJWM3p0UFh1NzRJZHYzUE1EWlY1TTJGem1qeFNWTEhjdTBScHBySGs1NjFxRXdjM0ZtVEthbWVMbVQwNU0wQ3RJWTZxZUZsOQ?oc=5",
-      "summary": "Give a taste of Christmas: Top five bites The Taos News",
+      "id": "CBMisgFBVV95cUxOMUZxV21PR0Q2YXVJWmRZZ2Ita25rY0gwU2w0Rm1jN0s5QkUxYU9pemx3aTBVSk1aeEhqMHVKRERvU0Z2THd4a196S2ZkbkYzOHdGQncyWDIyT19tWkdjNk9zRTk0RU5kcWZKQndmYVM5RnBQcnhOYmd4d0I4OW9HYlRva2dhUEQ3MXNORm5teEpYVlZKVldlN09Rd1VBX2pZUUVHcWFpMjhvZmlncnZSeFBR",
+      "title": "December 17 – December 23 - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUZxV21PR0Q2YXVJWmRZZ2Ita25rY0gwU2w0Rm1jN0s5QkUxYU9pemx3aTBVSk1aeEhqMHVKRERvU0Z2THd4a196S2ZkbkYzOHdGQncyWDIyT19tWkdjNk9zRTk0RU5kcWZKQndmYVM5RnBQcnhOYmd4d0I4OW9HYlRva2dhUEQ3MXNORm5teEpYVlZKVldlN09Rd1VBX2pZUUVHcWFpMjhvZmlncnZSeFBR?oc=5",
+      "summary": "December 17 – December 23 The Taos News",
       "publishedAt": "2026-12-17T09:04:36.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
@@ -4359,11 +4359,11 @@
       "category": "design"
     },
     {
-      "id": "CBMitgFBVV95cUxQZkE0Q2h4ZTRJSkd5enJHSWRvVXh4WGZub2ZaWjY1VjRsa3VDZ2MzM3pWWXZkTlQ5RWpwNXRBQ2t4VTFEYXBjcDh3RU8zN2RvRHN4dEJMRDdVZmgyZlE0RGN4d1NscHFSRWJhOEV5eGFoTVRUMFU0dTE4ck45WkZZMlNJMC1QRy1UZ1V1bk9sZ2RsVDhneFVncFk1R1pDTW9ycnZoUWlLZ290Z1dyR09mbVVyRnk0dw",
-      "title": "Fort Collins neighborhood forges ahead, but opposition still exists - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkE0Q2h4ZTRJSkd5enJHSWRvVXh4WGZub2ZaWjY1VjRsa3VDZ2MzM3pWWXZkTlQ5RWpwNXRBQ2t4VTFEYXBjcDh3RU8zN2RvRHN4dEJMRDdVZmgyZlE0RGN4d1NscHFSRWJhOEV5eGFoTVRUMFU0dTE4ck45WkZZMlNJMC1QRy1UZ1V1bk9sZ2RsVDhneFVncFk1R1pDTW9ycnZoUWlLZ290Z1dyR09mbVVyRnk0dw?oc=5",
-      "summary": "Fort Collins neighborhood forges ahead, but opposition still exists The Coloradoan",
-      "publishedAt": "2026-12-15T18:05:00.000Z",
+      "id": "CBMiyAFBVV95cUxOb2pSLVh4R2NXLUI1RVo3RFNyLVB0VmZDa0FvS3FtQm9xWDZVMUNHM2MtMHlVNW5SZzN6cVpRZWRXNnY1UHFCUS1FdXlMUWE3VVJsUDZoMVVrdllkSDB2aTN1WklXdnpPbjB6dnQtSWVsN1czQ2ZOZVVybHdPVEdDWlFxc1M3bFVqYXhQbUdMU0RoUlIxOXJoRFJEMm5UNGtuc1p1NV9DY0RfX0VWeXZJLVVsUXBWdFhiTllsZDRiY2JNMEN3VUhfZQ",
+      "title": "CSU's mass firings put 'medical autonomy' in spotlight | Exclusive - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb2pSLVh4R2NXLUI1RVo3RFNyLVB0VmZDa0FvS3FtQm9xWDZVMUNHM2MtMHlVNW5SZzN6cVpRZWRXNnY1UHFCUS1FdXlMUWE3VVJsUDZoMVVrdllkSDB2aTN1WklXdnpPbjB6dnQtSWVsN1czQ2ZOZVVybHdPVEdDWlFxc1M3bFVqYXhQbUdMU0RoUlIxOXJoRFJEMm5UNGtuc1p1NV9DY0RfX0VWeXZJLVVsUXBWdFhiTllsZDRiY2JNMEN3VUhfZQ?oc=5",
+      "summary": "CSU's mass firings put 'medical autonomy' in spotlight | Exclusive The Coloradoan",
+      "publishedAt": "2026-12-15T22:32:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -4458,22 +4458,22 @@
       "category": "ideas"
     },
     {
-      "id": "CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR",
-      "title": "A Potter's Studio by Piercy&Company - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR?oc=5",
-      "summary": "A Potter's Studio by Piercy&Company Thisispaper",
-      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "id": "CBMifkFVX3lxTE5RUWo3Y0tRVk5WYklsVXhQRW9TdHZQZ18wMmFpTkRCY2Q4Z0pBOEZjNHZHZGtKOUwyanRNTWZVQWNFWUQta19uMi1pZFFMT0dneEtYYmo2dGQtTTBOS1JTT19RVnpYT29OeDhCekdEellEMnJiZkpvQU1RSTdBZw",
+      "title": "A Japanese Manga Artist's House by Tan Yamanouchi - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RUWo3Y0tRVk5WYklsVXhQRW9TdHZQZ18wMmFpTkRCY2Q4Z0pBOEZjNHZHZGtKOUwyanRNTWZVQWNFWUQta19uMi1pZFFMT0dneEtYYmo2dGQtTTBOS1JTT19RVnpYT29OeDhCekdEellEMnJiZkpvQU1RSTdBZw?oc=5",
+      "summary": "A Japanese Manga Artist's House by Tan Yamanouchi Thisispaper",
+      "publishedAt": "2026-04-17T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "thisispaper",
       "sourceName": "This is Paper",
       "category": "design"
     },
     {
-      "id": "CBMiVEFVX3lxTE5IbnpWMWpoSkVncUVEZGx4U2JRUTROTGlaRERWLTJUQjhhZWRSeGFycllwNW5UOGNTWVFtRlNhSy02aXRIaWtCa3JrenUtMG9ab2lZWg",
-      "title": "Pantheone Audio - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IbnpWMWpoSkVncUVEZGx4U2JRUTROTGlaRERWLTJUQjhhZWRSeGFycllwNW5UOGNTWVFtRlNhSy02aXRIaWtCa3JrenUtMG9ab2lZWg?oc=5",
-      "summary": "Pantheone Audio New Norm Magazine",
-      "publishedAt": "2025-04-10T07:30:22.000Z",
+      "id": "CBMiW0FVX3lxTFBNMWhkVTRPaU5pYXJfdnNTOTRfRjdaYWpWLXV6V2JiaDRFdHFsSnJmSWpvR2Vlcl9vcklqWXZvX2FlMFA0cmZzOWE4OU9mdV9OZXVEUjdPaDM4OFE",
+      "title": "FOX Home by Yara Lysiuk - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMWhkVTRPaU5pYXJfdnNTOTRfRjdaYWpWLXV6V2JiaDRFdHFsSnJmSWpvR2Vlcl9vcklqWXZvX2FlMFA0cmZzOWE4OU9mdV9OZXVEUjdPaDM4OFE?oc=5",
+      "summary": "FOX Home by Yara Lysiuk New Norm Magazine",
+      "publishedAt": "2025-05-27T02:21:54.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -4491,11 +4491,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50975635",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 612 # Comments: 314",
-      "publishedAt": "2026-12-20T11:13:15.000Z",
+      "id": "https://news.ycombinator.com/item?id=50977830",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 91 # Comments: 49",
+      "publishedAt": "2026-12-20T15:23:44.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4535,14 +4535,25 @@
       "category": "art"
     },
     {
-      "id": "CBMisgFBVV95cUxOMUZxV21PR0Q2YXVJWmRZZ2Ita25rY0gwU2w0Rm1jN0s5QkUxYU9pemx3aTBVSk1aeEhqMHVKRERvU0Z2THd4a196S2ZkbkYzOHdGQncyWDIyT19tWkdjNk9zRTk0RU5kcWZKQndmYVM5RnBQcnhOYmd4d0I4OW9HYlRva2dhUEQ3MXNORm5teEpYVlZKVldlN09Rd1VBX2pZUUVHcWFpMjhvZmlncnZSeFBR",
-      "title": "December 17 – December 23 - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUZxV21PR0Q2YXVJWmRZZ2Ita25rY0gwU2w0Rm1jN0s5QkUxYU9pemx3aTBVSk1aeEhqMHVKRERvU0Z2THd4a196S2ZkbkYzOHdGQncyWDIyT19tWkdjNk9zRTk0RU5kcWZKQndmYVM5RnBQcnhOYmd4d0I4OW9HYlRva2dhUEQ3MXNORm5teEpYVlZKVldlN09Rd1VBX2pZUUVHcWFpMjhvZmlncnZSeFBR?oc=5",
-      "summary": "December 17 – December 23 The Taos News",
-      "publishedAt": "2026-12-17T09:04:36.000Z",
+      "id": "CBMi3gFBVV95cUxOV2taUjNaVTJ4MUxaZFpvZmhWN2dYRUh5Q0EtcE1uR3UyWWI4SmNwVDM1QlR1NHhnMTltUHUyMmxPMW05azQtQXo4bXl3bDRtMFFycWV1T0hHeFQ3UlFTelBiT3FydFJqeFBsRHFoNDRPakhzTFppY0V1Q1ZmWUNJalN6X1lhcC10bDUzaWJCWVA0VHRiTXV6LU5FWDVvTWtpQ3ZxNTdxYmRmWEhnMm5YWm83VFpvSzlKd2hNV0FQUWZ3YmREY25DdTFMZ2huUFhFQ3hESWNmSjdSNXlkaUE",
+      "title": "'Dreaming into Reality: A Place Where Space and Earth Collide' - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV2taUjNaVTJ4MUxaZFpvZmhWN2dYRUh5Q0EtcE1uR3UyWWI4SmNwVDM1QlR1NHhnMTltUHUyMmxPMW05azQtQXo4bXl3bDRtMFFycWV1T0hHeFQ3UlFTelBiT3FydFJqeFBsRHFoNDRPakhzTFppY0V1Q1ZmWUNJalN6X1lhcC10bDUzaWJCWVA0VHRiTXV6LU5FWDVvTWtpQ3ZxNTdxYmRmWEhnMm5YWm83VFpvSzlKd2hNV0FQUWZ3YmREY25DdTFMZ2huUFhFQ3hESWNmSjdSNXlkaUE?oc=5",
+      "summary": "'Dreaming into Reality: A Place Where Space and Earth Collide' The Taos News",
+      "publishedAt": "2026-12-17T09:03:57.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
+      "id": "CBMitgFBVV95cUxQZkE0Q2h4ZTRJSkd5enJHSWRvVXh4WGZub2ZaWjY1VjRsa3VDZ2MzM3pWWXZkTlQ5RWpwNXRBQ2t4VTFEYXBjcDh3RU8zN2RvRHN4dEJMRDdVZmgyZlE0RGN4d1NscHFSRWJhOEV5eGFoTVRUMFU0dTE4ck45WkZZMlNJMC1QRy1UZ1V1bk9sZ2RsVDhneFVncFk1R1pDTW9ycnZoUWlLZ290Z1dyR09mbVVyRnk0dw",
+      "title": "Fort Collins neighborhood forges ahead, but opposition still exists - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkE0Q2h4ZTRJSkd5enJHSWRvVXh4WGZub2ZaWjY1VjRsa3VDZ2MzM3pWWXZkTlQ5RWpwNXRBQ2t4VTFEYXBjcDh3RU8zN2RvRHN4dEJMRDdVZmgyZlE0RGN4d1NscHFSRWJhOEV5eGFoTVRUMFU0dTE4ck45WkZZMlNJMC1QRy1UZ1V1bk9sZ2RsVDhneFVncFk1R1pDTW9ycnZoUWlLZ290Z1dyR09mbVVyRnk0dw?oc=5",
+      "summary": "Fort Collins neighborhood forges ahead, but opposition still exists The Coloradoan",
+      "publishedAt": "2026-12-15T18:05:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -4555,17 +4566,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMizgFBVV95cUxPZTFocGE2MFpVbjlVX040OG9BVi10WEdZSGo0ZEJlV01STzV0VFpMbzVzNGxlWUZOSGVpRXZBcU5OMUhONkp4LVZrVGNDR1dpeUNvckxsTFp3MmxkcWR3S2Y2R3FybF84T2d0akhBT2d0UVNjbjZyXzdsbHNsZDduT3J5YWJDX3J4bmtGVkgwZml2TDBGR21jcDZqUUlWMmw3TWRDYkd0a09NbzAtZGhWMkc0QUd3SUtNZ19yTmJiTFIxQTVHeHFUY2ozb09YUQ",
-      "title": "Is it legal for a child to be home alone during a break in Colorado? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZTFocGE2MFpVbjlVX040OG9BVi10WEdZSGo0ZEJlV01STzV0VFpMbzVzNGxlWUZOSGVpRXZBcU5OMUhONkp4LVZrVGNDR1dpeUNvckxsTFp3MmxkcWR3S2Y2R3FybF84T2d0akhBT2d0UVNjbjZyXzdsbHNsZDduT3J5YWJDX3J4bmtGVkgwZml2TDBGR21jcDZqUUlWMmw3TWRDYkd0a09NbzAtZGhWMkc0QUd3SUtNZ19yTmJiTFIxQTVHeHFUY2ozb09YUQ?oc=5",
-      "summary": "Is it legal for a child to be home alone during a break in Colorado? The Coloradoan",
-      "publishedAt": "2026-12-15T12:03:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=85178",
@@ -4656,22 +4656,22 @@
       "category": "ideas"
     },
     {
-      "id": "CBMijAFBVV95cUxNUV9ZVUU5eXhoQl8zYlR3dWNGczZUOUplSjlOT1JJNmhVaXU2aERXWXp2cFowNERabHA1VFZmY3NfRHdRa2NvdDVfSTRMUDlSVHE1QjRhZWZfelZxUHN4WE0zOE1iNE5maFFwM0dTdm0xRUVoTkwwbnE4RW1UZnQzanhpTnphcmlxNzVUNg",
-      "title": "Sayama Lakeside Cemetery Community Hall by Hiroshi Nakamura & NAP - Thisispaper",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUV9ZVUU5eXhoQl8zYlR3dWNGczZUOUplSjlOT1JJNmhVaXU2aERXWXp2cFowNERabHA1VFZmY3NfRHdRa2NvdDVfSTRMUDlSVHE1QjRhZWZfelZxUHN4WE0zOE1iNE5maFFwM0dTdm0xRUVoTkwwbnE4RW1UZnQzanhpTnphcmlxNzVUNg?oc=5",
-      "summary": "Sayama Lakeside Cemetery Community Hall by Hiroshi Nakamura & NAP Thisispaper",
-      "publishedAt": "2025-06-17T07:00:00.000Z",
+      "id": "CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR",
+      "title": "A Potter's Studio by Piercy&Company - Thisispaper",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR?oc=5",
+      "summary": "A Potter's Studio by Piercy&Company Thisispaper",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "thisispaper",
       "sourceName": "This is Paper",
       "category": "design"
     },
     {
-      "id": "CBMiZ0FVX3lxTE8tYk5ZU0JzYTFob2tNOUxVazZEX0YxYnJMblpUT1RodTRqSE9aTnl5dTZmUVEwdVVkQmhVNzk5Wnh2YkhZUUVLM0NnUkQ0V1VPM0NDQVFvM0pBNEtqYWlQVUptQ1J1MFU",
-      "title": "PNY in Reims, France by Rudy Guénaire - New Norm Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tYk5ZU0JzYTFob2tNOUxVazZEX0YxYnJMblpUT1RodTRqSE9aTnl5dTZmUVEwdVVkQmhVNzk5Wnh2YkhZUUVLM0NnUkQ0V1VPM0NDQVFvM0pBNEtqYWlQVUptQ1J1MFU?oc=5",
-      "summary": "PNY in Reims, France by Rudy Guénaire New Norm Magazine",
-      "publishedAt": "2025-02-07T15:07:15.000Z",
+      "id": "CBMiVEFVX3lxTE5IbnpWMWpoSkVncUVEZGx4U2JRUTROTGlaRERWLTJUQjhhZWRSeGFycllwNW5UOGNTWVFtRlNhSy02aXRIaWtCa3JrenUtMG9ab2lZWg",
+      "title": "Pantheone Audio - New Norm Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IbnpWMWpoSkVncUVEZGx4U2JRUTROTGlaRERWLTJUQjhhZWRSeGFycllwNW5UOGNTWVFtRlNhSy02aXRIaWtCa3JrenUtMG9ab2lZWg?oc=5",
+      "summary": "Pantheone Audio New Norm Magazine",
+      "publishedAt": "2025-04-10T07:30:22.000Z",
       "imageUrl": null,
       "sourceId": "new-norm",
       "sourceName": "New Norm",
@@ -4689,11 +4689,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=50975293",
-      "title": "40C3 – Schedule Calendar",
-      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 197 # Comments: 35",
-      "publishedAt": "2026-12-20T10:20:00.000Z",
+      "id": "https://news.ycombinator.com/item?id=50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 …",
+      "publishedAt": "2026-12-20T15:06:01.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
