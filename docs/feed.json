@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:26:17.054Z",
+  "generatedAt": "2026-12-26T01:29:36.923Z",
   "sources": [
     {
       "id": "read-something-great",
@@ -126,8 +126,8 @@
       "name": "Daily Stoic",
       "siteUrl": "https://dailystoic.com",
       "category": "ideas",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
     },
     {
       "id": "the-marginalian",
@@ -300,6 +300,28 @@
   ],
   "articles": [
     {
+      "id": "https://interestingengineering.com/?p=352668",
+      "title": "Satellite image suggests China’s 70,000-ton carrier is half way out of dry dock",
+      "link": "https://interestingengineering.com/military/china-shandong-aircraft-carrier-dry-dock-release",
+      "summary": "After a year of extensive maintenance, China’s second aircraft carrier has reportedly left dry dock....",
+      "publishedAt": "2026-12-26T00:27:46.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/shandong-aircraft-carrier.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51055600",
+      "title": "Bash is the only tool a coding agent needs",
+      "link": "https://ytimesy.com/blog/bash-only",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
+      "publishedAt": "2026-12-26T00:25:10.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
       "id": "https://www.thebrighterside.news/api/preview?id=133217&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
       "title": "Scientists turn waste plastic into construction blocks ready for mass production",
       "link": "https://www.thebrighterside.news/post/scientists-turn-waste-plastic-into-construction-blocks-ready-for-mass-production/",
@@ -309,28 +331,6 @@
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=51053701",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "link": "https://heartofthelake.art/",
-      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 5 # Comments: 0",
-      "publishedAt": "2026-12-25T20:44:57.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
-    },
-    {
-      "id": "https://interestingengineering.com/?p=352632",
-      "title": "Air-powered wristwatch runs for about five hours without battery or mainspring",
-      "link": "https://interestingengineering.com/innovation/wristwatch-vacuum-power-atmospheric-pressure",
-      "summary": "While many wristwatches are battery-operated or spring-loaded, Works By Design takes a different approach to...",
-      "publishedAt": "2026-12-25T19:58:56.000Z",
-      "imageUrl": "https://www.youtube.com/embed/lO-EL0Rj8ZA",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
     },
     {
       "id": "https://nautil.us/?p=1287912",
@@ -685,23 +685,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51053511",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox",
-      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 9 # Comments: 0",
-      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "id": "https://news.ycombinator.com/item?id=51055548",
+      "title": "Hardening Neural Networks for Space",
+      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 4 # Comments: 0",
+      "publishedAt": "2026-12-26T00:19:57.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352595",
-      "title": "Hubble discovers star pulling gas from nearby planet at up to 250 miles per second",
-      "link": "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas",
-      "summary": "Astronomers using NASA’s Hubble Space Telescope have observed a young star siphoning away the atmosphere...",
-      "publishedAt": "2026-12-25T19:18:20.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Artists-concept-image-of-star-siphoning-off-a-planets-atmosphere_68cca1.jpg",
+      "id": "https://interestingengineering.com/?p=352660",
+      "title": "US Navy tests underwater drone capable of diving 19,685 feet to collect seafloor samples",
+      "link": "https://interestingengineering.com/military/us-navy-autonomous-underwater-drone-test",
+      "summary": "An unmanned underwater vehicle (UUV) has surveyed and collected sediment samples off the coast of...",
+      "publishedAt": "2026-12-25T21:55:07.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/orpheus-ocean-underwater-drone.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -773,6 +773,17 @@
       "category": "local"
     },
     {
+      "id": "CBMiggFBVV95cUxNVExuZU9aYi05TmVEc0h4eXdyQlBQUDYwRlZrLUhBX1pHcjZrN3lfSUVCTFNISDZ4T1hqTm1kMkVoUWg5aV81NW93d2duYU1uMmRBNHZ6dFM5a0FpdUR3Y1EtMzVvaHRGZWZWZTdCR1RxNnJDT0NpT3p4QnQzX3JEZVB3",
+      "title": "Boulder’s Tangerine to close its doors after over 15 years of serving brunch - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVExuZU9aYi05TmVEc0h4eXdyQlBQUDYwRlZrLUhBX1pHcjZrN3lfSUVCTFNISDZ4T1hqTm1kMkVoUWg5aV81NW93d2duYU1uMmRBNHZ6dFM5a0FpdUR3Y1EtMzVvaHRGZWZWZTdCR1RxNnJDT0NpT3p4QnQzX3JEZVB3?oc=5",
+      "summary": "Boulder’s Tangerine to close its doors after over 15 years of serving brunch Daily Camera",
+      "publishedAt": "2026-12-24T22:48:17.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "6b2d263a0e8a176292688353",
       "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
       "link": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
@@ -782,17 +793,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "CBMif0FVX3lxTE1CeGdtc3lURXAyTHBjbEVsTjNqLWdWeEpRdHFmd2E0aUpPNUxoNWpmRGVXTGVDcUh6OHJGM0dGM2w5R0IxYXdvVkFEZ2FvRVNZaEJmdXhDVVd5b1J0LTZmMV9xM0pVdG9pVVR5OGpnXzJqVXNtaktZa1V5RFktOEE",
-      "title": "CU Buffs DB Boo Carter returning for 2027 season - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CeGdtc3lURXAyTHBjbEVsTjNqLWdWeEpRdHFmd2E0aUpPNUxoNWpmRGVXTGVDcUh6OHJGM0dGM2w5R0IxYXdvVkFEZ2FvRVNZaEJmdXhDVVd5b1J0LTZmMV9xM0pVdG9pVVR5OGpnXzJqVXNtaktZa1V5RFktOEE?oc=5",
-      "summary": "CU Buffs DB Boo Carter returning for 2027 season Daily Camera",
-      "publishedAt": "2026-12-24T21:40:25.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.mindful.org/?p=670616",
@@ -806,11 +806,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W",
-      "title": "Fort Collins-area restaurant inspections: 3 require reinspection - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W?oc=5",
-      "summary": "Fort Collins-area restaurant inspections: 3 require reinspection The Coloradoan",
-      "publishedAt": "2026-12-24T12:01:00.000Z",
+      "id": "CBMi5gFBVV95cUxNNXk2emRwY3ZVcy1RdFAxeGswRVMwSVA5UHhGZ3psbnlTT3lSRlRYenZNUmwwbW1SaUhfTHAwaFM4ZjVwT3h1Qk5DYVJVelB5VXdLenRWRl9VVFNodlhhbDM2bXVId242Z05sNDdMSV9XcmNvdVdMd1pSdEFnakxMaEl1emY0MFpRWHhKQXdHZnVWRmhSbER3X3RBLTVpYUNaQzd5ek9tMnpkYUIzZ25QYVI4cWxPa0piUm5ybUU3ZHBZYno4c3REWXBZOVh5YzF4Z0FJTUNZZjJjNWIxaHRPdzlYRmh5QQ",
+      "title": "Souvenirs, food and more make Denver Broncos Christmas game special - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNXk2emRwY3ZVcy1RdFAxeGswRVMwSVA5UHhGZ3psbnlTT3lSRlRYenZNUmwwbW1SaUhfTHAwaFM4ZjVwT3h1Qk5DYVJVelB5VXdLenRWRl9VVFNodlhhbDM2bXVId242Z05sNDdMSV9XcmNvdVdMd1pSdEFnakxMaEl1emY0MFpRWHhKQXdHZnVWRmhSbER3X3RBLTVpYUNaQzd5ek9tMnpkYUIzZ25QYVI4cWxPa0piUm5ybUU3ZHBZYno4c3REWXBZOVh5YzF4Z0FJTUNZZjJjNWIxaHRPdzlYRmh5QQ?oc=5",
+      "summary": "Souvenirs, food and more make Denver Broncos Christmas game special The Coloradoan",
+      "publishedAt": "2026-12-24T12:02:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -1070,23 +1070,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51053272",
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 41 # Comments: 33",
-      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "id": "https://news.ycombinator.com/item?id=51054983",
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
+      "publishedAt": "2026-12-25T23:17:07.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352480",
-      "title": "Rare earths hiding in aluminum waste could meet over 30% of US oxide import needs",
-      "link": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
-      "summary": "Researchers at the Pacific Northwest National Laboratory (PNNL) have figured out how to recover over...",
-      "publishedAt": "2026-12-25T19:08:02.000Z",
-      "imageUrl": "https://www.youtube.com/embed/nuSm8_uQvZo",
+      "id": "https://interestingengineering.com/?p=352632",
+      "title": "Air-powered wristwatch runs for about five hours without battery or mainspring",
+      "link": "https://interestingengineering.com/innovation/wristwatch-vacuum-power-atmospheric-pressure",
+      "summary": "While many wristwatches are battery-operated or spring-loaded, Works By Design takes a different approach to...",
+      "publishedAt": "2026-12-25T19:58:56.000Z",
+      "imageUrl": "https://www.youtube.com/embed/lO-EL0Rj8ZA",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -1180,6 +1180,17 @@
       "category": "design"
     },
     {
+      "id": "CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W",
+      "title": "Fort Collins-area restaurant inspections: 3 require reinspection - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W?oc=5",
+      "summary": "Fort Collins-area restaurant inspections: 3 require reinspection The Coloradoan",
+      "publishedAt": "2026-12-24T12:01:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
       "id": "CBMixwFBVV95cUxObXN3bU1NZi1XNS1Eb1I5aFVEWTRfN3YxcjlCSklKbDV6WWM1aXZqYUJLWTZNdVVibXB5WUt4d1E0a2p1QUI0d0lWQkdKWE5KYmRMbHYzenZJWkJNTG0tYTBDMTlxMFg4NEJjOGp6ZUFPRENUX3p5MVRjRVVTUzNjVnVpVHFad3VxR0xOcm15QnFaLVNnMERzTWMyV0hhSVZMR3ZjSnVnckhLUWI1ZElyUF9ZdGVIOXF2X09PLXNaN1RsMVBZVWpN",
       "title": "A new era on the mountain | Angel Fire Guide - Winter - The Taos News",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXN3bU1NZi1XNS1Eb1I5aFVEWTRfN3YxcjlCSklKbDV6WWM1aXZqYUJLWTZNdVVibXB5WUt4d1E0a2p1QUI0d0lWQkdKWE5KYmRMbHYzenZJWkJNTG0tYTBDMTlxMFg4NEJjOGp6ZUFPRENUX3p5MVRjRVVTUzNjVnVpVHFad3VxR0xOcm15QnFaLVNnMERzTWMyV0hhSVZMR3ZjSnVnckhLUWI1ZElyUF9ZdGVIOXF2X09PLXNaN1RsMVBZVWpN?oc=5",
@@ -1188,17 +1199,6 @@
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
-      "id": "CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00",
-      "title": "Loveland RV explosion kills dog, hospitalizes 1 person - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00?oc=5",
-      "summary": "Loveland RV explosion kills dog, hospitalizes 1 person The Coloradoan",
-      "publishedAt": "2026-12-23T22:54:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -1356,11 +1356,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiV0FVX3lxTFA4SURSemRmRFZFTGp6VU9Fb1BFcS10N0JtR1FBWk1pUGFYblNUZWFMS3g2ME51aTNWcjl1VXdteWlaQzRPYmRiMnN5bVR5QTRlbGFJTFhGMA",
-      "title": "Counting Beans - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4SURSemRmRFZFTGp6VU9Fb1BFcS10N0JtR1FBWk1pUGFYblNUZWFMS3g2ME51aTNWcjl1VXdteWlaQzRPYmRiMnN5bVR5QTRlbGFJTFhGMA?oc=5",
-      "summary": "Counting Beans Arena Magazine",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "id": "CBMiX0FVX3lxTE1yR09CSFpzOFJGaDdVbWZ0cmpIOGtXamU3VXRWUXRvSHdwLW9JTlZrOGZXZDNhQXFtOF9vckJlRXJZR1hYdTEyT0JnT1JGVHF6TENWcTN4eFZ6SVdQSEZJ",
+      "title": "Software & Sovereignty - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yR09CSFpzOFJGaDdVbWZ0cmpIOGtXamU3VXRWUXRvSHdwLW9JTlZrOGZXZDNhQXFtOF9vckJlRXJZR1hYdTEyT0JnT1JGVHF6TENWcTN4eFZ6SVdQSEZJ?oc=5",
+      "summary": "Software & Sovereignty Arena Magazine",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -1455,23 +1455,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51053113",
-      "title": "Hy4.1 Flash",
-      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 42 # Comments: 5",
-      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "id": "https://news.ycombinator.com/item?id=51054657",
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
+      "publishedAt": "2026-12-25T22:34:07.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352291",
-      "title": "Brazil’s 1,900-ton submarine takes country closer to nuclear-powered fleet",
-      "link": "https://interestingengineering.com/military/brazil-almirante-karam-submarine-first-underwater-trial",
-      "summary": "Brazil has reportedly successfully tested its newest attack submarine, the Almirante Karam, underwater under its...",
-      "publishedAt": "2026-12-25T18:02:28.000Z",
-      "imageUrl": "https://www.youtube.com/embed/3lYtbJNySs4",
+      "id": "https://interestingengineering.com/?p=352595",
+      "title": "Hubble discovers star pulling gas from nearby planet at up to 250 miles per second",
+      "link": "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas",
+      "summary": "Astronomers using NASA’s Hubble Space Telescope have observed a young star siphoning away the atmosphere...",
+      "publishedAt": "2026-12-25T19:18:20.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Artists-concept-image-of-star-siphoning-off-a-planets-atmosphere_68cca1.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -1521,6 +1521,17 @@
       "category": "science"
     },
     {
+      "id": "CBMi3AFBVV95cUxOdGNkemQ3ZzJMSjdYNXU5UUNkVVV2ZkFUTU0ySmFBRDBfWTBXMmhFNmVNSmFsbkFObm1QYmdiYU8wQ2NJZVVMYWVIa3l3c1pqMElUa1UxQzVkd0RKNVdXSFBWdXFRREF1aktzc0N2a2lPRHFoRVJOWFdNYnN4TXdlLXZNV0xVbGxBMHUxZHgxbGtHc1pKOVdScExmRjJVZGp2dkJkVEJWdWd3TFpaUUh5aFZETXN6ZzVWRnRGMG9HeEZKbzdkUzItS19CSjVOcUFnRFlLX3ROc3FpYTVC",
+      "title": "‘The Light She Carried’ musical production at Unity Spiritual Center and other Boulder events for Thursday - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGNkemQ3ZzJMSjdYNXU5UUNkVVV2ZkFUTU0ySmFBRDBfWTBXMmhFNmVNSmFsbkFObm1QYmdiYU8wQ2NJZVVMYWVIa3l3c1pqMElUa1UxQzVkd0RKNVdXSFBWdXFRREF1aktzc0N2a2lPRHFoRVJOWFdNYnN4TXdlLXZNV0xVbGxBMHUxZHgxbGtHc1pKOVdScExmRjJVZGp2dkJkVEJWdWd3TFpaUUh5aFZETXN6ZzVWRnRGMG9HeEZKbzdkUzItS19CSjVOcUFnRFlLX3ROc3FpYTVC?oc=5",
+      "summary": "‘The Light She Carried’ musical production at Unity Spiritual Center and other Boulder events for Thursday Daily Camera",
+      "publishedAt": "2026-12-24T14:35:28.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://www.dwell.com/article/the-great-health-trackerification-of-our-homes-is-upon-us-2026-longevity-residences-wellness-products-7b64ab84-89d17699",
       "title": "The Great Health-Trackerification of Our Homes Is Here",
       "link": "https://www.dwell.com/article/the-great-health-trackerification-of-our-homes-is-upon-us-2026-longevity-residences-wellness-products-7b64ab84-89d17699",
@@ -1530,17 +1541,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMifkFVX3lxTE1GWUl4VkV4QWstVkg3NDNGeVFtZFZMYlJpci1GNmw0LUgwa3FMbHZfYXBDZEE2RG4xeURZcWN5aFUwelp0QTJUbGo4UVVDNjE1RnhwVEx2V1hNOURNakhkbU8yTF9ZdGpVU1VhN3YxanhtSjBoc2ZNbm1BRWNrdw",
-      "title": "Expect changes to downtown Boulder parking during Sundance Film Festival - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GWUl4VkV4QWstVkg3NDNGeVFtZFZMYlJpci1GNmw0LUgwa3FMbHZfYXBDZEE2RG4xeURZcWN5aFUwelp0QTJUbGo4UVVDNjE1RnhwVEx2V1hNOURNakhkbU8yTF9ZdGpVU1VhN3YxanhtSjBoc2ZNbm1BRWNrdw?oc=5",
-      "summary": "Expect changes to downtown Boulder parking during Sundance Film Festival Daily Camera",
-      "publishedAt": "2026-12-24T12:39:16.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=188229",
@@ -1565,6 +1565,17 @@
       "category": "local"
     },
     {
+      "id": "CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00",
+      "title": "Loveland RV explosion kills dog, hospitalizes 1 person - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00?oc=5",
+      "summary": "Loveland RV explosion kills dog, hospitalizes 1 person The Coloradoan",
+      "publishedAt": "2026-12-23T22:54:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
       "id": "6b2c491d0e8a17629268832b",
       "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
       "link": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
@@ -1574,17 +1585,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "CBMi6gFBVV95cUxPVUdsdkdfMUdvRWZ3V2lHd2JMY1IwQnFQS01ReTVxZWtGXy1QS0lNYVItTFN3V0stMEdQX2NBN1A4cXRsWWZteHRwRVBzckt3X3F4MWtrbFJYNzJ5TDdWTC0wYmxmMm9YQlIzU0RCeEFDU29zdEUxMFJCamRZWGkzNkd0bXMtRk1fZEthWEhaalZJanc1MXBkeWdGVTdKdzd4Y0lKLXhGaGhDTGcydzdhU002a09OV0xKT2F2T0RDMlBHMkg1MzZ0bDkzSGJqUjNQSkN6UkRvYWhJVS10cHV6dkRuN1ZqUjk4Umc",
-      "title": "Larimer County Sheriff's Office shares video of armed robbery suspect - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVUdsdkdfMUdvRWZ3V2lHd2JMY1IwQnFQS01ReTVxZWtGXy1QS0lNYVItTFN3V0stMEdQX2NBN1A4cXRsWWZteHRwRVBzckt3X3F4MWtrbFJYNzJ5TDdWTC0wYmxmMm9YQlIzU0RCeEFDU29zdEUxMFJCamRZWGkzNkd0bXMtRk1fZEthWEhaalZJanc1MXBkeWdGVTdKdzd4Y0lKLXhGaGhDTGcydzdhU002a09OV0xKT2F2T0RDMlBHMkg1MzZ0bDkzSGJqUjNQSkN6UkRvYWhJVS10cHV6dkRuN1ZqUjk4Umc?oc=5",
-      "summary": "Larimer County Sheriff's Office shares video of armed robbery suspect The Coloradoan",
-      "publishedAt": "2026-12-23T19:14:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
     },
     {
       "id": "https://www.surfacemag.com/?p=216791",
@@ -1730,11 +1730,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiX0FVX3lxTE1yR09CSFpzOFJGaDdVbWZ0cmpIOGtXamU3VXRWUXRvSHdwLW9JTlZrOGZXZDNhQXFtOF9vckJlRXJZR1hYdTEyT0JnT1JGVHF6TENWcTN4eFZ6SVdQSEZJ",
-      "title": "Software & Sovereignty - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yR09CSFpzOFJGaDdVbWZ0cmpIOGtXamU3VXRWUXRvSHdwLW9JTlZrOGZXZDNhQXFtOF9vckJlRXJZR1hYdTEyT0JnT1JGVHF6TENWcTN4eFZ6SVdQSEZJ?oc=5",
-      "summary": "Software & Sovereignty Arena Magazine",
-      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "id": "CBMiXEFVX3lxTE5IdXItVzh2MGZrMGtTQWZPTWY1a3BoWXZyQmQ2YXM3Ym1odjdxc1FJVkc2TmlsMkRpMmtha1Myb3gtbnZlSFUwRks1bU1nOUtjaEFjQnRidmVfemVi",
+      "title": "Borrowing Strength - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdXItVzh2MGZrMGtTQWZPTWY1a3BoWXZyQmQ2YXM3Ym1odjdxc1FJVkc2TmlsMkRpMmtha1Myb3gtbnZlSFUwRks1bU1nOUtjaEFjQnRidmVfemVi?oc=5",
+      "summary": "Borrowing Strength Arena Magazine",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -1807,11 +1807,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMid0FVX3lxTE1Wa01nTXZfaEI5UFVHZnBqSV9BcWdQOWlpQ1VEblVidk5GdFk3NDZaSk1pYkdneFE2WXpVTmI4Y0RsRC1PT2duZUhRTVFzNzRURFNxMUZGT29yOGt4Zm5FRzhIVzdSWE1iTzZfNGV6VzRhSUhhSm5F",
-      "title": "Can you be happy and messy at the same time? - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Wa01nTXZfaEI5UFVHZnBqSV9BcWdQOWlpQ1VEblVidk5GdFk3NDZaSk1pYkdneFE2WXpVTmI4Y0RsRC1PT2duZUhRTVFzNzRURFNxMUZGT29yOGt4Zm5FRzhIVzdSWE1iTzZfNGV6VzRhSUhhSm5F?oc=5",
-      "summary": "Can you be happy and messy at the same time? Headspace",
-      "publishedAt": "2021-06-19T01:23:22.000Z",
+      "id": "CBMid0FVX3lxTE51elpYMWNXdExsMTJVNUQxNUVSUzVqMmR1cFlkT2Z1a0VMOGhNQzZWaW94eU9ZakNJTFczZ29HclBYckpJV3dfekVSVWwtQmtNSGJFN2Z2YUNrcG5SWlc0b2ttZmcyX1dMX0kwc3htRjAwaE5ja0xR",
+      "title": "A bald man's guide to bad hair days - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51elpYMWNXdExsMTJVNUQxNUVSUzVqMmR1cFlkT2Z1a0VMOGhNQzZWaW94eU9ZakNJTFczZ29HclBYckpJV3dfekVSVWwtQmtNSGJFN2Z2YUNrcG5SWlc0b2ttZmcyX1dMX0kwc3htRjAwaE5ja0xR?oc=5",
+      "summary": "A bald man's guide to bad hair days Headspace",
+      "publishedAt": "2021-06-18T12:58:52.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -1840,23 +1840,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052794",
-      "title": "Jev 1.16",
-      "link": "https://typesafe.ai/blog/jev-1-16",
-      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 87 # Comments: 47",
-      "publishedAt": "2026-12-25T19:15:02.000Z",
+      "id": "https://news.ycombinator.com/item?id=51053701",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "link": "https://heartofthelake.art/",
+      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
+      "publishedAt": "2026-12-25T20:44:57.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352557",
-      "title": "China’s 1,000-hour pilot uses water to make nylon ingredient while producing pure hydrogen",
-      "link": "https://interestingengineering.com/energy/chinas-pilot-yields-green-adipic-acid",
-      "summary": "Chinese researchers have developed a new manufacturing process for adipic acid that could significantly reduce...",
-      "publishedAt": "2026-12-25T17:48:48.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-stock-image-of-nylon-fibers-stocked-in-a-factory.jpg",
+      "id": "https://interestingengineering.com/?p=352480",
+      "title": "Rare earths hiding in aluminum waste could meet over 30% of US oxide import needs",
+      "link": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
+      "summary": "Researchers at the Pacific Northwest National Laboratory (PNNL) have figured out how to recover over...",
+      "publishedAt": "2026-12-25T19:08:02.000Z",
+      "imageUrl": "https://www.youtube.com/embed/nuSm8_uQvZo",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -1906,11 +1906,11 @@
       "category": "local"
     },
     {
-      "id": "CBMisgFBVV95cUxQNmExNHlEeXN1SFBZaEo0bWZMVnZ0LTAtQmQ4Y2hTWFJyclhCRF83eEExWmNlazBxb0UtRVhoQlFuNEJjVE5uUUl2RTJRQTA2MEFhVWpfOHlkOXY1R1o2cWpDYzR1cTVUbzc5cXRqVGl6RWNHMzktWkdDQ1FFQ1BqYjg1T3lteWo4RUZHcjZKUHgwVjd6VlJ6Z1Z3VXFfMWJ1bWJ1Skk3QVEzdWQxS3AzUTN3",
-      "title": "Not every wish needs to come true — the joy of anticipation (Wicked Gravity) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmExNHlEeXN1SFBZaEo0bWZMVnZ0LTAtQmQ4Y2hTWFJyclhCRF83eEExWmNlazBxb0UtRVhoQlFuNEJjVE5uUUl2RTJRQTA2MEFhVWpfOHlkOXY1R1o2cWpDYzR1cTVUbzc5cXRqVGl6RWNHMzktWkdDQ1FFQ1BqYjg1T3lteWo4RUZHcjZKUHgwVjd6VlJ6Z1Z3VXFfMWJ1bWJ1Skk3QVEzdWQxS3AzUTN3?oc=5",
-      "summary": "Not every wish needs to come true — the joy of anticipation (Wicked Gravity) Daily Camera",
-      "publishedAt": "2026-12-24T11:44:50.000Z",
+      "id": "CBMivgFBVV95cUxQMlpBNzhTT0ZHLXBVZm9qQWlSek9NcUY0UXpmYS15VHY4enFvdkx4bndzUFRuei1LWDItNzQtRFN0NlUzVkZSNGVyX2hGVmVvVWhfbk1POTRhNnZFSVJ1T253a1c5cHZKNEpRbG5CbjVraTZweVRTc3p1LWNjVU1rSndmS1VTZThkS05jOFpYYUxuejlRaUxKZXEzRlFraUhsaklBTG5XRDJoTXNXRGc4WU5lOXNlS3ZzaEw0V1NB",
+      "title": "Niwot champs, Boulder duo headline CHSAA’s all-state girls cross country selections - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlpBNzhTT0ZHLXBVZm9qQWlSek9NcUY0UXpmYS15VHY4enFvdkx4bndzUFRuei1LWDItNzQtRFN0NlUzVkZSNGVyX2hGVmVvVWhfbk1POTRhNnZFSVJ1T253a1c5cHZKNEpRbG5CbjVraTZweVRTc3p1LWNjVU1rSndmS1VTZThkS05jOFpYYUxuejlRaUxKZXEzRlFraUhsaklBTG5XRDJoTXNXRGc4WU5lOXNlS3ZzaEw0V1NB?oc=5",
+      "summary": "Niwot champs, Boulder duo headline CHSAA’s all-state girls cross country selections Daily Camera",
+      "publishedAt": "2026-12-24T14:02:03.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -2115,11 +2115,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiXEFVX3lxTE5IdXItVzh2MGZrMGtTQWZPTWY1a3BoWXZyQmQ2YXM3Ym1odjdxc1FJVkc2TmlsMkRpMmtha1Myb3gtbnZlSFUwRks1bU1nOUtjaEFjQnRidmVfemVi",
-      "title": "Borrowing Strength - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdXItVzh2MGZrMGtTQWZPTWY1a3BoWXZyQmQ2YXM3Ym1odjdxc1FJVkc2TmlsMkRpMmtha1Myb3gtbnZlSFUwRks1bU1nOUtjaEFjQnRidmVfemVi?oc=5",
-      "summary": "Borrowing Strength Arena Magazine",
-      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "id": "CBMiXkFVX3lxTE1kbUlKTDVYYTU4WGhpcGYwQktqa09LaThpc0s0anZLZmZZcW1OS1huVjVCdEZXQngxYkhsZVo1Vlh6YjVOZlZhT1A3MEc2eExFbHhuV1J2aVZKRU9jcHc",
+      "title": "The Drawing Machine - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kbUlKTDVYYTU4WGhpcGYwQktqa09LaThpc0s0anZLZmZZcW1OS1huVjVCdEZXQngxYkhsZVo1Vlh6YjVOZlZhT1A3MEc2eExFbHhuV1J2aVZKRU9jcHc?oc=5",
+      "summary": "The Drawing Machine Arena Magazine",
+      "publishedAt": "2026-10-01T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -2225,23 +2225,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052555",
-      "title": "Why does England have green belts?",
-      "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "summary": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 6 # Comments: 0",
-      "publishedAt": "2026-12-25T18:49:05.000Z",
+      "id": "https://news.ycombinator.com/item?id=51053511",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=340534",
-      "title": "5 lost cities of the world whose engineering was centuries ahead of its time",
-      "link": "https://interestingengineering.com/culture/5-lost-cities-of-the-world",
-      "summary": "Across centuries, thriving metropolises have vanished beneath volcanic ash, dense rainforests, desert sand, and river...",
-      "publishedAt": "2026-12-25T16:27:29.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Ancient-lost-cities.jpg",
+      "id": "https://interestingengineering.com/?p=352291",
+      "title": "Brazil’s 1,900-ton submarine takes country closer to nuclear-powered fleet",
+      "link": "https://interestingengineering.com/military/brazil-almirante-karam-submarine-first-underwater-trial",
+      "summary": "Brazil has reportedly successfully tested its newest attack submarine, the Almirante Karam, underwater under its...",
+      "publishedAt": "2026-12-25T18:02:28.000Z",
+      "imageUrl": "https://www.youtube.com/embed/3lYtbJNySs4",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -2500,11 +2500,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiXkFVX3lxTE1kbUlKTDVYYTU4WGhpcGYwQktqa09LaThpc0s0anZLZmZZcW1OS1huVjVCdEZXQngxYkhsZVo1Vlh6YjVOZlZhT1A3MEc2eExFbHhuV1J2aVZKRU9jcHc",
-      "title": "The Drawing Machine - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kbUlKTDVYYTU4WGhpcGYwQktqa09LaThpc0s0anZLZmZZcW1OS1huVjVCdEZXQngxYkhsZVo1Vlh6YjVOZlZhT1A3MEc2eExFbHhuV1J2aVZKRU9jcHc?oc=5",
-      "summary": "The Drawing Machine Arena Magazine",
-      "publishedAt": "2026-10-01T07:00:00.000Z",
+      "id": "CBMiWkFVX3lxTE9UeTUtOTNMeTJac0Rid0xkUlhidzcyMVRSS2VJV0NhaGRaUlJXOTdyem9DRlBiM0ZsU1VyR0daWm5HSFpXNGFIcTViZjV4T1FIemZXZERESVl1QQ",
+      "title": "Forward Deployed - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UeTUtOTNMeTJac0Rid0xkUlhidzcyMVRSS2VJV0NhaGRaUlJXOTdyem9DRlBiM0ZsU1VyR0daWm5HSFpXNGFIcTViZjV4T1FIemZXZERESVl1QQ?oc=5",
+      "summary": "Forward Deployed Arena Magazine",
+      "publishedAt": "2026-09-18T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -2566,11 +2566,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiakFVX3lxTE15UGVkVzJhY0ZaaVRUX3U4b2JINTlWUUw5Mmd6MlpmUHpnTGQ2MDNnSnRjN2NoU2tkUkI5OVExTHYwc0VzNHBvWnhIczZab3VEU2NjSkJFUC1FQkRxR0FlOW9GYXRtTHlSTFE",
-      "title": "How to manage expectations for your to-do list - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UGVkVzJhY0ZaaVRUX3U4b2JINTlWUUw5Mmd6MlpmUHpnTGQ2MDNnSnRjN2NoU2tkUkI5OVExTHYwc0VzNHBvWnhIczZab3VEU2NjSkJFUC1FQkRxR0FlOW9GYXRtTHlSTFE?oc=5",
-      "summary": "How to manage expectations for your to-do list Headspace",
-      "publishedAt": "2021-06-17T21:37:05.000Z",
+      "id": "CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk",
+      "title": "Can we unlearn jealousy? - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk?oc=5",
+      "summary": "Can we unlearn jealousy? Headspace",
+      "publishedAt": "2021-06-15T22:55:46.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -2599,23 +2599,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052363",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 36 # Comments: 0",
-      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "id": "https://news.ycombinator.com/item?id=51053272",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 89 # Comments: 54",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352242",
-      "title": "NASA plans to move Artemis III rocket four miles ahead of 733,000-gallon fueling test",
-      "link": "https://interestingengineering.com/space/nasa-artemis-rocket-rollout-fueling-test",
-      "summary": "NASA is planning to relocate the Artemis III rocket to a launch pad at Kennedy...",
-      "publishedAt": "2026-12-25T15:34:49.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/nasa-story-2.jpg",
+      "id": "https://interestingengineering.com/?p=352557",
+      "title": "China’s 1,000-hour pilot uses water to make nylon ingredient while producing pure hydrogen",
+      "link": "https://interestingengineering.com/energy/chinas-pilot-yields-green-adipic-acid",
+      "summary": "Chinese researchers have developed a new manufacturing process for adipic acid that could significantly reduce...",
+      "publishedAt": "2026-12-25T17:48:48.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-stock-image-of-nylon-fibers-stocked-in-a-factory.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -2654,11 +2654,11 @@
       "category": "local"
     },
     {
-      "id": "CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw",
-      "title": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw?oc=5",
-      "summary": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder Daily Camera",
-      "publishedAt": "2026-12-24T00:59:21.000Z",
+      "id": "CBMi4AFBVV95cUxOaWxSZUkxc3oyTEN2SDRwYnlyeGFKcktzLXZTQlZJdTVOeVRqbGFKTGhsbXA1dzlzUVB5ODBieFppeHNCT3BJNnd2d0c3MmY5TW14RjNJY3BOaEdiRjVHWWljZldKTkxMMVlMbUFybDBfVl9DWTJUZGkyNGp0NmVadVhwTWFrMjhFUmVVSzd4cHVaTmxPTmhfMmMyLXYwaFk3NjZNSWg3Z0xrQm5kWC04Zl9UR0dTeGRnUzh6dGdtcHNlVjFRalluY1IzMHJKNTVBWHZfbzhQVkpjdTN0NUhfbA",
+      "title": "Finding his own way. Niwot’s Jude Ritzenhein is the Daily Camera boys cross country runner of the year - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaWxSZUkxc3oyTEN2SDRwYnlyeGFKcktzLXZTQlZJdTVOeVRqbGFKTGhsbXA1dzlzUVB5ODBieFppeHNCT3BJNnd2d0c3MmY5TW14RjNJY3BOaEdiRjVHWWljZldKTkxMMVlMbUFybDBfVl9DWTJUZGkyNGp0NmVadVhwTWFrMjhFUmVVSzd4cHVaTmxPTmhfMmMyLXYwaFk3NjZNSWg3Z0xrQm5kWC04Zl9UR0dTeGRnUzh6dGdtcHNlVjFRalluY1IzMHJKNTVBWHZfbzhQVkpjdTN0NUhfbA?oc=5",
+      "summary": "Finding his own way. Niwot’s Jude Ritzenhein is the Daily Camera boys cross country runner of the year Daily Camera",
+      "publishedAt": "2026-12-24T02:02:02.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -2874,11 +2874,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMia0FVX3lxTFBjTkFCamtOcXE4bXBmc2VxS3JUclFTQ2JqZmxWLTdWU2k4Y2VtZW1ac0h0aWF6Q0N3SE95S2JyVXNxQlNWTG5lLU96LThONDhlSUp4UGEtaXN0bTRaM2tlSUI5Y3ZyNWdfV2Vv",
-      "title": "The Trial of the Billionaires - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjTkFCamtOcXE4bXBmc2VxS3JUclFTQ2JqZmxWLTdWU2k4Y2VtZW1ac0h0aWF6Q0N3SE95S2JyVXNxQlNWTG5lLU96LThONDhlSUp4UGEtaXN0bTRaM2tlSUI5Y3ZyNWdfV2Vv?oc=5",
-      "summary": "The Trial of the Billionaires Arena Magazine",
-      "publishedAt": "2026-09-22T07:00:00.000Z",
+      "id": "CBMiW0FVX3lxTE1MRHBtd0dtb1Z6ZEptRmMtNkN3VzFLUHJRZnZDMEJFSnJBa0RCMVJTMG91TTg3ZGlESUQyRHk5dWtqOGw3TDQ4aEZPek1FV3pHR0JaTzBPM1lFdEU",
+      "title": "Designing America - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MRHBtd0dtb1Z6ZEptRmMtNkN3VzFLUHJRZnZDMEJFSnJBa0RCMVJTMG91TTg3ZGlESUQyRHk5dWtqOGw3TDQ4aEZPek1FV3pHR0JaTzBPM1lFdEU?oc=5",
+      "summary": "Designing America Arena Magazine",
+      "publishedAt": "2026-09-08T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -2940,11 +2940,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk",
-      "title": "Can we unlearn jealousy? - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MmRaSDRQMEFQQUVWZVlMLXBYNlFFVUgxM0lOQ252eW1pbldWY1JnM0RncGVPYnB2Y1oxNTV0YjRUVk9PbFJGeG9KMVVBTzV1STAtamxSTGt2SUMwVnkxcGU5OXk?oc=5",
-      "summary": "Can we unlearn jealousy? Headspace",
-      "publishedAt": "2021-06-15T22:55:46.000Z",
+      "id": "CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx",
+      "title": "A Day With: Premenstrual Dysphoric Disorder - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx?oc=5",
+      "summary": "A Day With: Premenstrual Dysphoric Disorder Headspace",
+      "publishedAt": "2021-06-14T15:49:13.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -2973,23 +2973,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052301",
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
-      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 64 # Comments: 23",
-      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "id": "https://news.ycombinator.com/item?id=51053188",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 188 # Comments: 117",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352111",
-      "title": "Where are NASA’s Voyager twins after nearly 50 years in space? One light-day explained",
-      "link": "https://interestingengineering.com/space/voyager-twins-after-nearly-50-years",
-      "summary": "On November 18, 2025, Voyager 1 reached an unprecedented milestone for a human-made spacecraft by...",
-      "publishedAt": "2026-12-25T15:21:29.000Z",
-      "imageUrl": "https://www.youtube.com/embed/0Ke0s62W4yY",
+      "id": "https://interestingengineering.com/?p=340534",
+      "title": "5 lost cities of the world whose engineering was centuries ahead of its time",
+      "link": "https://interestingengineering.com/culture/5-lost-cities-of-the-world",
+      "summary": "Across centuries, thriving metropolises have vanished beneath volcanic ash, dense rainforests, desert sand, and river...",
+      "publishedAt": "2026-12-25T16:27:29.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Ancient-lost-cities.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -3028,6 +3028,17 @@
       "category": "local"
     },
     {
+      "id": "CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw",
+      "title": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw?oc=5",
+      "summary": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder Daily Camera",
+      "publishedAt": "2026-12-24T00:59:21.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287880",
       "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
       "link": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880/",
@@ -3037,17 +3048,6 @@
       "sourceId": "nautilus",
       "sourceName": "Nautilus",
       "category": "science"
-    },
-    {
-      "id": "CBMihAFBVV95cUxNNDBsckR6MlBqLW9lWWFLeS1WSDNuRUQ1aXRYUXU4ZWRGdFd6NVR6d1dJVWRXcUV6b0ZZdWdFZUJna3ZTeDBIQnZDQVRVZzBPTnEwYmlOYkpEdVAtMDZRYXFDLWNsUXlKeXNrX1hiTFlfOGRmVEk5WkFacGFNcVh3aklFdVk",
-      "title": "A toddler’s overdose, a mother’s regrets and new questions over DEA letting fentanyl hit the streets - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDBsckR6MlBqLW9lWWFLeS1WSDNuRUQ1aXRYUXU4ZWRGdFd6NVR6d1dJVWRXcUV6b0ZZdWdFZUJna3ZTeDBIQnZDQVRVZzBPTnEwYmlOYkpEdVAtMDZRYXFDLWNsUXlKeXNrX1hiTFlfOGRmVEk5WkFacGFNcVh3aklFdVk?oc=5",
-      "summary": "A toddler’s overdose, a mother’s regrets and new questions over DEA letting fentanyl hit the streets Daily Camera",
-      "publishedAt": "2026-12-23T17:16:31.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.dwell.com/article/how-they-pulled-it-off-healing-aging-in-place-design-187a5766",
@@ -3248,17 +3248,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiWkFVX3lxTE9UeTUtOTNMeTJac0Rid0xkUlhidzcyMVRSS2VJV0NhaGRaUlJXOTdyem9DRlBiM0ZsU1VyR0daWm5HSFpXNGFIcTViZjV4T1FIemZXZERESVl1QQ",
-      "title": "Forward Deployed - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UeTUtOTNMeTJac0Rid0xkUlhidzcyMVRSS2VJV0NhaGRaUlJXOTdyem9DRlBiM0ZsU1VyR0daWm5HSFpXNGFIcTViZjV4T1FIemZXZERESVl1QQ?oc=5",
-      "summary": "Forward Deployed Arena Magazine",
-      "publishedAt": "2026-09-18T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "arena-magazine",
-      "sourceName": "Arena Magazine",
-      "category": "ideas"
-    },
-    {
       "id": "https://www.densediscovery.com/issues/403/",
       "title": "DD403 / In praise of ‘it depends’",
       "link": "https://www.densediscovery.com/issues/403/",
@@ -3268,6 +3257,17 @@
       "sourceId": "dense-discovery",
       "sourceName": "Dense Discovery",
       "category": "design"
+    },
+    {
+      "id": "CBMiZkFVX3lxTFA3U0xCLVNQSDFsMHMwUkV1VTg1U1d1RXhxd3NxbW5WU3FzTi1EZWhYNG5jX0pCSkRMNE0yeUt5T01MaDUxYmJPTDdjOHMtM2N5VjRMY0tocFFjSHRzRkRDVkx4c3FiUQ",
+      "title": "The Miracle Under the Sea - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3U0xCLVNQSDFsMHMwUkV1VTg1U1d1RXhxd3NxbW5WU3FzTi1EZWhYNG5jX0pCSkRMNE0yeUt5T01MaDUxYmJPTDdjOHMtM2N5VjRMY0tocFFjSHRzRkRDVkx4c3FiUQ?oc=5",
+      "summary": "The Miracle Under the Sea Arena Magazine",
+      "publishedAt": "2026-07-28T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "arena-magazine",
+      "sourceName": "Arena Magazine",
+      "category": "ideas"
     },
     {
       "id": "CBMifkFVX3lxTE5RUWo3Y0tRVk5WYklsVXhQRW9TdHZQZ18wMmFpTkRCY2Q4Z0pBOEZjNHZHZGtKOUwyanRNTWZVQWNFWUQta19uMi1pZFFMT0dneEtYYmo2dGQtTTBOS1JTT19RVnpYT29OeDhCekdEellEMnJiZkpvQU1RSTdBZw",
@@ -3314,11 +3314,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx",
-      "title": "A Day With: Premenstrual Dysphoric Disorder - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKeTExS2tZTE9MNXBkWGtmSmJ3R19XOEt4UDJraUNYY2gyMHJDeVhvY09MdS1ZeUZ6UVFtQTBlU2E0TVMxR1FCM285alZ6WTBSWllERFJjeHdaREhuZWdOcWtnY1QybTFkaVBqQThfb0REdVkx?oc=5",
-      "summary": "A Day With: Premenstrual Dysphoric Disorder Headspace",
-      "publishedAt": "2021-06-14T15:49:13.000Z",
+      "id": "CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE",
+      "title": "How to hate the treadmill less - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE?oc=5",
+      "summary": "How to hate the treadmill less Headspace",
+      "publishedAt": "2021-06-14T15:49:00.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -3347,23 +3347,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052117",
-      "title": "LiveWhere: What is it like to live there?",
-      "link": "https://livewhere.ilias.in/",
-      "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 15 # Comments: 8",
-      "publishedAt": "2026-12-25T18:06:58.000Z",
+      "id": "https://news.ycombinator.com/item?id=51053147",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary work…",
+      "publishedAt": "2026-12-25T19:53:20.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=352472",
-      "title": "Manufacturing tweak improves thermoelectric performance, reaching 6.1% efficiency",
-      "link": "https://interestingengineering.com/energy/manufacturing-tweak-improves-thermoelectric-performance",
-      "summary": "Researchers in Japan have developed a new method that improves the efficiency of thermoelectric materials,...",
-      "publishedAt": "2026-12-25T14:59:18.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-Tellurium-metalloid-chunk.jpg",
+      "id": "https://interestingengineering.com/?p=352242",
+      "title": "NASA plans to move Artemis III rocket four miles ahead of 733,000-gallon fueling test",
+      "link": "https://interestingengineering.com/space/nasa-artemis-rocket-rollout-fueling-test",
+      "summary": "NASA is planning to relocate the Artemis III rocket to a launch pad at Kennedy...",
+      "publishedAt": "2026-12-25T15:34:49.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/nasa-story-2.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -3402,6 +3402,17 @@
       "category": "local"
     },
     {
+      "id": "CBMihAFBVV95cUxNNDBsckR6MlBqLW9lWWFLeS1WSDNuRUQ1aXRYUXU4ZWRGdFd6NVR6d1dJVWRXcUV6b0ZZdWdFZUJna3ZTeDBIQnZDQVRVZzBPTnEwYmlOYkpEdVAtMDZRYXFDLWNsUXlKeXNrX1hiTFlfOGRmVEk5WkFacGFNcVh3aklFdVk",
+      "title": "A toddler’s overdose, a mother’s regrets and new questions over DEA letting fentanyl hit the streets - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDBsckR6MlBqLW9lWWFLeS1WSDNuRUQ1aXRYUXU4ZWRGdFd6NVR6d1dJVWRXcUV6b0ZZdWdFZUJna3ZTeDBIQnZDQVRVZzBPTnEwYmlOYkpEdVAtMDZRYXFDLWNsUXlKeXNrX1hiTFlfOGRmVEk5WkFacGFNcVh3aklFdVk?oc=5",
+      "summary": "A toddler’s overdose, a mother’s regrets and new questions over DEA letting fentanyl hit the streets Daily Camera",
+      "publishedAt": "2026-12-23T17:16:31.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287864",
       "title": "El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms",
       "link": "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864/",
@@ -3411,17 +3422,6 @@
       "sourceId": "nautilus",
       "sourceName": "Nautilus",
       "category": "science"
-    },
-    {
-      "id": "CBMie0FVX3lxTE9sSUg1SEViRWc5bWNLSHVEanptcWoyTDNBUzNyN3g4NHJtZExlNDJHaFJZS1Q0czVoUFE3a1NkeC01QW1BQV9GWGlaOVVid01ySFIweENLRjNDLThGRTR1Nl9XME9xX3hlQjFyLVpXRzMyWmMwSkx1dExSVQ",
-      "title": "Megan Trussell memorial removed from Boulder Canyon roadside - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sSUg1SEViRWc5bWNLSHVEanptcWoyTDNBUzNyN3g4NHJtZExlNDJHaFJZS1Q0czVoUFE3a1NkeC01QW1BQV9GWGlaOVVid01ySFIweENLRjNDLThGRTR1Nl9XME9xX3hlQjFyLVpXRzMyWmMwSkx1dExSVQ?oc=5",
-      "summary": "Megan Trussell memorial removed from Boulder Canyon roadside Daily Camera",
-      "publishedAt": "2026-12-23T16:22:09.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.dwell.com/article/the-great-led-christmas-light-crash-out-incandescent-lights-instagram-tiktok-074c68a7-22966caa",
@@ -3435,11 +3435,11 @@
       "category": "design"
     },
     {
-      "id": "CBMi0wFBVV95cUxOUVBpVzR1UmRJNUFzY3VWRFRSMHdWUV9Oeks0bUUzcDEwZE4wR3ZrMk9MQWdQQ1Jab2xoZXhPZlNxSFN0aUdMZnFKTGJ1YVpwdE83SlBaVFFvYVJkNE9kT3loXzJiM19MTThFRVVZM2Fiem85U1ZjX2lUWmJRcnN3UWx1VmY4czBrZkxWX3MtYnpJbTZpVW5iMlRyeDd5d1ZCWlVGTXVUNVpnb2piMzFkWTdBbVpLS05SVHNwNHYyV2RScFRHRGtPWFVRYjRCZm0yM1ZF",
-      "title": "Taos mother, death doula, donates kidney to save son - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVBpVzR1UmRJNUFzY3VWRFRSMHdWUV9Oeks0bUUzcDEwZE4wR3ZrMk9MQWdQQ1Jab2xoZXhPZlNxSFN0aUdMZnFKTGJ1YVpwdE83SlBaVFFvYVJkNE9kT3loXzJiM19MTThFRVVZM2Fiem85U1ZjX2lUWmJRcnN3UWx1VmY4czBrZkxWX3MtYnpJbTZpVW5iMlRyeDd5d1ZCWlVGTXVUNVpnb2piMzFkWTdBbVpLS05SVHNwNHYyV2RScFRHRGtPWFVRYjRCZm0yM1ZF?oc=5",
-      "summary": "Taos mother, death doula, donates kidney to save son The Taos News",
-      "publishedAt": "2026-12-23T11:32:59.000Z",
+      "id": "CBMixgFBVV95cUxQZGJybGFhdFJLUjQ5OFRieWJjQzZ1eHNNZ3NWMC1Gc19ocHpTMGd1NUNoMkdWMjN3R0FtRkc0R1p3UTFQSGotTmN6ZmthQVZ0Ung4SS0xZW1aZU5PeUhvRGtTMzZzREpXVkEwN3RUZHg4b0dyNE5NYS1oQlhFZ3JPLXJmVzBQejlYZEZRT2JNX3pXb0FjN2lPTzhmUGZYZy16T1pDeVd4NDFtNmNOLVlHRFhmUTdCUE5pVzYweTFqX3B2eTktb3c",
+      "title": "Eagle Nest Polar Plunge set for New Years Day - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGJybGFhdFJLUjQ5OFRieWJjQzZ1eHNNZ3NWMC1Gc19ocHpTMGd1NUNoMkdWMjN3R0FtRkc0R1p3UTFQSGotTmN6ZmthQVZ0Ung4SS0xZW1aZU5PeUhvRGtTMzZzREpXVkEwN3RUZHg4b0dyNE5NYS1oQlhFZ3JPLXJmVzBQejlYZEZRT2JNX3pXb0FjN2lPTzhmUGZYZy16T1pDeVd4NDFtNmNOLVlHRFhmUTdCUE5pVzYweTFqX3B2eTktb3c?oc=5",
+      "summary": "Eagle Nest Polar Plunge set for New Years Day The Taos News",
+      "publishedAt": "2026-12-23T11:46:52.000Z",
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
@@ -3622,17 +3622,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMiW0FVX3lxTE1MRHBtd0dtb1Z6ZEptRmMtNkN3VzFLUHJRZnZDMEJFSnJBa0RCMVJTMG91TTg3ZGlESUQyRHk5dWtqOGw3TDQ4aEZPek1FV3pHR0JaTzBPM1lFdEU",
-      "title": "Designing America - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MRHBtd0dtb1Z6ZEptRmMtNkN3VzFLUHJRZnZDMEJFSnJBa0RCMVJTMG91TTg3ZGlESUQyRHk5dWtqOGw3TDQ4aEZPek1FV3pHR0JaTzBPM1lFdEU?oc=5",
-      "summary": "Designing America Arena Magazine",
-      "publishedAt": "2026-09-08T07:00:00.000Z",
-      "imageUrl": null,
-      "sourceId": "arena-magazine",
-      "sourceName": "Arena Magazine",
-      "category": "ideas"
-    },
-    {
       "id": "https://www.densediscovery.com/issues/402/",
       "title": "DD402 / Agency, not abstinence",
       "link": "https://www.densediscovery.com/issues/402/",
@@ -3642,6 +3631,17 @@
       "sourceId": "dense-discovery",
       "sourceName": "Dense Discovery",
       "category": "design"
+    },
+    {
+      "id": "CBMiZEFVX3lxTE1EeTAzZEhERGxDUGJwaUxnaHN4YzIyZnJib3h3WHRPekRXYTZ2dnpDYjR3Rm5UU1RwRUhHeWxQdDZTX3loR0NDU0VYMGx0eTBjNHBPR2NBYmNVVm5ybVFCSzBrcHE",
+      "title": "Trae Stephens on Rebuilding the American Arsenal - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeTAzZEhERGxDUGJwaUxnaHN4YzIyZnJib3h3WHRPekRXYTZ2dnpDYjR3Rm5UU1RwRUhHeWxQdDZTX3loR0NDU0VYMGx0eTBjNHBPR2NBYmNVVm5ybVFCSzBrcHE?oc=5",
+      "summary": "Trae Stephens on Rebuilding the American Arsenal Arena Magazine",
+      "publishedAt": "2026-07-11T07:00:00.000Z",
+      "imageUrl": null,
+      "sourceId": "arena-magazine",
+      "sourceName": "Arena Magazine",
+      "category": "ideas"
     },
     {
       "id": "CBMibkFVX3lxTE1Bam9KNU1ab1J1TTZLY19XY2lxT3d5SWhJeFB2TWp5OVNKMmloWk9VWVV4b3dUSFZNT3lEZl85Z3RQT2p2SHpUelJLZERDMHBmS0NQVVFLQldOWFhCaWRzSG13NFBObUZEbTlCUmpR",
@@ -3688,11 +3688,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE",
-      "title": "How to hate the treadmill less - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HWTQ0NjNfeW5oRXZGbU00VWt3dUVzVkZMMGNSMk10T204UHBoZnRESFcxUWkyZ3BhSWp0OHNuY1BkNTk4ZFY1eklPWGNLSlZrSU5vLXB2c0hrZlVmaV92UGNsQmo3Um1YMU1mRGxUY19mNlE?oc=5",
-      "summary": "How to hate the treadmill less Headspace",
-      "publishedAt": "2021-06-14T15:49:00.000Z",
+      "id": "CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ",
+      "title": "Meditation: Sticking With It - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ?oc=5",
+      "summary": "Meditation: Sticking With It Headspace",
+      "publishedAt": "2021-06-14T15:48:17.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -3721,23 +3721,23 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052051",
-      "title": "Freenet 1.0",
-      "link": "https://freenet.org/about/news/freenet-1-0/",
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 351 # Comments: 111",
-      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "id": "https://news.ycombinator.com/item?id=51053113",
+      "title": "Hy4.1 Flash",
+      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 105 # Comments: 15",
+      "publishedAt": "2026-12-25T19:50:33.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=349634",
-      "title": "New brain map shows the direction signals travel, from sensory regions to higher thinking",
-      "link": "https://interestingengineering.com/science/directed-connectome-shows-brain-information-flow",
-      "summary": "Brain-imaging maps of neural wiring show which regions are linked, but they reveal little about...",
-      "publishedAt": "2026-12-25T14:20:00.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/illustration-neurons.jpg",
+      "id": "https://interestingengineering.com/?p=352111",
+      "title": "Where are NASA’s Voyager twins after nearly 50 years in space? One light-day explained",
+      "link": "https://interestingengineering.com/space/voyager-twins-after-nearly-50-years",
+      "summary": "On November 18, 2025, Voyager 1 reached an unprecedented milestone for a human-made spacecraft by...",
+      "publishedAt": "2026-12-25T15:21:29.000Z",
+      "imageUrl": "https://www.youtube.com/embed/0Ke0s62W4yY",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
@@ -3776,6 +3776,17 @@
       "category": "local"
     },
     {
+      "id": "CBMie0FVX3lxTE9sSUg1SEViRWc5bWNLSHVEanptcWoyTDNBUzNyN3g4NHJtZExlNDJHaFJZS1Q0czVoUFE3a1NkeC01QW1BQV9GWGlaOVVid01ySFIweENLRjNDLThGRTR1Nl9XME9xX3hlQjFyLVpXRzMyWmMwSkx1dExSVQ",
+      "title": "Megan Trussell memorial removed from Boulder Canyon roadside - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sSUg1SEViRWc5bWNLSHVEanptcWoyTDNBUzNyN3g4NHJtZExlNDJHaFJZS1Q0czVoUFE3a1NkeC01QW1BQV9GWGlaOVVid01ySFIweENLRjNDLThGRTR1Nl9XME9xX3hlQjFyLVpXRzMyWmMwSkx1dExSVQ?oc=5",
+      "summary": "Megan Trussell memorial removed from Boulder Canyon roadside Daily Camera",
+      "publishedAt": "2026-12-23T16:22:09.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://nautil.us/?p=1287837",
       "title": "The Ancient Genetics of the Real-Life ‘Dune’ Sandworms",
       "link": "https://nautil.us/the-ancient-genetics-of-the-real-life-dune-sandworms-1287837/",
@@ -3795,17 +3806,6 @@
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
-      "category": "local"
-    },
-    {
-      "id": "CBMijgFBVV95cUxNRGRVejd5MU5ianBPbG5KZWNjWmdVQ2RHakxvT2hNbzZIOXhDdEpyQTRTdHpac01abFFoVUxSMXg5cDh4RGRDOE1ESWx2enVkbGtOZkUxcU9MZkVZTGpWRWdoSzk4c3ROdFNTVmtXNDl1UllENkhuTF80bDE2d24zbFByZm9FcTlHb1JPTXFB",
-      "title": "CU Buffs men’s basketball rains threes to roll past North Dakota - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGRVejd5MU5ianBPbG5KZWNjWmdVQ2RHakxvT2hNbzZIOXhDdEpyQTRTdHpac01abFFoVUxSMXg5cDh4RGRDOE1ESWx2enVkbGtOZkUxcU9MZkVZTGpWRWdoSzk4c3ROdFNTVmtXNDl1UllENkhuTF80bDE2d24zbFByZm9FcTlHb1JPTXFB?oc=5",
-      "summary": "CU Buffs men’s basketball rains threes to roll past North Dakota Daily Camera",
-      "publishedAt": "2026-12-23T02:29:08.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -4007,11 +4007,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiZEFVX3lxTE1EeTAzZEhERGxDUGJwaUxnaHN4YzIyZnJib3h3WHRPekRXYTZ2dnpDYjR3Rm5UU1RwRUhHeWxQdDZTX3loR0NDU0VYMGx0eTBjNHBPR2NBYmNVVm5ybVFCSzBrcHE",
-      "title": "Trae Stephens on Rebuilding the American Arsenal - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeTAzZEhERGxDUGJwaUxnaHN4YzIyZnJib3h3WHRPekRXYTZ2dnpDYjR3Rm5UU1RwRUhHeWxQdDZTX3loR0NDU0VYMGx0eTBjNHBPR2NBYmNVVm5ybVFCSzBrcHE?oc=5",
-      "summary": "Trae Stephens on Rebuilding the American Arsenal Arena Magazine",
-      "publishedAt": "2026-07-11T07:00:00.000Z",
+      "id": "CBMiWkFVX3lxTE5CQUp6VzRMd09pLWJIUE5aemZwTklDUWFSdFdLajBtb21pZ0lkVlNDWFpTOVhQeHdyVkxocWNHaEFOUE5kLTg0d1YtZ0tCUDdlYV8wZFYyZDEwUQ",
+      "title": "A Private Matter - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQUp6VzRMd09pLWJIUE5aemZwTklDUWFSdFdLajBtb21pZ0lkVlNDWFpTOVhQeHdyVkxocWNHaEFOUE5kLTg0d1YtZ0tCUDdlYV8wZFYyZDEwUQ?oc=5",
+      "summary": "A Private Matter Arena Magazine",
+      "publishedAt": "2026-06-23T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -4062,11 +4062,11 @@
       "category": "ideas"
     },
     {
-      "id": "CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ",
-      "title": "Meditation: Sticking With It - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a19Hb0pyYThySUZzNVFjQVNpRC10TGZxOC1XclNrcUpNUy1YMHdPelFMQzFUNm4yVDd4b0dZQ1hnLTRrdlN3R0JZYUtUMkJ3RTRMNW9kM3lfZGZxbzZtdWFCNUc2Q2R4V0VMdmNWTQ?oc=5",
-      "summary": "Meditation: Sticking With It Headspace",
-      "publishedAt": "2021-06-14T15:48:17.000Z",
+      "id": "CBMibEFVX3lxTFB0SlBDMnJmZnpueHM0T0lPWFdBaUdmZjVDYndlekJBelJCVWZidUprbi14LThzTFNiYUx3cWU5TWlWTlpDQWFlMWdxNTU4SEE3TkpSNjczN21fbXdmb1g3ZEVpalVFajRxSFRfUg",
+      "title": "Mastering the art of mindful cooking - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0SlBDMnJmZnpueHM0T0lPWFdBaUdmZjVDYndlekJBelJCVWZidUprbi14LThzTFNiYUx3cWU5TWlWTlpDQWFlMWdxNTU4SEE3TkpSNjczN21fbXdmb1g3ZEVpalVFajRxSFRfUg?oc=5",
+      "summary": "Mastering the art of mindful cooking Headspace",
+      "publishedAt": "2021-06-14T15:47:34.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
@@ -4095,11 +4095,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51052017",
-      "title": "What makes a quantum programming language?",
-      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 24 # Comments: 6",
-      "publishedAt": "2026-12-25T17:59:16.000Z",
+      "id": "https://news.ycombinator.com/item?id=51052794",
+      "title": "Jev 1.16",
+      "link": "https://typesafe.ai/blog/jev-1-16",
+      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 145 # Comments: 79",
+      "publishedAt": "2026-12-25T19:15:02.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4249,11 +4249,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiVEFVX3lxTE55NzVxSkt3SG43RWkxQjF2OUxYa2tsU3FKVW5OSlVJMTBtZllOVDl6U01oWGVvN0M5aWFoSFFfQjFqTU1oekF1WGFFNzhLRWI3d2h2VA",
-      "title": "Cold Passage - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NzVxSkt3SG43RWkxQjF2OUxYa2tsU3FKVW5OSlVJMTBtZllOVDl6U01oWGVvN0M5aWFoSFFfQjFqTU1oekF1WGFFNzhLRWI3d2h2VA?oc=5",
-      "summary": "Cold Passage Arena Magazine",
-      "publishedAt": "2026-07-10T07:00:00.000Z",
+      "id": "CBMiaEFVX3lxTFBIWkRBWl9OZVROSUxtWWcyM2FHR09TYXlDNVlqTVdMZFlway1SbzUxaEtTYjgtMVlfYUo0U1Jhc0RWR20zMDVjQ1JOeklPclVKT0xsaFRyTVBMbXFrMDdWZS03OW85RXkt",
+      "title": "The Man Who Merged Lockheed and Martin - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIWkRBWl9OZVROSUxtWWcyM2FHR09TYXlDNVlqTVdMZFlway1SbzUxaEtTYjgtMVlfYUo0U1Jhc0RWR20zMDVjQ1JOeklPclVKT0xsaFRyTVBMbXFrMDdWZS03OW85RXkt?oc=5",
+      "summary": "The Man Who Merged Lockheed and Martin Arena Magazine",
+      "publishedAt": "2026-06-12T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -4282,22 +4282,22 @@
       "category": "design"
     },
     {
-      "id": "CBMibEFVX3lxTFB0SlBDMnJmZnpueHM0T0lPWFdBaUdmZjVDYndlekJBelJCVWZidUprbi14LThzTFNiYUx3cWU5TWlWTlpDQWFlMWdxNTU4SEE3TkpSNjczN21fbXdmb1g3ZEVpalVFajRxSFRfUg",
-      "title": "Mastering the art of mindful cooking - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0SlBDMnJmZnpueHM0T0lPWFdBaUdmZjVDYndlekJBelJCVWZidUprbi14LThzTFNiYUx3cWU5TWlWTlpDQWFlMWdxNTU4SEE3TkpSNjczN21fbXdmb1g3ZEVpalVFajRxSFRfUg?oc=5",
-      "summary": "Mastering the art of mindful cooking Headspace",
-      "publishedAt": "2021-06-14T15:47:34.000Z",
+      "id": "CBMiZ0FVX3lxTE9JMlhTU1NJeXFmVzA0cHZGX1IzcGJPT3ZUNkNFekZrVHBuM2FpYlFWUkFiakltVlNMYkdLemozWWU5czBsRk05c2FlaXpPeTJJN3FsdzgzelZ0bDdKQ3BueE9HaE5yRkE",
+      "title": "The After Series: Till Death Do Us Part - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMlhTU1NJeXFmVzA0cHZGX1IzcGJPT3ZUNkNFekZrVHBuM2FpYlFWUkFiakltVlNMYkdLemozWWU5czBsRk05c2FlaXpPeTJJN3FsdzgzelZ0bDdKQ3BueE9HaE5yRkE?oc=5",
+      "summary": "The After Series: Till Death Do Us Part Headspace",
+      "publishedAt": "2021-06-14T15:45:45.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51051998",
-      "title": "World's largest telescope dome perform its first half-turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "summary": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 6 # Comments: 0",
-      "publishedAt": "2026-12-25T17:57:49.000Z",
+      "id": "https://news.ycombinator.com/item?id=51052363",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 118 # Comments: 4",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4326,6 +4326,17 @@
       "category": "local"
     },
     {
+      "id": "CBMikAFBVV95cUxObmxQdlhKaHM2cnVYMFdVTUMzbl9RQnJwZkFKV3M0UXZHQWxhcXRCU3R1ZE5XR2IwNXhQVEItZklraHBBakZlT0djd1hLSDFlOGFicDNXYU5vaXNGVjFYWHhtM3Z3aFhVUHJZb0M2ZEZSVnhBZnRLTF90R2Nyb2ZOV1g4YnctNVR0N2dUdm1VZ2c",
+      "title": "Built in a tin barn: How CU Buffs’ Gideon Lampron became an All-American - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmxQdlhKaHM2cnVYMFdVTUMzbl9RQnJwZkFKV3M0UXZHQWxhcXRCU3R1ZE5XR2IwNXhQVEItZklraHBBakZlT0djd1hLSDFlOGFicDNXYU5vaXNGVjFYWHhtM3Z3aFhVUHJZb0M2ZEZSVnhBZnRLTF90R2Nyb2ZOV1g4YnctNVR0N2dUdm1VZ2c?oc=5",
+      "summary": "Built in a tin barn: How CU Buffs’ Gideon Lampron became an All-American Daily Camera",
+      "publishedAt": "2026-12-22T20:37:28.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://www.dwell.com/article/house-jf-aaa-concrete-home-soaring-ceiling-76bf2df2",
       "title": "You’ve Never Seen a Kitchen Ceiling Like the One at This Concrete Home in Brazil",
       "link": "https://www.dwell.com/article/house-jf-aaa-concrete-home-soaring-ceiling-76bf2df2",
@@ -4335,17 +4346,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMiggFBVV95cUxPMXRWZ0RUQ2MzVEdVQ05McFlMcFJLbEhFNnYzNmRpVk1fakhQSkhBX1RCWThXWF9aYkl6T0pmazRtUUo1RWRZV3dSYmlEcmowNk1ORWlzelpNM2ZfWl9yaFYxOXJ2dUVGVVVJTHpzb0xza0dzTFBlazNLOEluNkJXV1BB",
-      "title": "Ready to party? Ring in 2027 across Boulder County at these 20 bashes - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMXRWZ0RUQ2MzVEdVQ05McFlMcFJLbEhFNnYzNmRpVk1fakhQSkhBX1RCWThXWF9aYkl6T0pmazRtUUo1RWRZV3dSYmlEcmowNk1ORWlzelpNM2ZfWl9yaFYxOXJ2dUVGVVVJTHpzb0xza0dzTFBlazNLOEluNkJXV1BB?oc=5",
-      "summary": "Ready to party? Ring in 2027 across Boulder County at these 20 bashes Daily Camera",
-      "publishedAt": "2026-12-22T16:17:55.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "CBMixgFBVV95cUxQRG1WQUJXa3BRQTBEb2VNNTRUaFh4c1RCbjdnM0R2Ukp5Q09RWkQydFY3dVNXeFlyU1F2WHRfYWp1UkJZT3FVT0ZWWHlwVzJmWHVpS3pYYTh3OWRwZU4yT1EyTzVWZV9vVms5dVp0OHJaN1Bja0ctWG94YWRibEVqeWU1V2Q3cXotMW9sMFJPdnRRX0RLZW5lOW5CYk9yQmZXM1NXN1NuYXVmZ042djZwbnhzWjZTVXdWcExUUTNFV21zbVJpT2c",
@@ -4447,11 +4447,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiY0FVX3lxTE5CTWFORmZqNE1Tb1l3bzUwZlNKdUR0bHFqbGxUZUtSMk9mdk9wV1IwMUowdVF1WmJFUElIREczS0dTWXJvak1ueFpyZmRGR3FiNnVyRnhBaWVzUXRwT3F4akpocw",
-      "title": "Build Your Own Frontier - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CTWFORmZqNE1Tb1l3bzUwZlNKdUR0bHFqbGxUZUtSMk9mdk9wV1IwMUowdVF1WmJFUElIREczS0dTWXJvak1ueFpyZmRGR3FiNnVyRnhBaWVzUXRwT3F4akpocw?oc=5",
-      "summary": "Build Your Own Frontier Arena Magazine",
-      "publishedAt": "2026-07-02T07:00:00.000Z",
+      "id": "CBMiWEFVX3lxTFBxcWNMWEh5SEZ0bUxyb0pYbm5hWGVTV1lid2ZyX3pkWVFLbnVuSHFwUzdKZWt4RG5TaGRFTUg2YllTeW5yY0lEcUwxLXdJRk54V21BZmNXamM",
+      "title": "The Fifth Shift - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxcWNMWEh5SEZ0bUxyb0pYbm5hWGVTV1lid2ZyX3pkWVFLbnVuSHFwUzdKZWt4RG5TaGRFTUg2YllTeW5yY0lEcUwxLXdJRk54V21BZmNXamM?oc=5",
+      "summary": "The Fifth Shift Arena Magazine",
+      "publishedAt": "2026-06-10T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -4480,22 +4480,22 @@
       "category": "design"
     },
     {
-      "id": "CBMiZ0FVX3lxTE9JMlhTU1NJeXFmVzA0cHZGX1IzcGJPT3ZUNkNFekZrVHBuM2FpYlFWUkFiakltVlNMYkdLemozWWU5czBsRk05c2FlaXpPeTJJN3FsdzgzelZ0bDdKQ3BueE9HaE5yRkE",
-      "title": "The After Series: Till Death Do Us Part - Headspace",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMlhTU1NJeXFmVzA0cHZGX1IzcGJPT3ZUNkNFekZrVHBuM2FpYlFWUkFiakltVlNMYkdLemozWWU5czBsRk05c2FlaXpPeTJJN3FsdzgzelZ0bDdKQ3BueE9HaE5yRkE?oc=5",
-      "summary": "The After Series: Till Death Do Us Part Headspace",
-      "publishedAt": "2021-06-14T15:45:45.000Z",
+      "id": "CBMihwFBVV95cUxPS19hdjNzMFRQbElROTNLOHN4aGRfOVh4cmhlbkNUeHdEWHVnMTFQVXp0MnBpcnlJcUVNN2lOVFRxMU9GbWdVNVNwVmU2QmpnZ18wTFF2RHM2VFc0N19KWHJNZzhpRzU0WktlN0tPUERKOVBQblVxRDRRUWxHbVBiUEVPdGZXWE0",
+      "title": "Will mindfulness help me to be true to myself? - Headspace",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS19hdjNzMFRQbElROTNLOHN4aGRfOVh4cmhlbkNUeHdEWHVnMTFQVXp0MnBpcnlJcUVNN2lOVFRxMU9GbWdVNVNwVmU2QmpnZ18wTFF2RHM2VFc0N19KWHJNZzhpRzU0WktlN0tPUERKOVBQblVxRDRRUWxHbVBiUEVPdGZXWE0?oc=5",
+      "summary": "Will mindfulness help me to be true to myself? Headspace",
+      "publishedAt": "2021-06-14T15:00:20.000Z",
       "imageUrl": null,
       "sourceId": "headspace",
       "sourceName": "Headspace",
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51051890",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "link": "https://github.com/italianconcerto/roguelm",
-      "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 32 # Comments: 3",
-      "publishedAt": "2026-12-25T17:48:18.000Z",
+      "id": "https://news.ycombinator.com/item?id=51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 125 # Comments: 59",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4524,11 +4524,11 @@
       "category": "local"
     },
     {
-      "id": "CBMiowFBVV95cUxNcUtuZVc3Vk1Tcm0wanl5MlgtUzBMZXFzcVk4ZGFqUjNrTWxZNjlZa3hJNjQwLUV5cnhCSzZOLTVIb1hfbFROQ2VVOElfaWtBVl9XTHFNYWZad1hZU0g1TlVrOEFxM01ReHBKNmdjVEpQV2MyMUs2RHJsV1dxdXhKaVhBbEpZb043QkNQemNQRHBXekwxSWo1RjR1VUIwS2FYT3Rn",
-      "title": "Converting hiking trails to multi-use trails is not a win-win; memorial should not be a political stunt; luck and work (Letters) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUtuZVc3Vk1Tcm0wanl5MlgtUzBMZXFzcVk4ZGFqUjNrTWxZNjlZa3hJNjQwLUV5cnhCSzZOLTVIb1hfbFROQ2VVOElfaWtBVl9XTHFNYWZad1hZU0g1TlVrOEFxM01ReHBKNmdjVEpQV2MyMUs2RHJsV1dxdXhKaVhBbEpZb043QkNQemNQRHBXekwxSWo1RjR1VUIwS2FYT3Rn?oc=5",
-      "summary": "Converting hiking trails to multi-use trails is not a win-win; memorial should not be a political stunt; luck and work (Letters) Daily Camera",
-      "publishedAt": "2026-12-22T12:05:57.000Z",
+      "id": "CBMiggFBVV95cUxPMXRWZ0RUQ2MzVEdVQ05McFlMcFJLbEhFNnYzNmRpVk1fakhQSkhBX1RCWThXWF9aYkl6T0pmazRtUUo1RWRZV3dSYmlEcmowNk1ORWlzelpNM2ZfWl9yaFYxOXJ2dUVGVVVJTHpzb0xza0dzTFBlazNLOEluNkJXV1BB",
+      "title": "Ready to party? Ring in 2027 across Boulder County at these 20 bashes - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMXRWZ0RUQ2MzVEdVQ05McFlMcFJLbEhFNnYzNmRpVk1fakhQSkhBX1RCWThXWF9aYkl6T0pmazRtUUo1RWRZV3dSYmlEcmowNk1ORWlzelpNM2ZfWl9yaFYxOXJ2dUVGVVVJTHpzb0xza0dzTFBlazNLOEluNkJXV1BB?oc=5",
+      "summary": "Ready to party? Ring in 2027 across Boulder County at these 20 bashes Daily Camera",
+      "publishedAt": "2026-12-22T16:17:55.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -4645,11 +4645,11 @@
       "category": "design"
     },
     {
-      "id": "CBMiWkFVX3lxTE5CQUp6VzRMd09pLWJIUE5aemZwTklDUWFSdFdLajBtb21pZ0lkVlNDWFpTOVhQeHdyVkxocWNHaEFOUE5kLTg0d1YtZ0tCUDdlYV8wZFYyZDEwUQ",
-      "title": "A Private Matter - Arena Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQUp6VzRMd09pLWJIUE5aemZwTklDUWFSdFdLajBtb21pZ0lkVlNDWFpTOVhQeHdyVkxocWNHaEFOUE5kLTg0d1YtZ0tCUDdlYV8wZFYyZDEwUQ?oc=5",
-      "summary": "A Private Matter Arena Magazine",
-      "publishedAt": "2026-06-23T07:00:00.000Z",
+      "id": "CBMiWkFVX3lxTE5nZFZSSWRCdHpBZUJyTExIcDlaQmFWVWdxd0U0WG5PN0x2S1U4QkIxbENuN1hoWmtnRllKeVQyVGJLS3Bzb2RwN0NLSzN1S0tLUjczQ0VGdzlfUQ",
+      "title": "Treasure Hunting - Arena Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nZFZSSWRCdHpBZUJyTExIcDlaQmFWVWdxd0U0WG5PN0x2S1U4QkIxbENuN1hoWmtnRllKeVQyVGJLS3Bzb2RwN0NLSzN1S0tLUjczQ0VGdzlfUQ?oc=5",
+      "summary": "Treasure Hunting Arena Magazine",
+      "publishedAt": "2026-05-29T07:00:00.000Z",
       "imageUrl": null,
       "sourceId": "arena-magazine",
       "sourceName": "Arena Magazine",
@@ -4689,11 +4689,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51051835",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "summary": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 8 # Comments: 0",
-      "publishedAt": "2026-12-25T17:44:51.000Z",
+      "id": "https://news.ycombinator.com/item?id=51052051",
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 703 # Comments: 235",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
