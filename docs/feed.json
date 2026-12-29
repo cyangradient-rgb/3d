@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:35:49.468Z",
+  "generatedAt": "2026-12-29T02:10:10.766Z",
   "sources": [
     {
       "id": "read-something-great",
@@ -126,8 +126,8 @@
       "name": "Daily Stoic",
       "siteUrl": "https://dailystoic.com",
       "category": "ideas",
-      "status": "error",
-      "error": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
+      "status": "ok",
+      "error": null
     },
     {
       "id": "the-marginalian",
@@ -222,8 +222,8 @@
       "name": "Taos News",
       "siteUrl": "https://www.taosnews.com",
       "category": "local",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "id": "arena-magazine",
@@ -246,8 +246,8 @@
       "name": "Dwell",
       "siteUrl": "https://www.dwell.com",
       "category": "design",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 403"
     },
     {
       "id": "pitchfork",
@@ -300,6 +300,72 @@
   ],
   "articles": [
     {
+      "id": "https://news.ycombinator.com/item?id=51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 9 # Comments: 0",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
+      "id": "https://nautil.us/?p=1287962",
+      "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
+      "link": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
+      "summary": "But it’s still hard The post More People Keep Their New Year’s Resolutions Than You Might Think appeared first on Nautilus.",
+      "publishedAt": "2026-12-28T23:30:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_4219573595.jpg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "CBMiiAFBVV95cUxNUmVGekZ2aVdtTldxWEFZV0tRdnBpTHZTcEVlSmlONEp4STJYUUdWNkVwZnptaDZZNDRnQXBpX0gybzlzTkNrZ0ZLZzJBTWF0Sjd4UHJ5cTNKeFloUVJheU0tN3BLcEJkTk1CU0xjOE9NaW5RY2tDYk5KZ3BraVlKdUgtN0o1TVlH",
+      "title": "43-year-old motorcyclist seriously injured in Boulder crash - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGekZ2aVdtTldxWEFZV0tRdnBpTHZTcEVlSmlONEp4STJYUUdWNkVwZnptaDZZNDRnQXBpX0gybzlzTkNrZ0ZLZzJBTWF0Sjd4UHJ5cTNKeFloUVJheU0tN3BLcEJkTk1CU0xjOE9NaW5RY2tDYk5KZ3BraVlKdUgtN0o1TVlH?oc=5",
+      "summary": "43-year-old motorcyclist seriously injured in Boulder crash Daily Camera",
+      "publishedAt": "2026-12-28T23:24:36.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
+      "id": "CBMiygFBVV95cUxPYjZVaW51TW5uLUUxZ2RoOTlzT1VYeUljN09zWnFKZ2QzYkV3YmMyaklYY0FFM09UYjNUbnJPWG8tM0wySmhvaTJ4RTUyYV9SUTE4RlBrSFNMaldjejRuU3VaYlUzS01aYkcyRVM2ZEs4ZFJJQ1FRRFNQTjV5WjJKUFBWcHlxeDIyV1FNc0ZteTdCZHNTNEkyQmdMU2QzbW1wMmhXRWZOSzFhMDYwT3lMRDZmZndKYml3RGhSazBrYnlZMmhiRE9tWmNB",
+      "title": "Knife, gun used in south Fort Collins party attack; 2 arrested - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjZVaW51TW5uLUUxZ2RoOTlzT1VYeUljN09zWnFKZ2QzYkV3YmMyaklYY0FFM09UYjNUbnJPWG8tM0wySmhvaTJ4RTUyYV9SUTE4RlBrSFNMaldjejRuU3VaYlUzS01aYkcyRVM2ZEs4ZFJJQ1FRRFNQTjV5WjJKUFBWcHlxeDIyV1FNc0ZteTdCZHNTNEkyQmdMU2QzbW1wMmhXRWZOSzFhMDYwT3lMRDZmZndKYml3RGhSazBrYnlZMmhiRE9tWmNB?oc=5",
+      "summary": "Knife, gun used in south Fort Collins party attack; 2 arrested The Coloradoan",
+      "publishedAt": "2026-12-28T23:22:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353874",
+      "title": "China tests first-stage engine for hybrid Kuaizhou-12 rocket ahead of 2027 debut",
+      "link": "https://interestingengineering.com/space/china-kuaizhou-12-first-stage-engine-test",
+      "summary": "Wuhan-based commercial launch vehicle manufacturer Kuaizhou Aerospace has successfully tested the first-stage engine for its...",
+      "publishedAt": "2026-12-28T21:56:46.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china-Kuaizhou-11-rocket-launch.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=133057&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
+      "title": "Metal foam could soften car crashes without adding weight",
+      "link": "https://www.thebrighterside.news/post/metal-foam-could-soften-car-crashes-without-adding-weight/",
+      "summary": "Simulations suggest metal foam front rails could reduce crash forces, but physical vehicle tests must confirm the predicted benefits. The post Metal foam could soften car crashes without adding weight appeared first on The Brighter Side of …",
+      "publishedAt": "2026-12-28T21:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/bu-1-scaled.jpg?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
+    },
+    {
       "id": "https://www.mindful.org/?p=669664",
       "title": "Human Connection in the Age of AI",
       "link": "https://www.mindful.org/human-connection-in-the-age-of-ai/",
@@ -309,39 +375,6 @@
       "sourceId": "mindful",
       "sourceName": "Mindful",
       "category": "ideas"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=51090817",
-      "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
-      "link": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
-      "summary": "Article URL: https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w Comments URL: https://news.ycombinator.com/item?id=51090817 Point…",
-      "publishedAt": "2026-12-28T17:23:58.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
-    },
-    {
-      "id": "https://www.thebrighterside.news/api/preview?id=133019&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
-      "title": "Bumblebees’ tiny brains reveal surprising powers of learning and problem-solving",
-      "link": "https://www.thebrighterside.news/post/bumblebees-tiny-brains-reveal-surprising-powers-of-learning-and-problem-solving/",
-      "summary": "A Science Perspective explores bumblebee problem solving and social learning, proposing circuit explanations that still need testing. The post Bumblebees’ tiny brains reveal surprising powers of learning and problem-solving appeared first o…",
-      "publishedAt": "2026-12-28T17:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/bm-1-scaled.jpg?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
-    },
-    {
-      "id": "https://interestingengineering.com/?p=353678",
-      "title": "Two students hack Elon Musk’s Starlink dish without touching it, prompt SpaceX to fix flaw",
-      "link": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
-      "summary": "A pair of Austrian undergrads have reportedly uncovered a major security flaw in Elon Musk’s...",
-      "publishedAt": "2026-12-28T16:56:22.000Z",
-      "imageUrl": "https://www.youtube.com/embed/qwNqiyzpu-E",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
     },
     {
       "id": "6b327f083e89104f902ab32f",
@@ -410,17 +443,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMisgFBVV95cUxPdjRSRDQxejAzajdiMFdxN2tWYW5Ec0lsazhrblhHUkF6UkJoV2lhd3FJS1kxaXo1a0kxWGJOTUtGc3JUcEVBWDc1YlU0dUlWRFFOMC1VU3lvLU5OYVJtejB1ak1yMV9qaTdnOEVuVFEzSTR5dHU0anpSd1ZINUN5ZjBRNW9NcDMwWE53UFl6X2VfYnRjbkpZM0U4b1JWTkRHVmJBVVVwUHViOTN1RE9RQWpR",
-      "title": "Colorado’s minimum wage goes up in 2027. Here’s the new rate - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRSRDQxejAzajdiMFdxN2tWYW5Ec0lsazhrblhHUkF6UkJoV2lhd3FJS1kxaXo1a0kxWGJOTUtGc3JUcEVBWDc1YlU0dUlWRFFOMC1VU3lvLU5OYVJtejB1ak1yMV9qaTdnOEVuVFEzSTR5dHU0anpSd1ZINUN5ZjBRNW9NcDMwWE53UFl6X2VfYnRjbkpZM0U4b1JWTkRHVmJBVVVwUHViOTN1RE9RQWpR?oc=5",
-      "summary": "Colorado’s minimum wage goes up in 2027. Here’s the new rate The Coloradoan",
-      "publishedAt": "2026-12-28T12:03:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
       "id": "https://tricycle.org/?p=86721",
       "title": "Ten Ways to Eat Mindfully",
       "link": "https://tricycle.org/article/thich-nhat-hanh-mindful-eating/",
@@ -462,28 +484,6 @@
       "imageUrl": "https://i0.wp.com/boulderreportinglab.org/wp-content/uploads/2026/12/M.THURK_26_12_0005.jpg?fit=1024%2C682&amp;ssl=1",
       "sourceId": "boulder-reporting-lab",
       "sourceName": "Boulder Reporting Lab",
-      "category": "local"
-    },
-    {
-      "id": "https://nautil.us/?p=1287934",
-      "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
-      "link": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/",
-      "summary": "Hydrodynamics tell another story about its Permian lifestyle The post Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All appeared first on Nautilus.",
-      "publishedAt": "2026-12-27T13:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/imatge-1-diplocaulus-paleoart-Steban-Gomez-Grande-Grande-Grande.png?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
-    },
-    {
-      "id": "CBMikAFBVV95cUxPd3VuNEVTQV9EOVJBd3RieF8wVko0M2NLRWktV2ZXRy1NdV9mOUItSlZMNHdUWmtLOXp6UGVLTW1DR3pGZ3FNRmx6WHVnSzZnNzQ3ODVMQXA4V0FYYno5Qld5XzVKWTlVRWVYLWlEeWR3VzBWSjVLbHJTbzMxR1QtVUdEMmF1SXRXRmo2X3JUd3Y",
-      "title": "Falling US immigration is bad, despite Trump claims (Editorial) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3VuNEVTQV9EOVJBd3RieF8wVko0M2NLRWktV2ZXRy1NdV9mOUItSlZMNHdUWmtLOXp6UGVLTW1DR3pGZ3FNRmx6WHVnSzZnNzQ3ODVMQXA4V0FYYno5Qld5XzVKWTlVRWVYLWlEeWR3VzBWSjVLbHJTbzMxR1QtVUdEMmF1SXRXRmo2X3JUd3Y?oc=5",
-      "summary": "Falling US immigration is bad, despite Trump claims (Editorial) Daily Camera",
-      "publishedAt": "2026-12-27T11:00:46.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -674,10 +674,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
-      "title": "The most compelling Science News stories of 2026—as picked by our editors",
-      "link": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
-      "summary": "From deepfakes to ancient dogs, these are the articles that stuck with our News editors this year",
+      "id": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "summary": "Minimal information offered about protracted outage raises questions and frustration",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -685,26 +685,48 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51090466",
-      "title": "Major Breach of Ansible's Official Registry",
-      "link": "https://lava.security/blog/ansible-galaxy-compromise",
-      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 53 # Comments: 10",
-      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "id": "https://news.ycombinator.com/item?id=51097384",
+      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 15 # Comments: 4",
+      "publishedAt": "2026-12-29T01:12:08.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=353692",
-      "title": "New tool shows how water molecules are rearranged at the atomic level with voltage",
-      "link": "https://interestingengineering.com/science/water-reshaped-electrified-surface",
-      "summary": "TRECI, a new tool developed by researchers at the Politecnico di Torino and the Italian...",
-      "publishedAt": "2026-12-28T16:30:14.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Water-near-electrode.jpg",
+      "id": "https://nautil.us/?p=1287959",
+      "title": "Why Did We Put Canaries in Coal Mines?",
+      "link": "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959/",
+      "summary": "Mice could have been the harbingers of doom The post Why Did We Put Canaries in Coal Mines? appeared first on Nautilus.",
+      "publishedAt": "2026-12-28T22:30:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Canary_coal_mine.jpg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353769",
+      "title": "China’s ‘water battery’ to anchor 1.57 GW wind-solar boost to power 1.2 million homes",
+      "link": "https://interestingengineering.com/energy/chinas-water-battery-powers-million-homes",
+      "summary": "China has fired up two massive clean energy plants simultaneously in Sichuan’s mountains. The simultaneous...",
+      "publishedAt": "2026-12-28T19:51:11.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Solar-Panels-1.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=133453&secret=cM2XMtKpK3Lj&nonce=05e1aeb004",
+      "title": "Stand-up comedy helps adult ESL learners explore English sarcasm, idioms and culture",
+      "link": "https://www.thebrighterside.news/post/stand-up-comedy-helps-adult-esl-learners-explore-english-sarcasm-idioms-and-culture/",
+      "summary": "Short stand-up clips helped adult ESL learners discuss idioms, sarcasm and cultural meaning, but the small qualitative study did not test language gains directly. The post Stand-up comedy helps adult ESL learners explore English sarcasm, id…",
+      "publishedAt": "2026-12-28T19:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/ESL-Main.png?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
     },
     {
       "id": "https://www.mindful.org/?p=670648",
@@ -718,17 +740,6 @@
       "category": "ideas"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131341&secret=cM2XMtKpK3Lj&nonce=616ce88ef1",
-      "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
-      "link": "https://www.thebrighterside.news/post/two-protected-marshall-islands-atolls-reveal-a-remarkable-wealth-of-tropical-ocean-life/",
-      "summary": "Bikar and Bokak surveys reveal predator-rich reefs and diverse deep-sea life, creating a baseline for monitoring these protected atolls. The post Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life appear…",
-      "publishedAt": "2026-12-28T15:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/oc-1.webp?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
-    },
-    {
       "id": "Jc6eiUBHdw77FK7LgnKse9",
       "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
       "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
@@ -738,6 +749,17 @@
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
+    },
+    {
+      "id": "CBMisgFBVV95cUxPdjRSRDQxejAzajdiMFdxN2tWYW5Ec0lsazhrblhHUkF6UkJoV2lhd3FJS1kxaXo1a0kxWGJOTUtGc3JUcEVBWDc1YlU0dUlWRFFOMC1VU3lvLU5OYVJtejB1ak1yMV9qaTdnOEVuVFEzSTR5dHU0anpSd1ZINUN5ZjBRNW9NcDMwWE53UFl6X2VfYnRjbkpZM0U4b1JWTkRHVmJBVVVwUHViOTN1RE9RQWpR",
+      "title": "Colorado’s minimum wage goes up in 2027. Here’s the new rate - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRSRDQxejAzajdiMFdxN2tWYW5Ec0lsazhrblhHUkF6UkJoV2lhd3FJS1kxaXo1a0kxWGJOTUtGc3JUcEVBWDc1YlU0dUlWRFFOMC1VU3lvLU5OYVJtejB1ak1yMV9qaTdnOEVuVFEzSTR5dHU0anpSd1ZINUN5ZjBRNW9NcDMwWE53UFl6X2VfYnRjbkpZM0U4b1JWTkRHVmJBVVVwUHViOTN1RE9RQWpR?oc=5",
+      "summary": "Colorado’s minimum wage goes up in 2027. Here’s the new rate The Coloradoan",
+      "publishedAt": "2026-12-28T12:03:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
     },
     {
       "id": "https://leibal.com/?p=188343",
@@ -795,14 +817,14 @@
       "category": "local"
     },
     {
-      "id": "CBMiugFBVV95cUxOdFhBNzZhUGlERXlvcGJJZVEwNVhHaHFSeVJLU0JNa1VFSWlJNE1tOUVRLVVvQm5rNjhYV3VXdkFOSG5OVzFyQWtGMVlDSjdmaHpIWlZZRV9NVVB5LTNGV3V2SGJNUm1CQ0Y1YkJGaVFBQmNGS2gydzhLbWdjeWpEcEcwbjA2SkRrT0JHMjJBX0JwTS1ScHEydXRmNHRxaC1ERGZyRlJqM3FPSjB0b05OYldBRlM1QUR3U2c",
-      "title": "Colorado Lottery Powerball, Powerball Double Play results for Dec. 26, 2026 - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFhBNzZhUGlERXlvcGJJZVEwNVhHaHFSeVJLU0JNa1VFSWlJNE1tOUVRLVVvQm5rNjhYV3VXdkFOSG5OVzFyQWtGMVlDSjdmaHpIWlZZRV9NVVB5LTNGV3V2SGJNUm1CQ0Y1YkJGaVFBQmNGS2gydzhLbWdjeWpEcEcwbjA2SkRrT0JHMjJBX0JwTS1ScHEydXRmNHRxaC1ERGZyRlJqM3FPSjB0b05OYldBRlM1QUR3U2c?oc=5",
-      "summary": "Colorado Lottery Powerball, Powerball Double Play results for Dec. 26, 2026 The Coloradoan",
-      "publishedAt": "2026-12-27T12:20:00.000Z",
+      "id": "CBMikAFBVV95cUxPd3VuNEVTQV9EOVJBd3RieF8wVko0M2NLRWktV2ZXRy1NdV9mOUItSlZMNHdUWmtLOXp6UGVLTW1DR3pGZ3FNRmx6WHVnSzZnNzQ3ODVMQXA4V0FYYno5Qld5XzVKWTlVRWVYLWlEeWR3VzBWSjVLbHJTbzMxR1QtVUdEMmF1SXRXRmo2X3JUd3Y",
+      "title": "Falling US immigration is bad, despite Trump claims (Editorial) - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3VuNEVTQV9EOVJBd3RieF8wVko0M2NLRWktV2ZXRy1NdV9mOUItSlZMNHdUWmtLOXp6UGVLTW1DR3pGZ3FNRmx6WHVnSzZnNzQ3ODVMQXA4V0FYYno5Qld5XzVKWTlVRWVYLWlEeWR3VzBWSjVLbHJTbzMxR1QtVUdEMmF1SXRXRmo2X3JUd3Y?oc=5",
+      "summary": "Falling US immigration is bad, despite Trump claims (Editorial) Daily Camera",
+      "publishedAt": "2026-12-27T11:00:46.000Z",
       "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -817,17 +839,6 @@
       "category": "ideas"
     },
     {
-      "id": "CBMikwFBVV95cUxPYmxkNTRqYUp0U01MdUFoQ0IxbW1OZmQzU1BidllsMF9fcDdRZHZFdEFKeVh6NzRTcXRjYUJIRmZNeHNTekx1ak9CYmd3MHN3Zk5DVDlCWC01S0dkOXZCa05jNjBtTDY5ZlBMd0NJaG54VkJ5cU82WG1rNm9zaHd5bEpjd1cyeDh6MUNQaEJNbk9Db2c",
-      "title": "Elevate Colorado projects arriving for CU Buffs in 2027 - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmxkNTRqYUp0U01MdUFoQ0IxbW1OZmQzU1BidllsMF9fcDdRZHZFdEFKeVh6NzRTcXRjYUJIRmZNeHNTekx1ak9CYmd3MHN3Zk5DVDlCWC01S0dkOXZCa05jNjBtTDY5ZlBMd0NJaG54VkJ5cU82WG1rNm9zaHd5bEpjd1cyeDh6MUNQaEJNbk9Db2c?oc=5",
-      "summary": "Elevate Colorado projects arriving for CU Buffs in 2027 Daily Camera",
-      "publishedAt": "2026-12-26T22:09:28.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
       "id": "https://www.themarginalian.org/?p=78126",
       "title": "Henry Miller on the Secret to Growth, in Art and in Life",
       "link": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
@@ -837,17 +848,6 @@
       "sourceId": "the-marginalian",
       "sourceName": "The Marginalian",
       "category": "ideas"
-    },
-    {
-      "id": "https://nautil.us/?p=1287874",
-      "title": "750-Year-Old Key Lime Found in Ancient Cave",
-      "link": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
-      "summary": "Key limes aren’t from the Florida Keys The post 750-Year-Old Key Lime Found in Ancient Cave appeared first on Nautilus.",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
     },
     {
       "id": "https://www.dwell.com/article/mattress-shopping-what-type-of-mattress-hotel-testing-e4228d2b",
@@ -1059,10 +1059,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-      "title": "AI medical advice can turn dangerous when patients push back",
-      "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-      "summary": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message",
+      "id": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "title": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "link": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "summary": "As major lakes dry up, scientists worry about the region’s ecosystems",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -1070,26 +1070,48 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51090336",
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation",
-      "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 187 # Comments: 45",
-      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "id": "https://news.ycombinator.com/item?id=51097345",
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 16 # Comments: 11",
+      "publishedAt": "2026-12-29T01:05:50.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://interestingengineering.com/?p=353623",
-      "title": "China’s quantum lens models 10,000 photons with 73% fidelity in computer simulations",
-      "link": "https://interestingengineering.com/science/china-lens-10000-photon-quantum-states",
-      "summary": "Chinese physicists have developed a lens-like method that could be used to prepare quantum states...",
-      "publishedAt": "2026-12-28T16:18:11.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/21PML008_blueLight.jpg",
+      "id": "https://nautil.us/?p=1287950",
+      "title": "Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere",
+      "link": "https://nautil.us/hubble-spots-a-host-star-dramatically-stripping-away-a-planets-atmosphere-1287950/",
+      "summary": "We’ve never seen this before The post Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere appeared first on Nautilus.",
+      "publishedAt": "2026-12-28T21:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/siphon_header.jpeg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353774",
+      "title": "Massive 168 MW solar farm with 1.34 GWh battery storage set to power 250,000 homes",
+      "link": "https://interestingengineering.com/energy/massive-solar-farm-250000-homes",
+      "summary": "A Spanish renewable energy company has just acquired a massive 168-megawatt (MW) solar plant with...",
+      "publishedAt": "2026-12-28T19:47:47.000Z",
+      "imageUrl": "https://www.youtube.com/embed/baPyXxP_myc",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=133019&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
+      "title": "Bumblebees’ tiny brains reveal surprising powers of learning and problem-solving",
+      "link": "https://www.thebrighterside.news/post/bumblebees-tiny-brains-reveal-surprising-powers-of-learning-and-problem-solving/",
+      "summary": "A Science Perspective explores bumblebee problem solving and social learning, proposing circuit explanations that still need testing. The post Bumblebees’ tiny brains reveal surprising powers of learning and problem-solving appeared first o…",
+      "publishedAt": "2026-12-28T17:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/bm-1-scaled.jpg?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
     },
     {
       "id": "VNFioos6Aneb7WZoe5WQaF",
@@ -1101,17 +1123,6 @@
       "sourceId": "space-com",
       "sourceName": "Space.com",
       "category": "science"
-    },
-    {
-      "id": "https://www.thebrighterside.news/api/preview?id=133463&secret=cM2XMtKpK3Lj&nonce=05e1aeb004",
-      "title": "Yale scientists restore organ function after death",
-      "link": "https://www.thebrighterside.news/post/yale-scientists-restore-organ-function-after-death/",
-      "summary": "Yale researchers restored circulation and selected cellular functions in pigs one hour after cardiac arrest. The post Yale scientists restore organ function after death appeared first on The Brighter Side of News.",
-      "publishedAt": "2026-12-28T12:51:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/organ-main.png?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
     },
     {
       "id": "https://coloradosun.com/?p=513752",
@@ -1191,11 +1202,11 @@
       "category": "local"
     },
     {
-      "id": "CBMipgFBVV95cUxNNC01bUtyMmdpZmp3M1NKR2xPX1lJNlRNamdybGpKTnhFVjZ0d0N1MnhiRW9jVThVVkdodE5OUXlwODZwMmdYcXZ6T1lxYWlISzZTa1VydnZNUXBCOUxSM05EaEJ3eElOalFpV3BNS1RNbnAtWFUyNkZhWFN3bTNBaV8tRlRlTk1fdk5QMVZSTnN6QU5LZTRsdjBjM05YLUdTeDNNUWpn",
-      "title": "Classic movies and other upcoming events in Boulder - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNC01bUtyMmdpZmp3M1NKR2xPX1lJNlRNamdybGpKTnhFVjZ0d0N1MnhiRW9jVThVVkdodE5OUXlwODZwMmdYcXZ6T1lxYWlISzZTa1VydnZNUXBCOUxSM05EaEJ3eElOalFpV3BNS1RNbnAtWFUyNkZhWFN3bTNBaV8tRlRlTk1fdk5QMVZSTnN6QU5LZTRsdjBjM05YLUdTeDNNUWpn?oc=5",
-      "summary": "Classic movies and other upcoming events in Boulder Daily Camera",
-      "publishedAt": "2026-12-26T20:21:48.000Z",
+      "id": "CBMikwFBVV95cUxPYmxkNTRqYUp0U01MdUFoQ0IxbW1OZmQzU1BidllsMF9fcDdRZHZFdEFKeVh6NzRTcXRjYUJIRmZNeHNTekx1ak9CYmd3MHN3Zk5DVDlCWC01S0dkOXZCa05jNjBtTDY5ZlBMd0NJaG54VkJ5cU82WG1rNm9zaHd5bEpjd1cyeDh6MUNQaEJNbk9Db2c",
+      "title": "Elevate Colorado projects arriving for CU Buffs in 2027 - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmxkNTRqYUp0U01MdUFoQ0IxbW1OZmQzU1BidllsMF9fcDdRZHZFdEFKeVh6NzRTcXRjYUJIRmZNeHNTekx1ak9CYmd3MHN3Zk5DVDlCWC01S0dkOXZCa05jNjBtTDY5ZlBMd0NJaG54VkJ5cU82WG1rNm9zaHd5bEpjd1cyeDh6MUNQaEJNbk9Db2c?oc=5",
+      "summary": "Elevate Colorado projects arriving for CU Buffs in 2027 Daily Camera",
+      "publishedAt": "2026-12-26T22:09:28.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
@@ -1222,17 +1233,6 @@
       "sourceId": "tricycle",
       "sourceName": "Tricycle: The Buddhist Review",
       "category": "ideas"
-    },
-    {
-      "id": "https://nautil.us/?p=1287912",
-      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
-      "summary": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy The post Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn appeared first on Nautilus.",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
     },
     {
       "id": "https://www.dwell.com/article/best-rental-revamp-home-renovations-by-renters-41406019",
@@ -1444,10 +1444,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
-      "title": "The closest known relative of dinosaurs was a fierce nighttime hunter",
-      "link": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
-      "summary": "New fossils out of Argentina shed light on the origin of dinos",
+      "id": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+      "title": "The most compelling Science News stories of 2026—as picked by our editors",
+      "link": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+      "summary": "From deepfakes to ancient dogs, these are the articles that stuck with our News editors this year",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -1455,26 +1455,48 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=353431",
-      "title": "Chinese firm tests rocket-catching arms for 100-metric-ton rockets in 100-day trial",
-      "link": "https://interestingengineering.com/space/astronstone-rocket-catching-technology-weight-costs",
-      "summary": "Chinese commercial space company Astronstone, also known as Beijing Uishi Space Technology Co Ltd, has...",
-      "publishedAt": "2026-12-28T16:15:28.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-26-1.jpg",
+      "id": "https://news.ycombinator.com/item?id=51096845",
+      "title": "Inference Cooperative",
+      "link": "https://inference.coop/",
+      "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 23 # Comments: 5",
+      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
+      "id": "https://nautil.us/?p=1287944",
+      "title": "Zombie-Ant Fungus Victims Tend to Linger in “Graveyards”",
+      "link": "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944/",
+      "summary": "A new 10-month census shows they have remarkable staying power The post Zombie-Ant Fungus Victims Tend to Linger in “Graveyards” appeared first on Nautilus.",
+      "publishedAt": "2026-12-28T20:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Ophiocordyceps-llyodii.jpg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353731",
+      "title": "China launches first single-track passenger railway designed for 124-mph trains",
+      "link": "https://interestingengineering.com/transportation/china-124-mph-railway-bayanhot-yinchuans",
+      "summary": "China has started operating a new railway linking Yinchuan in the Ningxia Hui autonomous region...",
+      "publishedAt": "2026-12-28T19:28:21.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-29-1.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51089303",
-      "title": "Magic the Gathering and D&D staff have unionized",
-      "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-      "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 212 # Comments: 76",
-      "publishedAt": "2026-12-28T15:43:25.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
+      "id": "https://www.thebrighterside.news/api/preview?id=131341&secret=cM2XMtKpK3Lj&nonce=616ce88ef1",
+      "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
+      "link": "https://www.thebrighterside.news/post/two-protected-marshall-islands-atolls-reveal-a-remarkable-wealth-of-tropical-ocean-life/",
+      "summary": "Bikar and Bokak surveys reveal predator-rich reefs and diverse deep-sea life, creating a baseline for monitoring these protected atolls. The post Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life appear…",
+      "publishedAt": "2026-12-28T15:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/oc-1.webp?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
     },
     {
       "id": "g8q3tj4UB9ahmaQtD9SrtN",
@@ -1499,17 +1521,6 @@
       "category": "local"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=121749&secret=cM2XMtKpK3Lj&nonce=8e7cb1e8de",
-      "title": "New study uses brain biomarkers to improve depression treatment",
-      "link": "https://www.thebrighterside.news/post/new-study-uses-brain-biomarkers-to-improve-depression-treatment/",
-      "summary": "Study shows brain and behavior markers can improve antidepressant response rates by nearly 67 percent. The post New study uses brain biomarkers to improve depression treatment appeared first on The Brighter Side of News.",
-      "publishedAt": "2026-12-27T19:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/shutterstock_2526019637.jpg?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
-    },
-    {
       "id": "6b254a4a895cb77a87305439",
       "title": "Frank Ocean Debuts New Song",
       "link": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
@@ -1529,6 +1540,17 @@
       "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Wild-Animal-Sanctuary-17.jpg?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "CBMipgFBVV95cUxNNC01bUtyMmdpZmp3M1NKR2xPX1lJNlRNamdybGpKTnhFVjZ0d0N1MnhiRW9jVThVVkdodE5OUXlwODZwMmdYcXZ6T1lxYWlISzZTa1VydnZNUXBCOUxSM05EaEJ3eElOalFpV3BNS1RNbnAtWFUyNkZhWFN3bTNBaV8tRlRlTk1fdk5QMVZSTnN6QU5LZTRsdjBjM05YLUdTeDNNUWpn",
+      "title": "Classic movies and other upcoming events in Boulder - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNC01bUtyMmdpZmp3M1NKR2xPX1lJNlRNamdybGpKTnhFVjZ0d0N1MnhiRW9jVThVVkdodE5OUXlwODZwMmdYcXZ6T1lxYWlISzZTa1VydnZNUXBCOUxSM05EaEJ3eElOalFpV3BNS1RNbnAtWFUyNkZhWFN3bTNBaV8tRlRlTk1fdk5QMVZSTnN6QU5LZTRsdjBjM05YLUdTeDNNUWpn?oc=5",
+      "summary": "Classic movies and other upcoming events in Boulder Daily Camera",
+      "publishedAt": "2026-12-26T20:21:48.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -1563,28 +1585,6 @@
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
       "category": "local"
-    },
-    {
-      "id": "CBMiggFBVV95cUxPV3E1ODd1X3RHZmEwSWg4dVdWcUxpYTJyZmtDS0FmcUJwR29yczY0SVZEaXVsSE4yMnlqSFU2LWxxcXFhZ3ZNdm9mTVpfM25md2h5LXYteEV0RnhORlhmWG5kcl9YamR3WlhpeTh2TjV4SWJFLVF4WUVBTTNDVF9sblFR",
-      "title": "CU Buffs’ running back exits could be a sign of smart spending - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3E1ODd1X3RHZmEwSWg4dVdWcUxpYTJyZmtDS0FmcUJwR29yczY0SVZEaXVsSE4yMnlqSFU2LWxxcXFhZ3ZNdm9mTVpfM25md2h5LXYteEV0RnhORlhmWG5kcl9YamR3WlhpeTh2TjV4SWJFLVF4WUVBTTNDVF9sblFR?oc=5",
-      "summary": "CU Buffs’ running back exits could be a sign of smart spending Daily Camera",
-      "publishedAt": "2026-12-25T23:43:27.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
-      "id": "https://nautil.us/?p=1287922",
-      "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
-      "link": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
-      "summary": "A success story for conservationists The post The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera appeared first on Nautilus.",
-      "publishedAt": "2026-12-25T15:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/white_panda_header.jpeg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
     },
     {
       "id": "https://tricycle.org/?p=86713",
@@ -1829,10 +1829,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "title": "Outspoken virologist who defended pandemic measures says university fired her",
-      "link": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "summary": "Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock",
+      "id": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "title": "AI medical advice can turn dangerous when patients push back",
+      "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "summary": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -1840,48 +1840,59 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=353466",
-      "title": "Hackers exploit corporate system flaws to attack Chinese firms’ bank payment links",
-      "link": "https://interestingengineering.com/ai-robotics/ai-hackers-china-banking-systems-losses",
-      "summary": "Hackers have attacked payment services that link Chinese firms to banks and at least one...",
-      "publishedAt": "2026-12-28T16:13:19.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china-bank.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=51089265",
-      "title": "QBasically",
-      "link": "https://www.qbasically.com/",
-      "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 89 # Comments: 30",
-      "publishedAt": "2026-12-28T15:40:59.000Z",
+      "id": "https://news.ycombinator.com/item?id=51096046",
+      "title": "Progress in the slow removal of high memory",
+      "link": "https://lwn.net/Articles/1111617/",
+      "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 19 # Comments: 0",
+      "publishedAt": "2026-12-28T23:09:32.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "vn7Q7Pw78jHqB3kL3L6SFN",
-      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
-      "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
-      "summary": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/uuo9JUTbfQ6ENcAsLdN52n-1920-80.jpg",
-      "sourceId": "space-com",
-      "sourceName": "Space.com",
+      "id": "https://interestingengineering.com/?p=353849",
+      "title": "Shahed-style Nocturn NO-02 drone claims 110-pound payload and 932-mile range",
+      "link": "https://interestingengineering.com/military/nocturn-no-02-long-range-strikes-932-mile-range",
+      "summary": "A Lithuanian defense firm has conducted the first flight test of a strike drone based...",
+      "publishedAt": "2026-12-28T19:10:38.000Z",
+      "imageUrl": "https://www.youtube.com/embed/zdkfkFpWv9g",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
       "category": "science"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=133095&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
-      "title": "Tiny atomic magnets offer a new path toward controlling qubits",
-      "link": "https://www.thebrighterside.news/post/tiny-atomic-magnets-offer-a-new-path-toward-controlling-qubits/",
-      "summary": "Timed electron pulses synchronize silicon nuclear spins using an internal phase reference, expanding options for quantum control. The post Tiny atomic magnets offer a new path toward controlling qubits appeared first on The Brighter Side of…",
-      "publishedAt": "2026-12-27T17:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/si-1.jpg?auto=webp",
+      "id": "https://nautil.us/?p=1287939",
+      "title": "Is It Possible to Slow or Reverse Aging? When It Comes to Your Heart, the Answer Is Yes",
+      "link": "https://nautil.us/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-1287939/",
+      "summary": "Regular exercise can help keep your heart young The post Is It Possible to Slow or Reverse Aging? When It Comes to Your Heart, the Answer Is Yes appeared first on Nautilus.",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2758335761.jpg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=133463&secret=cM2XMtKpK3Lj&nonce=05e1aeb004",
+      "title": "Yale scientists restore organ function after death",
+      "link": "https://www.thebrighterside.news/post/yale-scientists-restore-organ-function-after-death/",
+      "summary": "Yale researchers restored circulation and selected cellular functions in pigs one hour after cardiac arrest. The post Yale scientists restore organ function after death appeared first on The Brighter Side of News.",
+      "publishedAt": "2026-12-28T12:51:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/organ-main.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
+    },
+    {
+      "id": "vn7Q7Pw78jHqB3kL3L6SFN",
+      "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "summary": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg",
+      "sourceId": "space-com",
+      "sourceName": "Space.com",
+      "category": "science"
     },
     {
       "id": "https://coloradosun.com/?p=513636",
@@ -1917,6 +1928,17 @@
       "category": "art"
     },
     {
+      "id": "CBMiggFBVV95cUxPV3E1ODd1X3RHZmEwSWg4dVdWcUxpYTJyZmtDS0FmcUJwR29yczY0SVZEaXVsSE4yMnlqSFU2LWxxcXFhZ3ZNdm9mTVpfM25md2h5LXYteEV0RnhORlhmWG5kcl9YamR3WlhpeTh2TjV4SWJFLVF4WUVBTTNDVF9sblFR",
+      "title": "CU Buffs’ running back exits could be a sign of smart spending - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3E1ODd1X3RHZmEwSWg4dVdWcUxpYTJyZmtDS0FmcUJwR29yczY0SVZEaXVsSE4yMnlqSFU2LWxxcXFhZ3ZNdm9mTVpfM25md2h5LXYteEV0RnhORlhmWG5kcl9YamR3WlhpeTh2TjV4SWJFLVF4WUVBTTNDVF9sblFR?oc=5",
+      "summary": "CU Buffs’ running back exits could be a sign of smart spending Daily Camera",
+      "publishedAt": "2026-12-25T23:43:27.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
       "id": "https://www.mindful.org/?p=670626",
       "title": "Fear Is Here: A Kinder Way to Look Back on Your Year",
       "link": "https://www.mindful.org/fear-is-here-a-kinder-way-to-look-back-on-your-year/",
@@ -1939,33 +1961,11 @@
       "category": "design"
     },
     {
-      "id": "https://nautil.us/?p=1287917",
-      "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
-      "link": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917/",
-      "summary": "The flow of the seasons The post Watch the Drift of the Sun’s Arc Over a Full Year appeared first on Nautilus.",
-      "publishedAt": "2026-12-25T13:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/sun_arc_header.jpeg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
-    },
-    {
-      "id": "CBMilwFBVV95cUxPMk4yM0VXWW5qWmNGZDg2SEM3NmJiV3BHSFMtXzl4U3F0QkxfVHBVTUFhQnVNeGwyRzFrdng0bkcxSldIcE9MbmFDRERVNWtsRHdJcEY1QUs2SWNIQ2x3Z2VTNUFNSjlqS3k1RXRHZ081NzlNRmhScVdKclBFcnYxdkJmRnprX0UxUk90MDk3elNOLWVuencw",
-      "title": "The timeless words of ‘Yes, Virginia’ still resonate today (Editorial) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMk4yM0VXWW5qWmNGZDg2SEM3NmJiV3BHSFMtXzl4U3F0QkxfVHBVTUFhQnVNeGwyRzFrdng0bkcxSldIcE9MbmFDRERVNWtsRHdJcEY1QUs2SWNIQ2x3Z2VTNUFNSjlqS3k1RXRHZ081NzlNRmhScVdKclBFcnYxdkJmRnprX0UxUk90MDk3elNOLWVuencw?oc=5",
-      "summary": "The timeless words of ‘Yes, Virginia’ still resonate today (Editorial) Daily Camera",
-      "publishedAt": "2026-12-25T11:02:57.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
-      "id": "CBMiigFBVV95cUxQYV95bTdHRXJjS2JSdzd0SDdiamF4NHFUWVJZdUJpY1QtSVczT2J4TWtsTXAzQ05iakRYeGZETTE5Ym5Fc0NhRVlIRHI4eEhKMXVkVFJKbTdiMFFwMmVBZGZ0T1hoTko4RWlpX1hsRXE2WElTNG9OYlhMWE1nN0NoVjVCSVhGQ2hNZHc",
-      "title": "ZIP code 71250 Real Estate Market Report - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYV95bTdHRXJjS2JSdzd0SDdiamF4NHFUWVJZdUJpY1QtSVczT2J4TWtsTXAzQ05iakRYeGZETTE5Ym5Fc0NhRVlIRHI4eEhKMXVkVFJKbTdiMFFwMmVBZGZ0T1hoTko4RWlpX1hsRXE2WElTNG9OYlhMWE1nN0NoVjVCSVhGQ2hNZHc?oc=5",
-      "summary": "ZIP code 71250 Real Estate Market Report The Coloradoan",
-      "publishedAt": "2026-12-25T09:58:14.000Z",
+      "id": "CBMirgFBVV95cUxNS2VNZWxUTmwtd05kcnd2Q1BST0hLUHU3TEd0a1BadEduVGY5QzNqT1pVNVRFTGVvVktGVWpQZzJqc1V5N1FWSDZ0SHFSb3pUOWdqb05XRHhUWUV5dkVpVUU1UHk1dlJOcHhVTFFudEZGQzlHX05JU1FXVlh6Mlh4VTN2cFJMU3pIeTFKMWFPekUzOElndDcxWVcybGVwQWdzNlhMQnF3X19lQzNILVE",
+      "title": "Is it too late to claim SpaceX shares for your child? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2VNZWxUTmwtd05kcnd2Q1BST0hLUHU3TEd0a1BadEduVGY5QzNqT1pVNVRFTGVvVktGVWpQZzJqc1V5N1FWSDZ0SHFSb3pUOWdqb05XRHhUWUV5dkVpVUU1UHk1dlJOcHhVTFFudEZGQzlHX05JU1FXVlh6Mlh4VTN2cFJMU3pIeTFKMWFPekUzOElndDcxWVcybGVwQWdzNlhMQnF3X19lQzNILVE?oc=5",
+      "summary": "Is it too late to claim SpaceX shares for your child? The Coloradoan",
+      "publishedAt": "2026-12-24T18:37:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -2214,10 +2214,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-      "title": "At world’s biggest AI conference, all eyes were on automated research",
-      "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-      "summary": "As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can follow",
+      "id": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+      "title": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+      "link": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+      "summary": "New fossils out of Argentina shed light on the origin of dinos",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -2225,26 +2225,37 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=353629",
-      "title": "Ukraine could turn supply robot into grenade-launching vehicle with 1,640-yard firing range",
-      "link": "https://interestingengineering.com/military/ukraine-simba-droid-grenade-launcher-robot",
-      "summary": "Ukraine’s DevDroid has unveiled a new SIMBA unmanned ground vehicle (UGV) variant sporting a 40-mm...",
-      "publishedAt": "2026-12-28T16:00:06.000Z",
-      "imageUrl": "https://www.youtube.com/embed/YEPSB2X7sE8",
+      "id": "https://news.ycombinator.com/item?id=51095312",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 78 # Comments: 15",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353685",
+      "title": "148-MW hybrid energy project combines solar generation with 240-MWh battery storage",
+      "link": "https://interestingengineering.com/energy/sweden-148-mw-solar-battery-ox2",
+      "summary": "Swedish renewable energy firm OX2 has begun work on its first hybrid solar and battery...",
+      "publishedAt": "2026-12-28T18:36:26.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-28-1.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51087429",
-      "title": "OpenSSH 10.7",
-      "link": "https://www.openssh.org/releasenotes.html",
-      "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 367 # Comments: 88",
-      "publishedAt": "2026-12-28T13:41:43.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
+      "id": "https://www.thebrighterside.news/api/preview?id=121749&secret=cM2XMtKpK3Lj&nonce=8e7cb1e8de",
+      "title": "New study uses brain biomarkers to improve depression treatment",
+      "link": "https://www.thebrighterside.news/post/new-study-uses-brain-biomarkers-to-improve-depression-treatment/",
+      "summary": "Study shows brain and behavior markers can improve antidepressant response rates by nearly 67 percent. The post New study uses brain biomarkers to improve depression treatment appeared first on The Brighter Side of News.",
+      "publishedAt": "2026-12-27T19:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/shutterstock_2526019637.jpg?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
     },
     {
       "id": "mxJ9zDttyq6KjFPBpTYidi",
@@ -2258,15 +2269,15 @@
       "category": "science"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=133429&secret=cM2XMtKpK3Lj&nonce=b7d47445a2",
-      "title": "Supermassive Dark Stars may help explain the Universe’s gravitational-wave background",
-      "link": "https://www.thebrighterside.news/post/supermassive-dark-stars-may-help-explain-the-universes-gravitational-wave-background/",
-      "summary": "A new model links hypothetical Dark Star remnants to the low-frequency gravitational-wave background detected through pulsar timing arrays, offering a possible test of the first supermassive black-hole seeds. The post Supermassive Dark Star…",
-      "publishedAt": "2026-12-27T15:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/dark-star-main.png?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
+      "id": "https://nautil.us/?p=1287934",
+      "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
+      "link": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/",
+      "summary": "Hydrodynamics tell another story about its Permian lifestyle The post Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All appeared first on Nautilus.",
+      "publishedAt": "2026-12-27T13:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/imatge-1-diplocaulus-paleoart-Steban-Gomez-Grande-Grande-Grande.png?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
     },
     {
       "id": "https://coloradosun.com/?p=513398",
@@ -2277,6 +2288,17 @@
       "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/Catching-It-Lovely-logo.png?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "CBMiigFBVV95cUxPQ0FUem1RVUFpMkpFUkxHcTNyczNqb0NYT2VGN242OG5aZWhYdkJ5dkYzLS01NGNDaE9lbndMMElWa3JNZTZyV3hxNF93UDZXc3l2a2c3NHNYMTc3Y3NLMDNIYllaZ2I1N3lzVnhwWWY5QmdKR3hVdTRWazc4amtfdDFOYnIxS21kSkE",
+      "title": "Family builds giant 10-foot gingerbread village for senior living community in Louisville - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0FUem1RVUFpMkpFUkxHcTNyczNqb0NYT2VGN242OG5aZWhYdkJ5dkYzLS01NGNDaE9lbndMMElWa3JNZTZyV3hxNF93UDZXc3l2a2c3NHNYMTc3Y3NLMDNIYllaZ2I1N3lzVnhwWWY5QmdKR3hVdTRWazc4amtfdDFOYnIxS21kSkE?oc=5",
+      "summary": "Family builds giant 10-foot gingerbread village for senior living community in Louisville Daily Camera",
+      "publishedAt": "2026-12-25T15:02:35.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -2302,17 +2324,6 @@
       "category": "design"
     },
     {
-      "id": "CBMimgFBVV95cUxPTTNXb0tQaVhiOWhFSmpPUGJBTlNiekRMdEY1a3cwbFFJb01rMVFLYXRFVzVvSl9xZjFycmUySnhJUWJYaDQtc19Qd3RQZEFoRmNYMjZ6b2VQUzhfSHd0ZlV3NDlVOVYtb1ZEVVR3VTdZR3Q5RGJDVVZvTzJ5SFlENU5EMEJvWXdveWhCUXpfNFNVaHhpY1lyNnd3",
-      "title": "Tad Boyle’s principles keeping Iaroslav Niagu on bench for CU Buffs men’s basketball - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTTNXb0tQaVhiOWhFSmpPUGJBTlNiekRMdEY1a3cwbFFJb01rMVFLYXRFVzVvSl9xZjFycmUySnhJUWJYaDQtc19Qd3RQZEFoRmNYMjZ6b2VQUzhfSHd0ZlV3NDlVOVYtb1ZEVVR3VTdZR3Q5RGJDVVZvTzJ5SFlENU5EMEJvWXdveWhCUXpfNFNVaHhpY1lyNnd3?oc=5",
-      "summary": "Tad Boyle’s principles keeping Iaroslav Niagu on bench for CU Buffs men’s basketball Daily Camera",
-      "publishedAt": "2026-12-24T23:02:01.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
       "id": "6b2ab8b20473aa93512923f8",
       "title": "The Blue Nile’s Robert Bell Dies at 74",
       "link": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
@@ -2324,28 +2335,6 @@
       "category": "art"
     },
     {
-      "id": "https://nautil.us/?p=1287909",
-      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
-      "link": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
-      "summary": "“It’s been very AI-light for us” The post A Biologist on Collaborating with Anthropic on the Claude Conjectures appeared first on Nautilus.",
-      "publishedAt": "2026-12-24T20:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2471021995.jpg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
-    },
-    {
-      "id": "CBMirgFBVV95cUxNS2VNZWxUTmwtd05kcnd2Q1BST0hLUHU3TEd0a1BadEduVGY5QzNqT1pVNVRFTGVvVktGVWpQZzJqc1V5N1FWSDZ0SHFSb3pUOWdqb05XRHhUWUV5dkVpVUU1UHk1dlJOcHhVTFFudEZGQzlHX05JU1FXVlh6Mlh4VTN2cFJMU3pIeTFKMWFPekUzOElndDcxWVcybGVwQWdzNlhMQnF3X19lQzNILVE",
-      "title": "Is it too late to claim SpaceX shares for your child? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2VNZWxUTmwtd05kcnd2Q1BST0hLUHU3TEd0a1BadEduVGY5QzNqT1pVNVRFTGVvVktGVWpQZzJqc1V5N1FWSDZ0SHFSb3pUOWdqb05XRHhUWUV5dkVpVUU1UHk1dlJOcHhVTFFudEZGQzlHX05JU1FXVlh6Mlh4VTN2cFJMU3pIeTFKMWFPekUzOElndDcxWVcybGVwQWdzNlhMQnF3X19lQzNILVE?oc=5",
-      "summary": "Is it too late to claim SpaceX shares for your child? The Coloradoan",
-      "publishedAt": "2026-12-24T18:37:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
       "id": "https://www.mindful.org/?p=670616",
       "title": "The Practice of Belonging: How Small Moments of Connection Build Community",
       "link": "https://www.mindful.org/the-practice-of-belonging-how-small-moments-of-connection-build-community/",
@@ -2355,6 +2344,17 @@
       "sourceId": "mindful",
       "sourceName": "Mindful",
       "category": "ideas"
+    },
+    {
+      "id": "CBMixgFBVV95cUxOUHA4ZDJwX0JfbXNvWnpQOTJhS0VYX1ExS09kSXE0T29tME9CQnY0bzBEVHMxekRraS1oT1Fqd0NrZTMxSlI5aEJvMWYwcmNHM0owelVNaS1OcmJ5T3JJVUk2VkdGX0I2WGphMUh4d1hKck9ia3RQeWEtQ0RsamlQOFVjYjI4ZG92YThET01xVm4wdTJRcTBhU3d6TFlJNVlzZV9DM1Y5YWFLTVo1a09nalRhd05qNE5YcVUzRlFKYTFOMWNzcVE",
+      "title": "Fort Collins speed camera enforcement is changing Dec. 25. Here's how - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHA4ZDJwX0JfbXNvWnpQOTJhS0VYX1ExS09kSXE0T29tME9CQnY0bzBEVHMxekRraS1oT1Fqd0NrZTMxSlI5aEJvMWYwcmNHM0owelVNaS1OcmJ5T3JJVUk2VkdGX0I2WGphMUh4d1hKck9ia3RQeWEtQ0RsamlQOFVjYjI4ZG92YThET01xVm4wdTJRcTBhU3d6TFlJNVlzZV9DM1Y5YWFLTVo1a09nalRhd05qNE5YcVUzRlFKYTFOMWNzcVE?oc=5",
+      "summary": "Fort Collins speed camera enforcement is changing Dec. 25. Here's how The Coloradoan",
+      "publishedAt": "2026-12-24T12:02:00.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
+      "category": "local"
     },
     {
       "id": "https://www.dwell.com/article/before-and-after-santa-cruz-mountain-retreat-jamie-chappell-cabin-renovation-d0df2058",
@@ -2423,12 +2423,12 @@
       "category": "ideas"
     },
     {
-      "id": "urn:id:9287",
-      "title": "Afterimages",
-      "link": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "id": "urn:id:9289",
+      "title": "Still attached",
+      "link": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "imageUrl": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&amp;left=0&amp;cropWidth=2656&amp;cropHeight=1494&amp;width=1200&amp;quality=75&amp;format=auto",
+      "imageUrl": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&amp;left=0&amp;cropWidth=2720&amp;cropHeight=1530&amp;width=1200&amp;quality=75&amp;format=auto",
       "sourceId": "psyche",
       "sourceName": "Psyche",
       "category": "ideas"
@@ -2588,10 +2588,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "summary": "Successive governments dropped the ball on vaccination, leaving millions unprotected",
+      "id": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "title": "Outspoken virologist who defended pandemic measures says university fired her",
+      "link": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "summary": "Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -2599,26 +2599,37 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=348006",
-      "title": "Top 7 must-read quantum tech stories of 2026 – Interesting Engineering",
-      "link": "https://interestingengineering.com/science/7-must-read-quantum-stories-2026-interesting-engineering",
-      "summary": "Quantum researchers had a busy year in 2026. They devoted much of their time to...",
-      "publishedAt": "2026-12-28T15:40:59.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/quantum_1.webp",
+      "id": "https://news.ycombinator.com/item?id=51095170",
+      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+      "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 20 # Comments: 0",
+      "publishedAt": "2026-12-28T22:04:21.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353678",
+      "title": "Two students hack Elon Musk’s Starlink dish without touching it, prompt SpaceX to fix flaw",
+      "link": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
+      "summary": "A pair of Austrian undergrads have reportedly uncovered a major security flaw in Elon Musk’s...",
+      "publishedAt": "2026-12-28T16:56:22.000Z",
+      "imageUrl": "https://www.youtube.com/embed/qwNqiyzpu-E",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51087392",
-      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
-      "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
-      "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 22 # Comments: 1",
-      "publishedAt": "2026-12-28T13:38:58.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
+      "id": "https://www.thebrighterside.news/api/preview?id=133095&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
+      "title": "Tiny atomic magnets offer a new path toward controlling qubits",
+      "link": "https://www.thebrighterside.news/post/tiny-atomic-magnets-offer-a-new-path-toward-controlling-qubits/",
+      "summary": "Timed electron pulses synchronize silicon nuclear spins using an internal phase reference, expanding options for quantum control. The post Tiny atomic magnets offer a new path toward controlling qubits appeared first on The Brighter Side of…",
+      "publishedAt": "2026-12-27T17:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/si-1.jpg?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
     },
     {
       "id": "eZKumuGnQS7p66ZgJEUdPD",
@@ -2632,17 +2643,6 @@
       "category": "science"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=133399&secret=cM2XMtKpK3Lj&nonce=b7d47445a2",
-      "title": "Living organisms emit a faint glow that fades after death",
-      "link": "https://www.thebrighterside.news/post/living-organisms-emit-a-faint-glow-that-fades-after-death/",
-      "summary": "University of Calgary researchers found that ultraweak photon emission from mice decreased after death, but the signal is biochemical rather than a visible aura. The post Living organisms emit a faint glow that fades after death appeared fi…",
-      "publishedAt": "2026-12-27T12:51:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/biophotons.png?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
-    },
-    {
       "id": "https://coloradosun.com/?p=513412",
       "title": "On a Douglas County ranch, Laurie Marr Wasmund soaked up family history",
       "link": "https://coloradosun.com/2026/12/27/sunlit-laurie-marr-wasmund-catching-it-lovely/",
@@ -2651,6 +2651,28 @@
       "imageUrl": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/Wasmund-logo.png?fit=1024%2C683&amp;ssl=1",
       "sourceId": "colorado-sun",
       "sourceName": "The Colorado Sun",
+      "category": "local"
+    },
+    {
+      "id": "https://nautil.us/?p=1287874",
+      "title": "750-Year-Old Key Lime Found in Ancient Cave",
+      "link": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
+      "summary": "Key limes aren’t from the Florida Keys The post 750-Year-Old Key Lime Found in Ancient Cave appeared first on Nautilus.",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "CBMilwFBVV95cUxPMk4yM0VXWW5qWmNGZDg2SEM3NmJiV3BHSFMtXzl4U3F0QkxfVHBVTUFhQnVNeGwyRzFrdng0bkcxSldIcE9MbmFDRERVNWtsRHdJcEY1QUs2SWNIQ2x3Z2VTNUFNSjlqS3k1RXRHZ081NzlNRmhScVdKclBFcnYxdkJmRnprX0UxUk90MDk3elNOLWVuencw",
+      "title": "The timeless words of ‘Yes, Virginia’ still resonate today (Editorial) - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMk4yM0VXWW5qWmNGZDg2SEM3NmJiV3BHSFMtXzl4U3F0QkxfVHBVTUFhQnVNeGwyRzFrdng0bkcxSldIcE9MbmFDRERVNWtsRHdJcEY1QUs2SWNIQ2x3Z2VTNUFNSjlqS3k1RXRHZ081NzlNRmhScVdKclBFcnYxdkJmRnprX0UxUk90MDk3elNOLWVuencw?oc=5",
+      "summary": "The timeless words of ‘Yes, Virginia’ still resonate today (Editorial) Daily Camera",
+      "publishedAt": "2026-12-25T11:02:57.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -2676,17 +2698,6 @@
       "category": "art"
     },
     {
-      "id": "https://nautil.us/?p=1287906",
-      "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
-      "link": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906/",
-      "summary": "They paint the ultimate portrait in flexible evolution The post How Leg Feathers in Birds Have Come and Gone Since the Jurassic appeared first on Nautilus.",
-      "publishedAt": "2026-12-24T19:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2573774889.jpg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
-    },
-    {
       "id": "https://leibal.com/?p=188273",
       "title": "Dutch Barn Cornwall",
       "link": "https://leibal.com/interiors/dutch-barn-cornwall/",
@@ -2698,25 +2709,14 @@
       "category": "design"
     },
     {
-      "id": "CBMixgFBVV95cUxOUHA4ZDJwX0JfbXNvWnpQOTJhS0VYX1ExS09kSXE0T29tME9CQnY0bzBEVHMxekRraS1oT1Fqd0NrZTMxSlI5aEJvMWYwcmNHM0owelVNaS1OcmJ5T3JJVUk2VkdGX0I2WGphMUh4d1hKck9ia3RQeWEtQ0RsamlQOFVjYjI4ZG92YThET01xVm4wdTJRcTBhU3d6TFlJNVlzZV9DM1Y5YWFLTVo1a09nalRhd05qNE5YcVUzRlFKYTFOMWNzcVE",
-      "title": "Fort Collins speed camera enforcement is changing Dec. 25. Here's how - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHA4ZDJwX0JfbXNvWnpQOTJhS0VYX1ExS09kSXE0T29tME9CQnY0bzBEVHMxekRraS1oT1Fqd0NrZTMxSlI5aEJvMWYwcmNHM0owelVNaS1OcmJ5T3JJVUk2VkdGX0I2WGphMUh4d1hKck9ia3RQeWEtQ0RsamlQOFVjYjI4ZG92YThET01xVm4wdTJRcTBhU3d6TFlJNVlzZV9DM1Y5YWFLTVo1a09nalRhd05qNE5YcVUzRlFKYTFOMWNzcVE?oc=5",
-      "summary": "Fort Collins speed camera enforcement is changing Dec. 25. Here's how The Coloradoan",
-      "publishedAt": "2026-12-24T12:02:00.000Z",
+      "id": "CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W",
+      "title": "Fort Collins-area restaurant inspections: 3 require reinspection - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W?oc=5",
+      "summary": "Fort Collins-area restaurant inspections: 3 require reinspection The Coloradoan",
+      "publishedAt": "2026-12-24T12:01:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
-      "id": "CBMikgFBVV95cUxPZjRrVkJXUVdyYXFBa3dvZC0ycEJkUVJ5M1RjbEZucDdNb2cxajh1eTIwYVE3dU9wY0poM2thMF9scU9sczZHRzNBZjlLejIwNWhrM2hETDBBNGx6eE9uOHhhbkF5dHZ2OHRDbGVHOU5FQWxMbmVTMVVBdUh5dVU0dXhneGdKOE1pLXVmc1dnWmx1dw",
-      "title": "Mountain bikers will always demand more trails; re-evaluate Central Park makeover; CU has great coaches (Letters) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZjRrVkJXUVdyYXFBa3dvZC0ycEJkUVJ5M1RjbEZucDdNb2cxajh1eTIwYVE3dU9wY0poM2thMF9scU9sczZHRzNBZjlLejIwNWhrM2hETDBBNGx6eE9uOHhhbkF5dHZ2OHRDbGVHOU5FQWxMbmVTMVVBdUh5dVU0dXhneGdKOE1pLXVmc1dnWmx1dw?oc=5",
-      "summary": "Mountain bikers will always demand more trails; re-evaluate Central Park makeover; CU has great coaches (Letters) Daily Camera",
-      "publishedAt": "2026-12-24T11:04:21.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -2775,12 +2775,12 @@
       "category": "ideas"
     },
     {
-      "id": "urn:id:9289",
-      "title": "Still attached",
-      "link": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+      "id": "urn:id:9287",
+      "title": "Afterimages",
+      "link": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "imageUrl": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&amp;left=0&amp;cropWidth=2720&amp;cropHeight=1530&amp;width=1200&amp;quality=75&amp;format=auto",
+      "imageUrl": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&amp;left=0&amp;cropWidth=2656&amp;cropHeight=1494&amp;width=1200&amp;quality=75&amp;format=auto",
       "sourceId": "psyche",
       "sourceName": "Psyche",
       "category": "ideas"
@@ -2962,10 +2962,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "title": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "link": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "summary": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
+      "id": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "title": "At world’s biggest AI conference, all eyes were on automated research",
+      "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "summary": "As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can follow",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -2973,26 +2973,37 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=353521",
-      "title": "China sends first energy storage battery cabinets by rail in Middle East export trial",
-      "link": "https://interestingengineering.com/transportation/china-begins-rail-trial-with-battery-storage",
-      "summary": "China’s first trial rail shipment of its lithium-ion battery energy storage cabinets was dispatched on...",
-      "publishedAt": "2026-12-28T15:03:30.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Rail-shipment.jpg",
+      "id": "https://news.ycombinator.com/item?id=51094636",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "link": "https://github.com/facebookresearch/stem-fission",
+      "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous se…",
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "imageUrl": null,
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "tech"
+    },
+    {
+      "id": "https://interestingengineering.com/?p=353692",
+      "title": "New tool shows how water molecules are rearranged at the atomic level with voltage",
+      "link": "https://interestingengineering.com/science/water-reshaped-electrified-surface",
+      "summary": "TRECI, a new tool developed by researchers at the Politecnico di Torino and the Italian...",
+      "publishedAt": "2026-12-28T16:30:14.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Water-near-electrode.jpg",
       "sourceId": "interesting-engineering",
       "sourceName": "Interesting Engineering",
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51086990",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 179 # Comments: 24",
-      "publishedAt": "2026-12-28T13:07:00.000Z",
-      "imageUrl": null,
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "tech"
+      "id": "https://www.thebrighterside.news/api/preview?id=133429&secret=cM2XMtKpK3Lj&nonce=b7d47445a2",
+      "title": "Supermassive Dark Stars may help explain the Universe’s gravitational-wave background",
+      "link": "https://www.thebrighterside.news/post/supermassive-dark-stars-may-help-explain-the-universes-gravitational-wave-background/",
+      "summary": "A new model links hypothetical Dark Star remnants to the low-frequency gravitational-wave background detected through pulsar timing arrays, offering a possible test of the first supermassive black-hole seeds. The post Supermassive Dark Star…",
+      "publishedAt": "2026-12-27T15:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/dark-star-main.png?auto=webp",
+      "sourceId": "brighter-side",
+      "sourceName": "The Brighter Side of News",
+      "category": "general"
     },
     {
       "id": "daLXqi6umtPXxtRhGoowU4",
@@ -3017,15 +3028,26 @@
       "category": "local"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=131235&secret=cM2XMtKpK3Lj&nonce=616ce88ef1",
-      "title": "The human intestine inspires a new approach to bacteria-powered batteries",
-      "link": "https://www.thebrighterside.news/post/the-human-intestine-inspires-a-new-approach-to-bacteria-powered-batteries/",
-      "summary": "An intestine-inspired bacteria-powered battery produces 8.3 times more power per unit of volume and could help monitor wastewater. The post The human intestine inspires a new approach to bacteria-powered batteries appeared first on The Brig…",
-      "publishedAt": "2026-12-26T21:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/in-1.jpg?auto=webp",
-      "sourceId": "brighter-side",
-      "sourceName": "The Brighter Side of News",
-      "category": "general"
+      "id": "https://nautil.us/?p=1287912",
+      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
+      "summary": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy The post Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn appeared first on Nautilus.",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
+      "id": "CBMimgFBVV95cUxPTTNXb0tQaVhiOWhFSmpPUGJBTlNiekRMdEY1a3cwbFFJb01rMVFLYXRFVzVvSl9xZjFycmUySnhJUWJYaDQtc19Qd3RQZEFoRmNYMjZ6b2VQUzhfSHd0ZlV3NDlVOVYtb1ZEVVR3VTdZR3Q5RGJDVVZvTzJ5SFlENU5EMEJvWXdveWhCUXpfNFNVaHhpY1lyNnd3",
+      "title": "Tad Boyle’s principles keeping Iaroslav Niagu on bench for CU Buffs men’s basketball - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTTNXb0tQaVhiOWhFSmpPUGJBTlNiekRMdEY1a3cwbFFJb01rMVFLYXRFVzVvSl9xZjFycmUySnhJUWJYaDQtc19Qd3RQZEFoRmNYMjZ6b2VQUzhfSHd0ZlV3NDlVOVYtb1ZEVVR3VTdZR3Q5RGJDVVZvTzJ5SFlENU5EMEJvWXdveWhCUXpfNFNVaHhpY1lyNnd3?oc=5",
+      "summary": "Tad Boyle’s principles keeping Iaroslav Niagu on bench for CU Buffs men’s basketball Daily Camera",
+      "publishedAt": "2026-12-24T23:02:01.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
     },
     {
       "id": "6b2d4cc6cbcfaa2cfce6865b",
@@ -3039,28 +3061,6 @@
       "category": "art"
     },
     {
-      "id": "https://nautil.us/?p=1287892",
-      "title": "These Are the Best Nature Photos of 2026",
-      "link": "https://nautil.us/these-are-the-best-nature-photos-of-2026-1287892/",
-      "summary": "Nothing ever beats natural beauty The post These Are the Best Nature Photos of 2026 appeared first on Nautilus.",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Best_Nature_Photography_Header.jpeg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
-    },
-    {
-      "id": "CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W",
-      "title": "Fort Collins-area restaurant inspections: 3 require reinspection - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUVRSVhVZm5uS3Q1MlpmdWx1T3J4SFRUMmhXT21wQm80N09KYkJHS1hGRUxlTkQ2b0pyX3Y1Z0N6RmhEQlFjUllhRWdUd2xEMGdqY19jdS0wU1lwVmRyWmdVemI2a2h5Ty1ObFJzeHBkdGR4R0JLeFk0MlM0ejJFWk1LSExSY2YyQllGd0ZRWHZ0UUkzNnE5UTJQNFFubGludXNiNDBCQWJCd2p2N1Z0b1JsZDktNVZzMUo0dTUwTS02c2JJYnkzZHRHb01PSy1W?oc=5",
-      "summary": "Fort Collins-area restaurant inspections: 3 require reinspection The Coloradoan",
-      "publishedAt": "2026-12-24T12:01:00.000Z",
-      "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
-      "category": "local"
-    },
-    {
       "id": "https://leibal.com/?p=188229",
       "title": "Agathe’s Farmhouse",
       "link": "https://leibal.com/interiors/agathes-farmhouse/",
@@ -3072,17 +3072,6 @@
       "category": "design"
     },
     {
-      "id": "CBMijAFBVV95cUxPZjM1RU5KTFpZUkI5WWxUZldtOC1NajBiVk9wOE9XZF9NRU9Day1OMm1JdzFGTGVmWHVtZzdaQncyN1h0aVN2YTcyVVZGOFVvd2FSR3lWVUpHNUJMLTlPTkhYLXZSNnpOQUFoQlN3UGNqX2dpbTd1YzB5OF9BN1FZcWJkdXItTFo2UEdvRA",
-      "title": "Deadly measles has returned because of RFK Jr. and Trump (Editorial) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjM1RU5KTFpZUkI5WWxUZldtOC1NajBiVk9wOE9XZF9NRU9Day1OMm1JdzFGTGVmWHVtZzdaQncyN1h0aVN2YTcyVVZGOFVvd2FSR3lWVUpHNUJMLTlPTkhYLXZSNnpOQUFoQlN3UGNqX2dpbTd1YzB5OF9BN1FZcWJkdXItTFo2UEdvRA?oc=5",
-      "summary": "Deadly measles has returned because of RFK Jr. and Trump (Editorial) Daily Camera",
-      "publishedAt": "2026-12-24T11:03:55.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
-    },
-    {
       "id": "CBMi-gFBVV95cUxOdG9Zd0syYndLZkhPNkg2ZUtVcUtzQklLdnRjMkFDbmZBdllTSWdFSWs0YVg1MmdsSEI5M2lkbk80NU5qa0pHRTdPMkRMazUxYVBpZXJaN29MMENTLWcxbFd0eUFUeWYzOThrYVhlbWVERW9LV01zRFEzWFhHQkNDS0VQYzZJS0dqV0tPeHd5QjJFWE84M1VFOU0tU2h1TFFnV0FCek4tamtJek5fN2Y4amNXbEtLdG9HWU1fV191RnB6YUtDSS1WZFlaWkdmdURSWkdBNDdfZ0luZTc0WGZiNXlLczZzTjAyTEVjNEl6bXB3dGFDVUFnWjVB",
       "title": "State investigates 4 complaints amid Red River holiday rental cancellations - The Taos News",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdG9Zd0syYndLZkhPNkg2ZUtVcUtzQklLdnRjMkFDbmZBdllTSWdFSWs0YVg1MmdsSEI5M2lkbk80NU5qa0pHRTdPMkRMazUxYVBpZXJaN29MMENTLWcxbFd0eUFUeWYzOThrYVhlbWVERW9LV01zRFEzWFhHQkNDS0VQYzZJS0dqV0tPeHd5QjJFWE84M1VFOU0tU2h1TFFnV0FCek4tamtJek5fN2Y4amNXbEtLdG9HWU1fV191RnB6YUtDSS1WZFlaWkdmdURSWkdBNDdfZ0luZTc0WGZiNXlLczZzTjAyTEVjNEl6bXB3dGFDVUFnWjVB?oc=5",
@@ -3091,6 +3080,17 @@
       "imageUrl": null,
       "sourceId": "taos-news",
       "sourceName": "Taos News",
+      "category": "local"
+    },
+    {
+      "id": "CBMizAFBVV95cUxPX2lVS1ZzeE05Y1ZLakllUVFIZ19oQ3N6RTA4bjJsMEI5bGRHTG5QT2Z2VTg3OThxYmkzRGx6dUdYcXY5V2R2MERUYUs0Mm5VcmQ5S3gzZFdMbng0WGFma0FMWnZfZkJqNFlmSkJKaUZad0htUnFtdWpPWm1sSXkyZVREdUxTcVBxVzJQZWdEQWtVRkQ0a1p1U2VTcGUzUWJIZkM5SEY2a3VFV2JYbnlDNnJmT1A2U3NpYThGSHR1NFF4dXNpc18wdENXU0U",
+      "title": "Loveland RV fire spreads to adjacent homes and sends one to hospital - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2lVS1ZzeE05Y1ZLakllUVFIZ19oQ3N6RTA4bjJsMEI5bGRHTG5QT2Z2VTg3OThxYmkzRGx6dUdYcXY5V2R2MERUYUs0Mm5VcmQ5S3gzZFdMbng0WGFma0FMWnZfZkJqNFlmSkJKaUZad0htUnFtdWpPWm1sSXkyZVREdUxTcVBxVzJQZWdEQWtVRkQ0a1p1U2VTcGUzUWJIZkM5SEY2a3VFV2JYbnlDNnJmT1A2U3NpYThGSHR1NFF4dXNpc18wdENXU0U?oc=5",
+      "summary": "Loveland RV fire spreads to adjacent homes and sends one to hospital The Coloradoan",
+      "publishedAt": "2026-12-23T23:17:02.000Z",
+      "imageUrl": null,
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -3336,10 +3336,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "title": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "link": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "summary": "Kids at risk of severe speech and cognitive impairments can show brain differences as early as age 1",
+      "id": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "summary": "Successive governments dropped the ball on vaccination, leaving millions unprotected",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -3347,34 +3347,34 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=349586",
-      "title": "Top 7 must-read wind power technology stories of 2026 – Interesting Engineering",
-      "link": "https://interestingengineering.com/energy/must-read-wind-power-technology-stories",
-      "summary": "Wind energy pushed well beyond the familiar image of ever-larger turbines spinning on land or...",
-      "publishedAt": "2026-12-28T14:50:47.000Z",
-      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/1_34ee36.jpg",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=51086720",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 123 # Comments: 33",
-      "publishedAt": "2026-12-28T12:43:26.000Z",
+      "id": "https://news.ycombinator.com/item?id=51093899",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 405 # Comments: 83",
+      "publishedAt": "2026-12-28T20:39:57.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=133236&secret=cM2XMtKpK3Lj&nonce=4faac247fc",
-      "title": "Ancient toolmaking offers new clues to how the brain develops specialized skills",
-      "link": "https://www.thebrighterside.news/post/ancient-toolmaking-offers-new-clues-to-how-the-brain-develops-specialized-skills/",
-      "summary": "Handaxe training reveals shifts in brain pathways linked to language, supporting specialization through practice, not proof of evolution. The post Ancient toolmaking offers new clues to how the brain develops specialized skills appeared fir…",
-      "publishedAt": "2026-12-26T19:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/st-1.jpg?auto=webp",
+      "id": "https://interestingengineering.com/?p=353623",
+      "title": "China’s quantum lens models 10,000 photons with 73% fidelity in computer simulations",
+      "link": "https://interestingengineering.com/science/china-lens-10000-photon-quantum-states",
+      "summary": "Chinese physicists have developed a lens-like method that could be used to prepare quantum states...",
+      "publishedAt": "2026-12-28T16:18:11.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/21PML008_blueLight.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=133399&secret=cM2XMtKpK3Lj&nonce=b7d47445a2",
+      "title": "Living organisms emit a faint glow that fades after death",
+      "link": "https://www.thebrighterside.news/post/living-organisms-emit-a-faint-glow-that-fades-after-death/",
+      "summary": "University of Calgary researchers found that ultraweak photon emission from mice decreased after death, but the signal is biochemical rather than a visible aura. The post Living organisms emit a faint glow that fades after death appeared fi…",
+      "publishedAt": "2026-12-27T12:51:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/biophotons.png?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -3391,6 +3391,17 @@
       "category": "science"
     },
     {
+      "id": "https://nautil.us/?p=1287922",
+      "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+      "link": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
+      "summary": "A success story for conservationists The post The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera appeared first on Nautilus.",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/white_panda_header.jpeg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
       "id": "https://coloradosun.com/?p=513710",
       "title": "A Colorado family is raising reindeer like pets, and the waitlist to visit them is in the thousands",
       "link": "https://coloradosun.com/2026/12/25/reindeer-farm-loveland-caribou/",
@@ -3402,22 +3413,22 @@
       "category": "local"
     },
     {
-      "id": "CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw",
-      "title": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw?oc=5",
-      "summary": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder Daily Camera",
-      "publishedAt": "2026-12-24T00:59:21.000Z",
+      "id": "CBMiggFBVV95cUxNVExuZU9aYi05TmVEc0h4eXdyQlBQUDYwRlZrLUhBX1pHcjZrN3lfSUVCTFNISDZ4T1hqTm1kMkVoUWg5aV81NW93d2duYU1uMmRBNHZ6dFM5a0FpdUR3Y1EtMzVvaHRGZWZWZTdCR1RxNnJDT0NpT3p4QnQzX3JEZVB3",
+      "title": "Boulder’s Tangerine to close its doors after over 15 years of serving brunch - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVExuZU9aYi05TmVEc0h4eXdyQlBQUDYwRlZrLUhBX1pHcjZrN3lfSUVCTFNISDZ4T1hqTm1kMkVoUWg5aV81NW93d2duYU1uMmRBNHZ6dFM5a0FpdUR3Y1EtMzVvaHRGZWZWZTdCR1RxNnJDT0NpT3p4QnQzX3JEZVB3?oc=5",
+      "summary": "Boulder’s Tangerine to close its doors after over 15 years of serving brunch Daily Camera",
+      "publishedAt": "2026-12-24T22:48:17.000Z",
       "imageUrl": null,
       "sourceId": "daily-camera",
       "sourceName": "Daily Camera",
       "category": "local"
     },
     {
-      "id": "CBMizAFBVV95cUxPX2lVS1ZzeE05Y1ZLakllUVFIZ19oQ3N6RTA4bjJsMEI5bGRHTG5QT2Z2VTg3OThxYmkzRGx6dUdYcXY5V2R2MERUYUs0Mm5VcmQ5S3gzZFdMbng0WGFma0FMWnZfZkJqNFlmSkJKaUZad0htUnFtdWpPWm1sSXkyZVREdUxTcVBxVzJQZWdEQWtVRkQ0a1p1U2VTcGUzUWJIZkM5SEY2a3VFV2JYbnlDNnJmT1A2U3NpYThGSHR1NFF4dXNpc18wdENXU0U",
-      "title": "Loveland RV fire spreads to adjacent homes and sends one to hospital - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2lVS1ZzeE05Y1ZLakllUVFIZ19oQ3N6RTA4bjJsMEI5bGRHTG5QT2Z2VTg3OThxYmkzRGx6dUdYcXY5V2R2MERUYUs0Mm5VcmQ5S3gzZFdMbng0WGFma0FMWnZfZkJqNFlmSkJKaUZad0htUnFtdWpPWm1sSXkyZVREdUxTcVBxVzJQZWdEQWtVRkQ0a1p1U2VTcGUzUWJIZkM5SEY2a3VFV2JYbnlDNnJmT1A2U3NpYThGSHR1NFF4dXNpc18wdENXU0U?oc=5",
-      "summary": "Loveland RV fire spreads to adjacent homes and sends one to hospital The Coloradoan",
-      "publishedAt": "2026-12-23T23:17:02.000Z",
+      "id": "CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00",
+      "title": "Loveland RV explosion kills dog, hospitalizes 1 person - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00?oc=5",
+      "summary": "Loveland RV explosion kills dog, hospitalizes 1 person The Coloradoan",
+      "publishedAt": "2026-12-23T22:54:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -3444,17 +3455,6 @@
       "sourceId": "pitchfork",
       "sourceName": "Pitchfork",
       "category": "art"
-    },
-    {
-      "id": "https://nautil.us/?p=1287883",
-      "title": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
-      "link": "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883/",
-      "summary": "Meet Willard The post This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex appeared first on Nautilus.",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Screenshot-2026-12-23-at-3.06.05-PM.png?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
     },
     {
       "id": "https://www.dwell.com/article/how-they-pulled-it-off-healing-aging-in-place-design-187a5766",
@@ -3710,10 +3710,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/security-camera-captures-quake-splitting-earth",
-      "title": "Security camera captures quake splitting the earth",
-      "link": "https://www.science.org/content/article/security-camera-captures-quake-splitting-earth",
-      "summary": "Unprecedented footage sheds light on geophysics behind massive temblor that struck Japan this summer",
+      "id": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "title": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "link": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "summary": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -3721,34 +3721,34 @@
       "category": "science"
     },
     {
-      "id": "https://interestingengineering.com/?p=353470",
-      "title": "Germany switches on 11.2 MW solar farm the size of 260 NBA basketball courts",
-      "link": "https://interestingengineering.com/energy/germany-switches-on-solar-farm",
-      "summary": "A new 11.2-megawatt (MW) solar plant with ground-mounted photovoltaic (PV) panels, covering an area equivalent...",
-      "publishedAt": "2026-12-28T14:32:09.000Z",
-      "imageUrl": "https://www.youtube.com/embed/baPyXxP_myc",
-      "sourceId": "interesting-engineering",
-      "sourceName": "Interesting Engineering",
-      "category": "science"
-    },
-    {
-      "id": "https://news.ycombinator.com/item?id=51086663",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "link": "https://somebodygpt.com/",
-      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 327 # Comments: 152",
-      "publishedAt": "2026-12-28T12:39:41.000Z",
+      "id": "https://news.ycombinator.com/item?id=51093851",
+      "title": "Check if Claude's trojan ran on your device",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 682 # Comments: 228",
+      "publishedAt": "2026-12-28T20:36:56.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
       "category": "tech"
     },
     {
-      "id": "https://www.thebrighterside.news/api/preview?id=133361&secret=cM2XMtKpK3Lj&nonce=b7d47445a2",
-      "title": "Scientists use an electron beam to write on fibers 100x thinner than a strand of hair",
-      "link": "https://www.thebrighterside.news/post/scientists-use-an-electron-beam-to-write-on-fibers-100x-thinner-than-a-strand-of-hair/",
-      "summary": "Tokyo researchers used an electron beam to write light-emitting patterns onto optical nanofibers, but reliable single emitters remain a future goal. The post Scientists use an electron beam to write on fibers 100x thinner than a strand of h…",
-      "publishedAt": "2026-12-26T17:07:00.000Z",
-      "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/TUS-1.png?auto=webp",
+      "id": "https://interestingengineering.com/?p=353431",
+      "title": "Chinese firm tests rocket-catching arms for 100-metric-ton rockets in 100-day trial",
+      "link": "https://interestingengineering.com/space/astronstone-rocket-catching-technology-weight-costs",
+      "summary": "Chinese commercial space company Astronstone, also known as Beijing Uishi Space Technology Co Ltd, has...",
+      "publishedAt": "2026-12-28T16:15:28.000Z",
+      "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-26-1.jpg",
+      "sourceId": "interesting-engineering",
+      "sourceName": "Interesting Engineering",
+      "category": "science"
+    },
+    {
+      "id": "https://www.thebrighterside.news/api/preview?id=131235&secret=cM2XMtKpK3Lj&nonce=616ce88ef1",
+      "title": "The human intestine inspires a new approach to bacteria-powered batteries",
+      "link": "https://www.thebrighterside.news/post/the-human-intestine-inspires-a-new-approach-to-bacteria-powered-batteries/",
+      "summary": "An intestine-inspired bacteria-powered battery produces 8.3 times more power per unit of volume and could help monitor wastewater. The post The human intestine inspires a new approach to bacteria-powered batteries appeared first on The Brig…",
+      "publishedAt": "2026-12-26T21:07:00.000Z",
+      "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/in-1.jpg?auto=webp",
       "sourceId": "brighter-side",
       "sourceName": "The Brighter Side of News",
       "category": "general"
@@ -3765,6 +3765,17 @@
       "category": "science"
     },
     {
+      "id": "https://nautil.us/?p=1287917",
+      "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
+      "link": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917/",
+      "summary": "The flow of the seasons The post Watch the Drift of the Sun’s Arc Over a Full Year appeared first on Nautilus.",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/sun_arc_header.jpeg?w=564",
+      "sourceId": "nautilus",
+      "sourceName": "Nautilus",
+      "category": "science"
+    },
+    {
       "id": "https://coloradosun.com/?p=513117",
       "title": "Boebert heads to the exit, disappointed but with no regrets",
       "link": "https://coloradosun.com/2026/12/25/boebert-heads-to-the-exit-with-no-regrets/",
@@ -3776,14 +3787,14 @@
       "category": "local"
     },
     {
-      "id": "CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00",
-      "title": "Loveland RV explosion kills dog, hospitalizes 1 person - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUs0d3AxUXhRcHVobVlBM1BtNmo4aFJtdmw5ODc0YkdIOTg4YmlPcEJKeTMtS3htYTVMMWEtZnBoa0dtMDdmblprVlM3UEVkeDkxY2FqWXVPOVhJcW1oWXp4emFBaldPWVBuVFFZVEh1OTJTVzF5cXhUX0g4OU13dlozS3IxcGdBNUg5bmd6U2d0NHBRc3pDU2g2OGJwaGp5dFJQMnJJYWpsclE2SnpsR1JORmxLckxTdVJSeS1GQ3d0M00?oc=5",
-      "summary": "Loveland RV explosion kills dog, hospitalizes 1 person The Coloradoan",
-      "publishedAt": "2026-12-23T22:54:00.000Z",
+      "id": "CBMikgFBVV95cUxPZjRrVkJXUVdyYXFBa3dvZC0ycEJkUVJ5M1RjbEZucDdNb2cxajh1eTIwYVE3dU9wY0poM2thMF9scU9sczZHRzNBZjlLejIwNWhrM2hETDBBNGx6eE9uOHhhbkF5dHZ2OHRDbGVHOU5FQWxMbmVTMVVBdUh5dVU0dXhneGdKOE1pLXVmc1dnWmx1dw",
+      "title": "Mountain bikers will always demand more trails; re-evaluate Central Park makeover; CU has great coaches (Letters) - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZjRrVkJXUVdyYXFBa3dvZC0ycEJkUVJ5M1RjbEZucDdNb2cxajh1eTIwYVE3dU9wY0poM2thMF9scU9sczZHRzNBZjlLejIwNWhrM2hETDBBNGx6eE9uOHhhbkF5dHZ2OHRDbGVHOU5FQWxMbmVTMVVBdUh5dVU0dXhneGdKOE1pLXVmc1dnWmx1dw?oc=5",
+      "summary": "Mountain bikers will always demand more trails; re-evaluate Central Park makeover; CU has great coaches (Letters) Daily Camera",
+      "publishedAt": "2026-12-24T11:04:21.000Z",
       "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -3798,25 +3809,14 @@
       "category": "local"
     },
     {
-      "id": "https://nautil.us/?p=1287880",
-      "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
-      "link": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880/",
-      "summary": "It all comes down to nociception The post Can Monitoring Sweating Help Fine-Tune Anesthesia? appeared first on Nautilus.",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Skin-conductance-monitoring_photo-Margareta-G.-Kubista.jpg?w=564",
-      "sourceId": "nautilus",
-      "sourceName": "Nautilus",
-      "category": "science"
-    },
-    {
-      "id": "CBMihAFBVV95cUxNR3hMQWJ2LU5GU3VNX0pfc1hOVkVMNE9PeG5ZT0JCNDVRT3hCTHJZc0kyejFQNDlEWDVjOWlESEUtTEJWZEJTeHZ6bTZhakwxYUQ3bEUwcmhyWTdzOGllbEtJNW4zMXVLVHh6ZTl5UVVvVGFUUVhJemQ2VjAwSDVaQ2VQVlM",
-      "title": "Trump administration investigating 3 housing programs at CU Boulder - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3hMQWJ2LU5GU3VNX0pfc1hOVkVMNE9PeG5ZT0JCNDVRT3hCTHJZc0kyejFQNDlEWDVjOWlESEUtTEJWZEJTeHZ6bTZhakwxYUQ3bEUwcmhyWTdzOGllbEtJNW4zMXVLVHh6ZTl5UVVvVGFUUVhJemQ2VjAwSDVaQ2VQVlM?oc=5",
-      "summary": "Trump administration investigating 3 housing programs at CU Boulder Daily Camera",
-      "publishedAt": "2026-12-23T19:07:55.000Z",
+      "id": "CBMiqwFBVV95cUxQMFFWQ0UxeWp6MUdYLVhIOVBMQkE2V2dFbFREVWZTUGVYaFd0VFluaGk2WldLQTdld3drZUxsam9HNFI5ekhpLVFJaEc4TS12SVY1R3l6blZ0SFFVWXowMmpzTWI1SW9wb3MtZTBpSk5aX2JER1pLX1gzS0ZiOHVfZ2RURGtzT1JtRVZLc1ZCZzZwS0NVVzRYRG9iT3hVSU00WTdjYTZlbnBMbTQ",
+      "title": "Want a greeting from Lauren Boebert? Former congresswoman now on Cameo - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFFWQ0UxeWp6MUdYLVhIOVBMQkE2V2dFbFREVWZTUGVYaFd0VFluaGk2WldLQTdld3drZUxsam9HNFI5ekhpLVFJaEc4TS12SVY1R3l6blZ0SFFVWXowMmpzTWI1SW9wb3MtZTBpSk5aX2JER1pLX1gzS0ZiOHVfZ2RURGtzT1JtRVZLc1ZCZzZwS0NVVzRYRG9iT3hVSU00WTdjYTZlbnBMbTQ?oc=5",
+      "summary": "Want a greeting from Lauren Boebert? Former congresswoman now on Cameo The Coloradoan",
+      "publishedAt": "2026-12-23T22:06:00.000Z",
       "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -4084,10 +4084,10 @@
       "category": "design"
     },
     {
-      "id": "https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too",
-      "title": "Move over, oysters: Nautiluses can make pearls, too",
-      "link": "https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too",
-      "summary": "Crime scene techniques confirm long-standing rumors that the world’s only shelled cephalopod can create pearls",
+      "id": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "title": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+      "link": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "summary": "Kids at risk of severe speech and cognitive impairments can show brain differences as early as age 1",
       "publishedAt": null,
       "imageUrl": null,
       "sourceId": "science-aaas",
@@ -4095,11 +4095,11 @@
       "category": "science"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51086611",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1139 # Comments: 367",
-      "publishedAt": "2026-12-28T12:36:17.000Z",
+      "id": "https://news.ycombinator.com/item?id=51093845",
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "summary": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 48 # Comments: 10",
+      "publishedAt": "2026-12-28T20:36:38.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4117,14 +4117,14 @@
       "category": "science"
     },
     {
-      "id": "CBMiqwFBVV95cUxQMFFWQ0UxeWp6MUdYLVhIOVBMQkE2V2dFbFREVWZTUGVYaFd0VFluaGk2WldLQTdld3drZUxsam9HNFI5ekhpLVFJaEc4TS12SVY1R3l6blZ0SFFVWXowMmpzTWI1SW9wb3MtZTBpSk5aX2JER1pLX1gzS0ZiOHVfZ2RURGtzT1JtRVZLc1ZCZzZwS0NVVzRYRG9iT3hVSU00WTdjYTZlbnBMbTQ",
-      "title": "Want a greeting from Lauren Boebert? Former congresswoman now on Cameo - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFFWQ0UxeWp6MUdYLVhIOVBMQkE2V2dFbFREVWZTUGVYaFd0VFluaGk2WldLQTdld3drZUxsam9HNFI5ekhpLVFJaEc4TS12SVY1R3l6blZ0SFFVWXowMmpzTWI1SW9wb3MtZTBpSk5aX2JER1pLX1gzS0ZiOHVfZ2RURGtzT1JtRVZLc1ZCZzZwS0NVVzRYRG9iT3hVSU00WTdjYTZlbnBMbTQ?oc=5",
-      "summary": "Want a greeting from Lauren Boebert? Former congresswoman now on Cameo The Coloradoan",
-      "publishedAt": "2026-12-23T22:06:00.000Z",
+      "id": "CBMijAFBVV95cUxPZjM1RU5KTFpZUkI5WWxUZldtOC1NajBiVk9wOE9XZF9NRU9Day1OMm1JdzFGTGVmWHVtZzdaQncyN1h0aVN2YTcyVVZGOFVvd2FSR3lWVUpHNUJMLTlPTkhYLXZSNnpOQUFoQlN3UGNqX2dpbTd1YzB5OF9BN1FZcWJkdXItTFo2UEdvRA",
+      "title": "Deadly measles has returned because of RFK Jr. and Trump (Editorial) - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjM1RU5KTFpZUkI5WWxUZldtOC1NajBiVk9wOE9XZF9NRU9Day1OMm1JdzFGTGVmWHVtZzdaQncyN1h0aVN2YTcyVVZGOFVvd2FSR3lWVUpHNUJMLTlPTkhYLXZSNnpOQUFoQlN3UGNqX2dpbTd1YzB5OF9BN1FZcWJkdXItTFo2UEdvRA?oc=5",
+      "summary": "Deadly measles has returned because of RFK Jr. and Trump (Editorial) Daily Camera",
+      "publishedAt": "2026-12-24T11:03:55.000Z",
       "imageUrl": null,
-      "sourceId": "coloradoan",
-      "sourceName": "Fort Collins Coloradoan",
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
       "category": "local"
     },
     {
@@ -4139,14 +4139,14 @@
       "category": "local"
     },
     {
-      "id": "CBMihAFBVV95cUxNNDBsckR6MlBqLW9lWWFLeS1WSDNuRUQ1aXRYUXU4ZWRGdFd6NVR6d1dJVWRXcUV6b0ZZdWdFZUJna3ZTeDBIQnZDQVRVZzBPTnEwYmlOYkpEdVAtMDZRYXFDLWNsUXlKeXNrX1hiTFlfOGRmVEk5WkFacGFNcVh3aklFdVk",
-      "title": "A toddler’s overdose, a mother’s regrets and new questions over DEA letting fentanyl hit the streets - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDBsckR6MlBqLW9lWWFLeS1WSDNuRUQ1aXRYUXU4ZWRGdFd6NVR6d1dJVWRXcUV6b0ZZdWdFZUJna3ZTeDBIQnZDQVRVZzBPTnEwYmlOYkpEdVAtMDZRYXFDLWNsUXlKeXNrX1hiTFlfOGRmVEk5WkFacGFNcVh3aklFdVk?oc=5",
-      "summary": "A toddler’s overdose, a mother’s regrets and new questions over DEA letting fentanyl hit the streets Daily Camera",
-      "publishedAt": "2026-12-23T17:16:31.000Z",
+      "id": "CBMizwFBVV95cUxOUTc1dzZKUE03MGJmMTN5MUFvMDhmSnhxel9zUXVaSFN5SklDRTFPSy03ODJxams0cW00c3NqTDF3TlpES1h3aVFxYVQ4ejlRSXNJbGExVWhRdDhGZk1zQ1BnYlF1M2lrTUJ4UHNEOFg3YVdhTVBFaFozS2pkZnItUUlsbUVIV2NsblUwN1BGYVFMQU5Qemp3aUtfUmJmdHAzQlZSRF9DdDRHRlVTN3dtRG03YXFZaEU2SDI1YmhITHQ3Wk9SbllveklWaEtFSG8",
+      "title": "CSU needs a QB. Who and what style will be on Brent Vigen's radar? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUTc1dzZKUE03MGJmMTN5MUFvMDhmSnhxel9zUXVaSFN5SklDRTFPSy03ODJxams0cW00c3NqTDF3TlpES1h3aVFxYVQ4ejlRSXNJbGExVWhRdDhGZk1zQ1BnYlF1M2lrTUJ4UHNEOFg3YVdhTVBFaFozS2pkZnItUUlsbUVIV2NsblUwN1BGYVFMQU5Qemp3aUtfUmJmdHAzQlZSRF9DdDRHRlVTN3dtRG03YXFZaEU2SDI1YmhITHQ3Wk9SbllveklWaEtFSG8?oc=5",
+      "summary": "CSU needs a QB. Who and what style will be on Brent Vigen's radar? The Coloradoan",
+      "publishedAt": "2026-12-23T15:24:00.000Z",
       "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
+      "sourceId": "coloradoan",
+      "sourceName": "Fort Collins Coloradoan",
       "category": "local"
     },
     {
@@ -4293,11 +4293,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51085572",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 303 # Comments: 88",
-      "publishedAt": "2026-12-28T11:09:37.000Z",
+      "id": "https://news.ycombinator.com/item?id=51093837",
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/",
+      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1221 # Comments: 256",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4315,11 +4315,22 @@
       "category": "science"
     },
     {
-      "id": "CBMizwFBVV95cUxOUTc1dzZKUE03MGJmMTN5MUFvMDhmSnhxel9zUXVaSFN5SklDRTFPSy03ODJxams0cW00c3NqTDF3TlpES1h3aVFxYVQ4ejlRSXNJbGExVWhRdDhGZk1zQ1BnYlF1M2lrTUJ4UHNEOFg3YVdhTVBFaFozS2pkZnItUUlsbUVIV2NsblUwN1BGYVFMQU5Qemp3aUtfUmJmdHAzQlZSRF9DdDRHRlVTN3dtRG03YXFZaEU2SDI1YmhITHQ3Wk9SbllveklWaEtFSG8",
-      "title": "CSU needs a QB. Who and what style will be on Brent Vigen's radar? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUTc1dzZKUE03MGJmMTN5MUFvMDhmSnhxel9zUXVaSFN5SklDRTFPSy03ODJxams0cW00c3NqTDF3TlpES1h3aVFxYVQ4ejlRSXNJbGExVWhRdDhGZk1zQ1BnYlF1M2lrTUJ4UHNEOFg3YVdhTVBFaFozS2pkZnItUUlsbUVIV2NsblUwN1BGYVFMQU5Qemp3aUtfUmJmdHAzQlZSRF9DdDRHRlVTN3dtRG03YXFZaEU2SDI1YmhITHQ3Wk9SbllveklWaEtFSG8?oc=5",
-      "summary": "CSU needs a QB. Who and what style will be on Brent Vigen's radar? The Coloradoan",
-      "publishedAt": "2026-12-23T15:24:00.000Z",
+      "id": "CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw",
+      "title": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xblJkeUpoTGZoRXp3dW9kUUs1Mjl6UzkyYU5XVmlvVmh5RmNuQ3dPY3pjU3NsNVpTTDRpX1MzZkhuaFVoQWU4N0NMdmRTQzhxN2tkZEs2R3VKcDU1UXMwSlJmS1hJQkZ6SV9zbHVELUllZldaVnItSmhRY3Nldw?oc=5",
+      "summary": "Man appears to throw Molotov cocktail into Moe’s Broadway Bagel in Boulder Daily Camera",
+      "publishedAt": "2026-12-24T00:59:21.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
+      "id": "CBMisgFBVV95cUxPX0hJbzlPN2NEWTkwOGxJOEdJdFRrekdNX2EzTDNXQ1EzSkhrSWVUcGV4Q0gzTlJINk1vRGllQzlLaWNFSTc5VkxJODdrNkRKaTJqR0VLcXdpZW10RmN0Q3ZyUm9Db29KNjVmN2pnTk1YVTBDc1FHME4tWVFNYkJSSG1vb2dpS3h5cDRHVkNsTVI2UEtFcFJpNXY1R1lmTVhHNko1X1Z6SVM5LWxkdC1mRHFn",
+      "title": "Christmas Eve was declared a holiday by Trump. Will anything be open? - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0hJbzlPN2NEWTkwOGxJOEdJdFRrekdNX2EzTDNXQ1EzSkhrSWVUcGV4Q0gzTlJINk1vRGllQzlLaWNFSTc5VkxJODdrNkRKaTJqR0VLcXdpZW10RmN0Q3ZyUm9Db29KNjVmN2pnTk1YVTBDc1FHME4tWVFNYkJSSG1vb2dpS3h5cDRHVkNsTVI2UEtFcFJpNXY1R1lmTVhHNko1X1Z6SVM5LWxkdC1mRHFn?oc=5",
+      "summary": "Christmas Eve was declared a holiday by Trump. Will anything be open? The Coloradoan",
+      "publishedAt": "2026-12-23T12:02:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -4357,17 +4368,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMiowFBVV95cUxNcUtuZVc3Vk1Tcm0wanl5MlgtUzBMZXFzcVk4ZGFqUjNrTWxZNjlZa3hJNjQwLUV5cnhCSzZOLTVIb1hfbFROQ2VVOElfaWtBVl9XTHFNYWZad1hZU0g1TlVrOEFxM01ReHBKNmdjVEpQV2MyMUs2RHJsV1dxdXhKaVhBbEpZb043QkNQemNQRHBXekwxSWo1RjR1VUIwS2FYT3Rn",
-      "title": "Converting hiking trails to multi-use trails is not a win-win; memorial should not be a political stunt; luck and work (Letters) - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUtuZVc3Vk1Tcm0wanl5MlgtUzBMZXFzcVk4ZGFqUjNrTWxZNjlZa3hJNjQwLUV5cnhCSzZOLTVIb1hfbFROQ2VVOElfaWtBVl9XTHFNYWZad1hZU0g1TlVrOEFxM01ReHBKNmdjVEpQV2MyMUs2RHJsV1dxdXhKaVhBbEpZb043QkNQemNQRHBXekwxSWo1RjR1VUIwS2FYT3Rn?oc=5",
-      "summary": "Converting hiking trails to multi-use trails is not a win-win; memorial should not be a political stunt; luck and work (Letters) Daily Camera",
-      "publishedAt": "2026-12-22T12:05:57.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=86958",
@@ -4491,11 +4491,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51085372",
-      "title": "I Give Up on Games",
-      "link": "https://ivysly.com/blog/i-give-up-on-games",
-      "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 410 # Comments: 391",
-      "publishedAt": "2026-12-28T10:49:57.000Z",
+      "id": "https://news.ycombinator.com/item?id=51093827",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "link": "https://yacht-simulator.up.railway.app",
+      "summary": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 60 # Comments: 10",
+      "publishedAt": "2026-12-28T20:35:37.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -4513,11 +4513,22 @@
       "category": "science"
     },
     {
-      "id": "CBMisgFBVV95cUxPX0hJbzlPN2NEWTkwOGxJOEdJdFRrekdNX2EzTDNXQ1EzSkhrSWVUcGV4Q0gzTlJINk1vRGllQzlLaWNFSTc5VkxJODdrNkRKaTJqR0VLcXdpZW10RmN0Q3ZyUm9Db29KNjVmN2pnTk1YVTBDc1FHME4tWVFNYkJSSG1vb2dpS3h5cDRHVkNsTVI2UEtFcFJpNXY1R1lmTVhHNko1X1Z6SVM5LWxkdC1mRHFn",
-      "title": "Christmas Eve was declared a holiday by Trump. Will anything be open? - The Coloradoan",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0hJbzlPN2NEWTkwOGxJOEdJdFRrekdNX2EzTDNXQ1EzSkhrSWVUcGV4Q0gzTlJINk1vRGllQzlLaWNFSTc5VkxJODdrNkRKaTJqR0VLcXdpZW10RmN0Q3ZyUm9Db29KNjVmN2pnTk1YVTBDc1FHME4tWVFNYkJSSG1vb2dpS3h5cDRHVkNsTVI2UEtFcFJpNXY1R1lmTVhHNko1X1Z6SVM5LWxkdC1mRHFn?oc=5",
-      "summary": "Christmas Eve was declared a holiday by Trump. Will anything be open? The Coloradoan",
-      "publishedAt": "2026-12-23T12:02:00.000Z",
+      "id": "CBMihAFBVV95cUxNR3hMQWJ2LU5GU3VNX0pfc1hOVkVMNE9PeG5ZT0JCNDVRT3hCTHJZc0kyejFQNDlEWDVjOWlESEUtTEJWZEJTeHZ6bTZhakwxYUQ3bEUwcmhyWTdzOGllbEtJNW4zMXVLVHh6ZTl5UVVvVGFUUVhJemQ2VjAwSDVaQ2VQVlM",
+      "title": "Trump administration investigating 3 housing programs at CU Boulder - Daily Camera",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3hMQWJ2LU5GU3VNX0pfc1hOVkVMNE9PeG5ZT0JCNDVRT3hCTHJZc0kyejFQNDlEWDVjOWlESEUtTEJWZEJTeHZ6bTZhakwxYUQ3bEUwcmhyWTdzOGllbEtJNW4zMXVLVHh6ZTl5UVVvVGFUUVhJemQ2VjAwSDVaQ2VQVlM?oc=5",
+      "summary": "Trump administration investigating 3 housing programs at CU Boulder Daily Camera",
+      "publishedAt": "2026-12-23T19:07:55.000Z",
+      "imageUrl": null,
+      "sourceId": "daily-camera",
+      "sourceName": "Daily Camera",
+      "category": "local"
+    },
+    {
+      "id": "CBMi0gFBVV95cUxQNVoxckpCTC1ITmEtNFAxcFZ6NUp6QWMwYURzMmFNc2xGM3FXa2NSRFNXZkYtNS1UaHZVRmU0TnFtRVc3S3EzWGpScllLVXlyMmZSaTdRRFEtTDdFWUZmVWhld1Z3NlhHZ2pmeUFSUTJ5OWFpUm1xZkIyTGNHSWpyN2puX19adXB3eVJReDhiZEpaN051RU9sUGZyOEJxenAwVEF0OVIweS1wT2w5SzhtMFRTclB6NlYtMjhnZ2tYZ25rUHdvQVRjMFNrWVpNWWZxRUE",
+      "title": "Former teacher, pastor faces amended charges in sexual assault case - The Coloradoan",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNVoxckpCTC1ITmEtNFAxcFZ6NUp6QWMwYURzMmFNc2xGM3FXa2NSRFNXZkYtNS1UaHZVRmU0TnFtRVc3S3EzWGpScllLVXlyMmZSaTdRRFEtTDdFWUZmVWhld1Z3NlhHZ2pmeUFSUTJ5OWFpUm1xZkIyTGNHSWpyN2puX19adXB3eVJReDhiZEpaN051RU9sUGZyOEJxenAwVEF0OVIweS1wT2w5SzhtMFRTclB6NlYtMjhnZ2tYZ25rUHdvQVRjMFNrWVpNWWZxRUE?oc=5",
+      "summary": "Former teacher, pastor faces amended charges in sexual assault case The Coloradoan",
+      "publishedAt": "2026-12-23T00:22:00.000Z",
       "imageUrl": null,
       "sourceId": "coloradoan",
       "sourceName": "Fort Collins Coloradoan",
@@ -4555,17 +4566,6 @@
       "sourceId": "dwell",
       "sourceName": "Dwell",
       "category": "design"
-    },
-    {
-      "id": "CBMihAFBVV95cUxNUFkxeml2c1pCNmFwbkZCSGNWZGtfbEo3ZjFSeTNzT0FBWnk2Qml3N3p4OUFIVHpaenliSVUxQWNVd1k0aE5XRGJkNGd3cFVWZVdzbjJJT1ZDZXZtOHhqbTJiWGJmVXBOOW0yR0hlUFM4UHlhMDkxVFFzY19rd0NLS1NqUlQ",
-      "title": "Xcel restoring power after thousands lost power as strong winds hit Front Range - Daily Camera",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFkxeml2c1pCNmFwbkZCSGNWZGtfbEo3ZjFSeTNzT0FBWnk2Qml3N3p4OUFIVHpaenliSVUxQWNVd1k0aE5XRGJkNGd3cFVWZVdzbjJJT1ZDZXZtOHhqbTJiWGJmVXBOOW0yR0hlUFM4UHlhMDkxVFFzY19rd0NLS1NqUlQ?oc=5",
-      "summary": "Xcel restoring power after thousands lost power as strong winds hit Front Range Daily Camera",
-      "publishedAt": "2026-12-22T07:40:47.000Z",
-      "imageUrl": null,
-      "sourceId": "daily-camera",
-      "sourceName": "Daily Camera",
-      "category": "local"
     },
     {
       "id": "https://www.themarginalian.org/?p=86907",
@@ -4689,11 +4689,11 @@
       "category": "ideas"
     },
     {
-      "id": "https://news.ycombinator.com/item?id=51085152",
-      "title": "Exploring CPU Caches",
-      "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-      "summary": "Article URL: https://david.alvarezrosa.com/posts/exploring-cpu-caches/ Comments URL: https://news.ycombinator.com/item?id=51085152 Points: 59 # Comments: 11",
-      "publishedAt": "2026-12-28T10:30:31.000Z",
+      "id": "https://news.ycombinator.com/item?id=51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 606 # Comments: 303",
+      "publishedAt": "2026-12-28T20:16:25.000Z",
       "imageUrl": null,
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
